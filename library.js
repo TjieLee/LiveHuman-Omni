@@ -10,8 +10,8 @@ window.LIBRARY = {
    "id": "VMU07",
    "ratio": 1.8,
    "title": [
-    "Peach Blossoms",
-    "桃花开了"
+    "Portrait and Voice Control with Music",
+    "单人外观、音色与配乐控制"
    ],
    "desc": [
     "In a courtyard, a woman tells her companion that the peach trees are in bloom and looks up at the flowers.",
@@ -210,8 +210,8 @@ window.LIBRARY = {
    "id": "W06",
    "ratio": 1.826086956521739,
    "title": [
-    "Ready for Takeoff?",
-    "准备好了吗？"
+    "Spanish Speech from Text",
+    "文本生成西班牙语喊话"
    ],
    "desc": [
     "As a striped balloon fills with air, a flight instructor in red calls out in Spanish to check that the crew is ready.",
@@ -239,8 +239,8 @@ window.LIBRARY = {
    "id": "HVA03",
    "ratio": 2.142857142857143,
    "title": [
-    "Ten Minutes to Spare",
-    "还有十分钟"
+    "Dialogue from Two Voice Samples",
+    "双音色引导对话生成"
    ],
    "desc": [
     "A woman asks when the last bus leaves. After a pause, the young man beside her tells her they have ten minutes.",
@@ -437,8 +437,8 @@ window.LIBRARY = {
    "id": "R16",
    "ratio": 1.8181818181818181,
    "title": [
-    "Winter Steps",
-    "初雪舞步"
+    "Dance Motion Transfer",
+    "单人舞蹈动作迁移"
    ],
    "desc": [
     "A rooftop dance moves to a winter square. The dancer crosses her feet and opens her arms to the music.",
@@ -478,8 +478,8 @@ window.LIBRARY = {
    "id": "C03",
    "ratio": 1.826086956521739,
    "title": [
-    "A Little Light",
-    "水母的小灯"
+    "Portrait-Guided Generation",
+    "单人肖像引导生成"
    ],
    "desc": [
     "A girl follows a glowing jellyfish with her eyes and calls someone over to look.",
@@ -514,8 +514,8 @@ window.LIBRARY = {
    "id": "NRV-04",
    "ratio": 2.0454545454545454,
    "title": [
-    "Across the Go Board",
-    "棋局之间"
+    "Two-Person Motion Transfer",
+    "双人动作迁移"
    ],
    "desc": [
     "A woman lunges forward across the Go board. Her opponent recoils before answering.",
@@ -565,8 +565,8 @@ window.LIBRARY = {
    "id": "Y22",
    "ratio": 2.625,
    "title": [
-    "Almost Home",
-    "就到家了"
+    "Text-Guided Recasting",
+    "文本指定换角"
    ],
    "desc": [
     "A gray-haired man in a navy coat tells his father he’s almost home. He pauses to listen, then lowers the phone and glances down.",
@@ -602,8 +602,8 @@ window.LIBRARY = {
    "id": "V01b",
    "ratio": 2.0416666666666665,
    "title": [
-    "The Blue Glaze",
-    "窑边看釉"
+    "Voice Transfer with a Portrait",
+    "人像引导的音色迁移"
    ],
    "desc": [
     "A potter studies the blue glaze. He speaks two new lines in the voice supplied by the reference recording.",
@@ -721,8 +721,8 @@ window.LIBRARY = {
    "id": "Z03",
    "ratio": 2.4,
    "title": [
-    "Through the Gorge",
-    "穿过峡谷"
+    "Train Sound Synchronization",
+    "列车画面与车轮声同步"
    ],
    "desc": [
     "The wheels clatter as a train clears a rock face. Sunlight returns to the passenger’s face as the valley opens up.",
@@ -831,8 +831,8 @@ window.LIBRARY = {
    "id": "F-01",
    "ratio": 1.826086956521739,
    "title": [
-    "Around the Corner",
-    "转过墙角"
+    "Dual-Person Pose Control",
+    "双人独立姿态控制"
    ],
    "desc": [
     "Two pose sequences guide the women separately. The woman in pink reaches for the wall while her companion keeps moving.",
@@ -887,8 +887,8 @@ window.LIBRARY = {
    "id": "VMT08b",
    "ratio": 1.8,
    "title": [
-    "Nine Sharp",
-    "九点整"
+    "Two-Speaker Dialogue with Music",
+    "双人音色与配乐控制"
    ],
    "desc": [
     "Outside the cinema, a woman turns to ask when the film starts. Her companion answers, “Nine sharp.”",
@@ -1181,8 +1181,8 @@ window.LIBRARY = {
    "id": "EXT-39-2",
    "ratio": 1.8695652173913044,
    "title": [
-    "A Show of Good Faith",
-    "一点诚意"
+    "Motion Transfer with Recorded Speech",
+    "动作迁移与对白复用"
    ],
    "desc": [
     "Two new characters follow the gestures in the car. A separate recording supplies the driver’s line.",
@@ -1312,8 +1312,8 @@ window.LIBRARY = {
    "id": "Y08",
    "ratio": 1.7916666666666667,
    "title": [
-    "Star in the Window",
-    "橱窗里的星星"
+    "Gaze Transfer from Video",
+    "视频引导视线迁移"
    ],
    "desc": [
     "A woman in a quilted collar stands beside a gold paper star. At the sound of a bell, she glances up the street, then lowers her eyes.",
@@ -1353,8 +1353,8 @@ window.LIBRARY = {
    "id": "N33-01",
    "ratio": 2.6842105263157894,
    "title": [
-    "A Little Chili",
-    "要不要辣椒"
+    "Keyframes with Two Speech Tracks",
+    "首尾帧与双轨对白控制"
    ],
    "desc": [
     "Two keyframes frame a conversation at dinner. The woman offers chili before the man asks why she came.",
@@ -1564,8 +1564,8 @@ window.LIBRARY = {
    "id": "C18",
    "ratio": 2.0,
    "title": [
-    "A Single Strike",
-    "炉前一击"
+    "Hammer Strike with Impact Sound",
+    "人物动作与落锤声同步生成"
    ],
    "desc": [
     "The smith strikes the hot iron once. Sparks fly and the ring of the anvil fades as he leans in.",
@@ -1599,8 +1599,8 @@ window.LIBRARY = {
    "id": "T01b",
    "ratio": 1.826086956521739,
    "title": [
-    "The Fog Has Lifted",
-    "雾散了"
+    "Text-to-Video with Speech",
+    "纯文本生成有声视频"
    ],
    "desc": [
     "At dawn, a fisherman calls out to his crew and breaks into a grin.",
@@ -1628,8 +1628,8 @@ window.LIBRARY = {
    "id": "J-01",
    "ratio": 1.826086956521739,
    "title": [
-    "After School",
-    "放学后的击掌"
+    "Two People on One Pose Track",
+    "双人共轨姿态控制"
    ],
    "desc": [
     "Two portraits and a shared pose sequence bring the friends’ palms together by the bicycle racks.",
@@ -1675,8 +1675,8 @@ window.LIBRARY = {
    "id": "Z17",
    "ratio": 2.4,
    "title": [
-    "Closing Time",
-    "留灯"
+    "Voice Transfer to New Dialogue",
+    "新台词音色迁移"
    ],
    "desc": [
     "The bookseller looks up from the counter to reassure her last customer. The light by the door is still on.",
@@ -1787,8 +1787,8 @@ window.LIBRARY = {
    "id": "X36",
    "ratio": 1.826086956521739,
    "title": [
-    "Golden Confetti",
-    "金色纸雨"
+    "Two-Person Reaction to Confetti",
+    "双人外观与同步反应生成"
    ],
    "desc": [
     "A party popper goes off, and a couple turn to each other under a shower of golden confetti as guests applaud.",
@@ -1827,8 +1827,8 @@ window.LIBRARY = {
    "id": "W19",
    "ratio": 1.826086956521739,
    "title": [
-    "A Pocket Rainstorm",
-    "一壶小雨"
+    "Mechanical Sound and Motion from Text",
+    "文本生成机械运动与音效"
    ],
    "desc": [
     "A tiny inventor watches a white cloud swell under a glass dome. Blue beads bounce off the brass machine and scatter across the workbench.",
@@ -1854,8 +1854,8 @@ window.LIBRARY = {
    "id": "R06",
    "ratio": 2.0,
    "title": [
-    "The Blue Ledger",
-    "蓝皮账簿"
+    "Recasting a Bookshop Scene",
+    "双人换角与书铺换景"
    ],
    "desc": [
     "A bookseller lifts a blue ledger from a leather case and turns it toward the woman at the counter.",
@@ -1901,8 +1901,8 @@ window.LIBRARY = {
    "id": "APP-07-1",
    "ratio": 2.0,
    "title": [
-    "Pick a Card",
-    "选一张"
+    "First-Frame Animation",
+    "首帧驱动生成"
    ],
    "desc": [
     "The first frame sets the scene. After the invitation, one card changes hands and the other stays with the woman in white.",
@@ -1938,8 +1938,8 @@ window.LIBRARY = {
    "id": "W20",
    "ratio": 2.4,
    "title": [
-    "A Lantern in the Paper Woods",
-    "纸林夜行"
+    "Paper Animation from Text",
+    "文本生成剪纸动画"
    ],
    "desc": [
     "A traveler stops on a white paper path. A folded bird glides over the green hat and disappears among the trees.",
@@ -1965,8 +1965,8 @@ window.LIBRARY = {
    "id": "Z01",
    "ratio": 2.0454545454545454,
    "title": [
-    "Pressure Release",
-    "气闸泄压"
+    "Steam Release from a Sound Effect",
+    "泄压音效驱动蒸汽生成"
    ],
    "desc": [
     "A sharp hiss cuts through the low rumble of machinery. White mist fills the porthole, then clears as the technician watches.",
@@ -2075,8 +2075,8 @@ window.LIBRARY = {
    "id": "Y14",
    "ratio": 1.826086956521739,
    "title": [
-    "Tea by the Lake",
-    "湖畔奉茶"
+    "Tea Service Motion Transfer",
+    "端茶动作迁移与换景"
    ],
    "desc": [
     "In a lakeside pavilion, a man in teal carries a tray toward the tea table as a woman in pink watches from beside a pillar.",
@@ -2122,8 +2122,8 @@ window.LIBRARY = {
    "id": "D-03",
    "ratio": 2.4,
    "title": [
-    "Across the Grass",
-    "穿过长草"
+    "Separate Pose Tracks for Two People",
+    "双人分轨控制行走与站立"
    ],
    "desc": [
     "Separate skeletons bring the woman closer while the man holds his position. The camera follows from the side.",
@@ -2178,8 +2178,8 @@ window.LIBRARY = {
    "id": "X25",
    "ratio": 1.826086956521739,
    "title": [
-    "Beneath the Ray",
-    "鳐鱼掠过头顶"
+    "Joint Gaze from Two Portraits",
+    "双人像引导视线跟随"
    ],
    "desc": [
     "A ray crosses the glass roof of an aquarium tunnel. Two visitors turn together to follow it.",
@@ -2220,8 +2220,8 @@ window.LIBRARY = {
    "id": "X01",
    "ratio": 2.0,
    "title": [
-    "Paper Plane",
-    "纸飞机"
+    "Gaze Tracking from a First Frame",
+    "首帧引导视线跟随"
    ],
    "desc": [
     "She lowers her pen and follows a paper plane with her eyes. As it dips below the desk, she looks down, then back up with a smile.",
@@ -2254,8 +2254,8 @@ window.LIBRARY = {
    "id": "B275",
    "ratio": 2.0,
    "title": [
-    "Saving Up",
-    "长椅上的问答"
+    "Two-Speaker Voice Control",
+    "双人对话音色控制"
    ],
    "desc": [
     "On a park bench, she asks how much he has saved. He looks up and adds that he still takes on design work.",
@@ -2465,8 +2465,8 @@ window.LIBRARY = {
    "id": "APP-23-2",
    "ratio": 2.142857142857143,
    "title": [
-    "A Word of Encouragement",
-    "一句鼓励"
+    "Recasting While Preserving a Nod",
+    "换角并保留点头动作"
    ],
    "desc": [
     "The gallery scene moves to a bright interior. A woman follows the source performer’s gaze and nod, then closes with a smile.",
@@ -2502,8 +2502,8 @@ window.LIBRARY = {
    "id": "APP-24-1",
    "ratio": 1.826086956521739,
    "title": [
-    "On Their Way",
-    "结伴出发"
+    "Two-Person Recasting in a New Scene",
+    "双人换角与场景替换"
    ],
    "desc": [
     "Two women at a building entrance exchange a glance, grip their shoulder straps and set off.",
@@ -2537,8 +2537,8 @@ window.LIBRARY = {
    "id": "E4-02",
    "ratio": 1.826086956521739,
    "title": [
-    "A Tissue Too Late",
-    "迟到的纸巾"
+    "Portrait, Prop and Sound Control",
+    "人物、道具与音效控制"
    ],
    "desc": [
     "A portrait, a glass mug and a living room set the scene for a sneeze and the rustle of a tissue.",
@@ -2665,8 +2665,8 @@ window.LIBRARY = {
    "id": "APP-23-3",
    "ratio": 2.0,
    "title": [
-    "The Next Issue",
-    "下期专题"
+    "Recasting a Speaker at a Desk",
+    "办公场景换角与动作保留"
    ],
    "desc": [
     "A writer’s pen gesture and upward glance guide an editor as she announces a new feature.",
@@ -2703,8 +2703,8 @@ window.LIBRARY = {
    "id": "B174",
    "ratio": 1.7916666666666667,
    "title": [
-    "At the Red Gate",
-    "红门前"
+    "Gaze Transfer to a New Character",
+    "跨人物视线迁移"
    ],
    "desc": [
     "A man’s downward glance sets the timing for a woman waiting by a courtyard gate.",
@@ -2744,8 +2744,8 @@ window.LIBRARY = {
    "id": "X09",
    "ratio": 1.826086956521739,
    "title": [
-    "Among the Dahlias",
-    "花丛里的嗡嗡声"
+    "Gaze Shift Between Keyframes",
+    "首尾帧引导视线转移"
    ],
    "desc": [
     "A buzz draws a woman’s attention away from her phone. She gathers her shopping bag, stands up and bends over the flowers.",
@@ -2784,8 +2784,8 @@ window.LIBRARY = {
    "id": "H02b",
    "ratio": 2.1904761904761907,
    "title": [
-    "The Blue Record",
-    "唱片店"
+    "English Speech from a Portrait",
+    "单人肖像与英语对白生成"
    ],
    "desc": [
     "She glances down at the records, then looks up and asks to hear the blue one.",
@@ -2820,12 +2820,12 @@ window.LIBRARY = {
    "id": "P02",
    "ratio": 1.826086956521739,
    "title": [
-    "The Lantern Walk",
-    "红灯宫廊"
+    "Switch to a Lantern-Lit Corridor",
+    "换成灯笼回廊"
    ],
    "desc": [
-    "Two familiar figures round a vermilion pillar. The portraits and pose tracks are the same as in Around the Corner.",
-    "保留《转过墙角》的两张人物图和两条骨架。两人在红灯笼下走近，粉衣女子伸手扶住朱柱。"
+    "The scene shifts to a lantern-lit corridor. Both portraits and pose tracks stay the same.",
+    "两张人像和两条骨架保持不变。场景换成灯笼回廊，粉衣女子伸手扶住朱柱。"
    ],
    "type": "pose",
    "groups": [
@@ -2883,8 +2883,8 @@ window.LIBRARY = {
    "id": "J-03",
    "ratio": 2.4,
    "title": [
-    "Across the Grass · Shared Pose",
-    "穿过长草 · 共轨"
+    "Use One Shared Pose Track",
+    "合并为一条骨架"
    ],
    "desc": [
     "A single pose video guides both figures. The woman approaches the man as his cloak lifts in the breeze.",
@@ -2936,11 +2936,11 @@ window.LIBRARY = {
    "id": "P01",
    "ratio": 2.4,
    "title": [
-    "Peach Blossom Path",
-    "桃林相会"
+    "Switch to a Peach Grove at Dawn",
+    "换成晨光桃林"
    ],
    "desc": [
-    "She walks through a flowering orchard to meet the man in black. Both pose tracks and portraits match Across the Grass.",
+    "She walks through a peach grove to meet the man in black. Both portraits and pose tracks stay the same.",
     "两张人物图和两条骨架保持不变，粉衣女子穿过桃林，抬头望向黑衣男子。"
    ],
    "type": "pose",
@@ -2999,8 +2999,8 @@ window.LIBRARY = {
    "id": "P03",
    "ratio": 2.4,
    "title": [
-    "The Alpine Lake",
-    "雪山湖畔"
+    "Switch to an Alpine Lake",
+    "换成雪山湖畔"
    ],
    "desc": [
     "The walk ends beside a turquoise lake, with snow-capped peaks beyond the water.",
@@ -3062,8 +3062,8 @@ window.LIBRARY = {
    "id": "P04",
    "ratio": 1.826086956521739,
    "title": [
-    "The Ginkgo Walk",
-    "银杏木廊"
+    "Switch to a Ginkgo Walkway",
+    "换成银杏木廊"
    ],
    "desc": [
     "The same two pose sequences guide the pair along a wooden walkway lined with golden ginkgo trees.",
@@ -3125,8 +3125,8 @@ window.LIBRARY = {
    "id": "P07",
    "ratio": 2.4,
    "title": [
-    "A Figure in White",
-    "白衣赴约"
+    "New Portrait in White",
+    "换白衣女子人像"
    ],
    "desc": [
     "The woman in white follows the original walk through tall grass. The second portrait and both pose inputs stay fixed.",
@@ -3190,8 +3190,8 @@ window.LIBRARY = {
    "id": "P09",
    "ratio": 2.4,
    "title": [
-    "Robes of Silver Grey",
-    "浅灰长袍"
+    "New Portrait in Gray",
+    "换灰袍男子人像"
    ],
    "desc": [
     "The man in the meadow wears a pale grey robe. The woman, the setting and both pose sequences stay the same.",
@@ -3255,8 +3255,8 @@ window.LIBRARY = {
    "id": "P05",
    "ratio": 2.4,
    "title": [
-    "Lavender at Sunset",
-    "暮色花田"
+    "Switch to a Lavender Field",
+    "换成暮色花田"
    ],
    "desc": [
     "A woman walks through rows of lavender and looks up at the man waiting on the path. The sun sets between them.",
@@ -3318,8 +3318,8 @@ window.LIBRARY = {
    "id": "P06",
    "ratio": 1.826086956521739,
    "title": [
-    "Aquarium Passage",
-    "水下长廊"
+    "Switch to an Aquarium Tunnel",
+    "换成水族馆长廊"
    ],
    "desc": [
     "Fish pass behind the glass as the woman in pink takes her companion’s arm. She steadies herself against a pillar and they stop to look ahead.",
@@ -3381,8 +3381,8 @@ window.LIBRARY = {
    "id": "P15",
    "ratio": 2.4,
    "title": [
-    "A Lakeside Meeting",
-    "湖畔相遇"
+    "New Pair and Lakeside Setting",
+    "换两张人像与湖畔场景"
    ],
    "desc": [
     "Below the snowy peaks, a woman in blue walks toward a man in glasses. They face each other in the lakeside grass.",
@@ -3447,8 +3447,8 @@ window.LIBRARY = {
    "id": "P11",
    "ratio": 2.4,
    "title": [
-    "Silver Petals",
-    "银花发冠"
+    "New Portrait with a Silver Crown",
+    "换银冠女子人像"
    ],
    "desc": [
     "A woman in a silver headdress walks through the tall grass. Her smile fades as she comes to a stop before the man.",
@@ -3512,8 +3512,8 @@ window.LIBRARY = {
    "id": "C04",
    "ratio": 2.1904761904761907,
    "title": [
-    "The Last Bus",
-    "末班车"
+    "Phone Dialogue from a Portrait",
+    "人像引导通话生成"
    ],
    "desc": [
     "As the taillights recede in the rain, a man calls from a bus shelter to ask if the last bus has gone.",
@@ -3548,8 +3548,8 @@ window.LIBRARY = {
    "id": "T11",
    "ratio": 1.826086956521739,
    "title": [
-    "Fifteen More Minutes",
-    "再给我十五分钟"
+    "Text-to-Video with a Speaking Mechanic",
+    "文本生成修车动作与对白"
    ],
    "desc": [
     "A mechanic looks up, promises to finish in fifteen minutes and gets back to work.",
@@ -3577,8 +3577,8 @@ window.LIBRARY = {
    "id": "T09",
    "ratio": 2.1904761904761907,
    "title": [
-    "Two Minutes Left",
-    "还剩两分钟"
+    "Stadium Dialogue from Text",
+    "文本生成英语双人对话与欢呼声"
    ],
    "desc": [
     "Two supporters exchange a hurried question and answer before the stadium erupts in cheers.",
@@ -3608,8 +3608,8 @@ window.LIBRARY = {
    "id": "U01a",
    "ratio": 2.4,
    "title": [
-    "A Letter Home",
-    "平安信"
+    "Text-Guided Speech and Gaze",
+    "文本生成读信与说话动作"
    ],
    "desc": [
     "An older woman looks up from a letter to reassure the girl sitting across from her.",
@@ -3637,8 +3637,8 @@ window.LIBRARY = {
    "id": "K07b",
    "ratio": 2.0454545454545454,
    "title": [
-    "The Camcorder",
-    "老摄像机"
+    "Camera Handling from a Last Frame",
+    "尾帧引导摄像机操作"
    ],
    "desc": [
     "A young man opens the camcorder’s side screen. The hinge clicks, followed by a short electronic beep.",
@@ -3671,8 +3671,8 @@ window.LIBRARY = {
    "id": "U02a",
    "ratio": 2.4,
    "title": [
-    "Last Light in the Blind",
-    "候鸟归来"
+    "Text-Guided Speech and Bird Calls",
+    "文本生成对白与雁鸣"
    ],
    "desc": [
     "A wildlife photographer hears geese in the distance. The flock has returned a month early.",
@@ -3700,8 +3700,8 @@ window.LIBRARY = {
    "id": "K02b",
    "ratio": 2.1904761904761907,
    "title": [
-    "Can You Hear It?",
-    "听见海浪了吗"
+    "Speech and Waves from a First Frame",
+    "首帧引导对白与海浪声生成"
    ],
    "desc": [
     "A woman asks her companion if he can hear the waves. The surf swells as she turns back to the sea.",
@@ -3736,8 +3736,8 @@ window.LIBRARY = {
    "id": "H12b",
    "ratio": 2.1904761904761907,
    "title": [
-    "Five Minutes to Showtime",
-    "还有五分钟"
+    "Portrait-Guided Greeting",
+    "人像引导迎宾对白"
    ],
    "desc": [
     "An usher tells a guest when the theater doors will open.",
@@ -3772,8 +3772,8 @@ window.LIBRARY = {
    "id": "U05a",
    "ratio": 2.4,
    "title": [
-    "A Table for Two",
-    "两位用餐吗"
+    "Spanish Greeting from Text",
+    "文本生成西班牙语问候"
    ],
    "desc": [
     "A host greets her guests in Spanish, pauses and asks whether they need a table for two.",
@@ -3801,8 +3801,8 @@ window.LIBRARY = {
    "id": "B106",
    "ratio": 2.0,
    "title": [
-    "By the Water",
-    "海风"
+    "Clothing Transfer from a Reference",
+    "服装参考控制"
    ],
    "desc": [
     "A cropped reference supplies the striped shirt. The camera tilts down as waves break along the shore.",
@@ -3836,8 +3836,8 @@ window.LIBRARY = {
    "id": "E5-03",
    "ratio": 1.826086956521739,
    "title": [
-    "Along the Battlements",
-    "城墙边"
+    "Two Portraits with a Music Track",
+    "双人外观与配乐控制"
    ],
    "desc": [
     "The camera moves past tall grass to reveal two figures beneath the battlements, accompanied by the supplied score.",
@@ -3958,8 +3958,8 @@ window.LIBRARY = {
    "id": "K09b",
    "ratio": 2.6842105263157894,
    "title": [
-    "What Did You Say?",
-    "你刚才说什么呀"
+    "Speech Between Two Keyframes",
+    "首尾帧引导说话口型"
    ],
    "desc": [
     "A listener raises her chin and repeats a question, moving between the two supplied frames.",
@@ -4000,8 +4000,8 @@ window.LIBRARY = {
    "id": "C11b",
    "ratio": 2.1052631578947367,
    "title": [
-    "Will It Start?",
-    "能发动吗"
+    "Two-Speaker Dialogue from Portraits",
+    "双人像引导对话生成"
    ],
    "desc": [
     "The driver asks if the car will start. The engine catches, and the passenger breaks into a grin and answers.",
@@ -4046,8 +4046,8 @@ window.LIBRARY = {
    "id": "V08b",
    "ratio": 2.125,
    "title": [
-    "Open the Granary",
-    "开仓放粮"
+    "Voice Transfer for a Spoken Command",
+    "指定音色生成命令式台词"
    ],
    "desc": [
     "An official calls for an attendant and orders the grain released. The voice sample supplies his timbre, and the prompt gives him new lines.",
@@ -4165,8 +4165,8 @@ window.LIBRARY = {
    "id": "V13b",
    "ratio": 2.0,
    "title": [
-    "The Written Exam",
-    "武馆笔试"
+    "Portrait Animation with Recorded Speech",
+    "人像与对白录音驱动生成"
    ],
    "desc": [
     "A martial arts instructor tells a student when he will mark the exam, following the supplied dialogue.",
@@ -4284,8 +4284,8 @@ window.LIBRARY = {
    "id": "X23",
    "ratio": 1.7916666666666667,
    "title": [
-    "A Pot on the Boil",
-    "锅边的笑意"
+    "Portrait-Guided Facial Reaction",
+    "人像引导表情反应"
    ],
    "desc": [
     "Steam rises from the pot. The woman draws back, closes her eyes and smiles.",
@@ -4319,8 +4319,8 @@ window.LIBRARY = {
    "id": "X15",
    "ratio": 2.6666666666666665,
    "title": [
-    "Under the Courtyard Tree",
-    "树下赴约"
+    "Motion Ending at a Target Frame",
+    "尾帧约束人物入场"
    ],
    "desc": [
     "The visitor crosses the courtyard and leans over the table, bringing both men into the positions shown in the final frame.",
@@ -4353,8 +4353,8 @@ window.LIBRARY = {
    "id": "B89",
    "ratio": 2.3333333333333335,
    "title": [
-    "What Counts as a Machine?",
-    "什么算机器？"
+    "Hindi Speech and Hand Gestures",
+    "印地语对白与手势生成"
    ],
    "desc": [
     "A wide-eyed student makes his case in Hindi, gesturing with both hands as he works his way from calculators to zippers.",
@@ -4390,8 +4390,8 @@ window.LIBRARY = {
    "id": "B98",
    "ratio": 2.4166666666666665,
    "title": [
-    "Faces in the Sun",
-    "阳光下的凝望"
+    "Voice-Over with Silent Characters",
+    "画外旁白与人物静默"
    ],
    "desc": [
     "The camera pans from a bearded man to the boy in the portrait. A Mandarin narrator speaks off screen while both figures stand quietly in the field.",
@@ -4428,8 +4428,8 @@ window.LIBRARY = {
    "id": "B177",
    "ratio": 2.0,
    "title": [
-    "Opening Soon",
-    "开业在即"
+    "Presenter Motion Transfer",
+    "讲解动作迁移"
    ],
    "desc": [
     "A presenter in a sage green suit raises his clicker and turns to the audience to announce the opening of a flagship store.",
@@ -4471,8 +4471,8 @@ window.LIBRARY = {
    "id": "Y06",
    "ratio": 1.826086956521739,
    "title": [
-    "Plans at the Boatyard",
-    "船厂里的图纸"
+    "Recasting and Scene Replacement",
+    "人物与场景联合替换"
    ],
    "desc": [
     "Two new characters examine a plan at a boatyard. The timing of the paper turn and the woman’s folded arms follows the original performance.",
@@ -4506,8 +4506,8 @@ window.LIBRARY = {
    "id": "W08",
    "ratio": 1.826086956521739,
    "title": [
-    "The First Print",
-    "相片显影了"
+    "Korean Speech from Text",
+    "文本生成韩语对白"
    ],
    "desc": [
     "Under the red darkroom light, a photographer turns to her colleague and exclaims in Korean that the picture has appeared.",
@@ -4535,8 +4535,8 @@ window.LIBRARY = {
    "id": "B222",
    "ratio": 2.125,
    "title": [
-    "A Vow in the Courtyard",
-    "庭院里的誓言"
+    "Voice Control Across Speaker Turns",
+    "双人轮流发言与音色控制"
    ],
    "desc": [
     "She insists on taking revenge first. After a pause, he relays the chancellor’s request for more time.",
@@ -4751,8 +4751,8 @@ window.LIBRARY = {
    "id": "X16",
    "ratio": 2.0,
    "title": [
-    "A Knock at the Door",
-    "门外来客"
+    "Character Entry Between Keyframes",
+    "首尾帧控制人物入场"
    ],
    "desc": [
     "A man in a gray apron opens the door. His visitor steps inside, and the two exchange a smile.",
@@ -4791,8 +4791,8 @@ window.LIBRARY = {
    "id": "Y23",
    "ratio": 2.736842105263158,
    "title": [
-    "A Signal at Sea",
-    "发现信号"
+    "Head Turn Transfer to a New Scene",
+    "跨场景转头动作迁移"
    ],
    "desc": [
     "On the bridge at night, a gray-bearded crewman turns to look past the camera and reports a signal. His colleague watches in silence as the camera moves closer.",
@@ -4840,8 +4840,8 @@ window.LIBRARY = {
    "id": "W17",
    "ratio": 2.4,
    "title": [
-    "Footprints on the Dune",
-    "沙脊上的脚印"
+    "Walking and Wind Sounds from Text",
+    "文本生成行走与风声"
    ],
    "desc": [
     "A hiker in blue slows to a stop on the ridge. Wind sweeps sand past a line of footprints in the evening light.",
@@ -4867,8 +4867,8 @@ window.LIBRARY = {
    "id": "Z12",
    "ratio": 2.142857142857143,
    "title": [
-    "A Toast to His Brother",
-    "敬哥哥一杯"
+    "Speech and Music from a Mixed Track",
+    "混合音轨驱动举杯对白"
    ],
    "desc": [
     "A young man holds out a porcelain cup and thanks his brother. The reference recording sets the timing of his words, the clink and the piano accompaniment.",
@@ -4981,8 +4981,8 @@ window.LIBRARY = {
    "id": "APP-07-2",
    "ratio": 2.0,
    "title": [
-    "One More Question",
-    "我有个问题"
+    "Ask a Question Instead",
+    "改为拿笔提问"
    ],
    "desc": [
     "Pen in hand, the woman sighs and asks how he managed to grab the phone. The camera drifts to the right.",
@@ -5026,8 +5026,8 @@ window.LIBRARY = {
    "id": "W04",
    "ratio": 2.4,
    "title": [
-    "The Missing Piece",
-    "少了一块？"
+    "Two-Speaker Exchange from Text",
+    "纯文本生成双人问答"
    ],
    "desc": [
     "A woman turns to her companion and asks if a puzzle piece is missing. He looks down and tells her where to look. She grins at the table.",
@@ -5057,8 +5057,8 @@ window.LIBRARY = {
    "id": "W11",
    "ratio": 2.4,
    "title": [
-    "Hold On Tight",
-    "别松手"
+    "A Shouted Warning from Text",
+    "文本生成高声提醒"
    ],
    "desc": [
     "A man calls out over the wind as a red kite pulls at its line on a grassy slope.",
@@ -5086,8 +5086,8 @@ window.LIBRARY = {
    "id": "X10",
    "ratio": 2.1904761904761907,
    "title": [
-    "Thunder at the Window",
-    "窗外的雷声"
+    "First-Frame Reaction to Thunder",
+    "首帧引导双人闻雷反应"
    ],
    "desc": [
     "Thunder interrupts a quiet moment on the sofa. Both turn toward the window, and the man rises while the woman stays seated.",
@@ -5120,8 +5120,8 @@ window.LIBRARY = {
    "id": "Z15",
    "ratio": 2.1904761904761907,
    "title": [
-    "A Question in the Garden",
-    "花园里的打趣"
+    "Keyframe Control with Recorded Speech",
+    "首尾帧与单轨对白控制"
    ],
    "desc": [
     "A woman rests her fingers under her chin and teases her companion. He narrows his eyes and says nothing.",
@@ -5245,8 +5245,8 @@ window.LIBRARY = {
    "id": "W09",
    "ratio": 2.4,
    "title": [
-    "Born Ready",
-    "早就准备好了"
+    "Cockpit Dialogue and Engine Noise",
+    "驾驶舱对白与引擎声生成"
    ],
    "desc": [
     "In the airship cockpit, the pilot asks, “Ready to fly?” Her companion answers, “Born ready.” The propeller grows louder.",
@@ -5276,8 +5276,8 @@ window.LIBRARY = {
    "id": "Y28",
    "ratio": 0.5476190476190477,
    "title": [
-    "A Silent Shrug",
-    "无声的耸肩"
+    "Silent Gesture Transfer",
+    "保留无声手势的换角"
    ],
    "desc": [
     "A bearded man in a navy shirt follows the original performer’s sway, tilts his head and turns his palms up with a smile.",
@@ -5311,8 +5311,8 @@ window.LIBRARY = {
    "id": "X05",
    "ratio": 2.1904761904761907,
    "title": [
-    "A Chime at the Door",
-    "一声门铃"
+    "Doorbell Reaction Between Keyframes",
+    "首尾帧引导门铃反应"
    ],
    "desc": [
     "A chime sounds. The woman leans forward on the leather sofa to listen, then settles back with a faint smile.",
@@ -5351,8 +5351,8 @@ window.LIBRARY = {
    "id": "W01",
    "ratio": 2.4,
    "title": [
-    "Which Color?",
-    "配什么颜色？"
+    "Mandarin Dialogue from Text",
+    "文本生成普通话双人对白"
    ],
    "desc": [
     "The older tailor turns to his colleague to ask which color to use. Still looking down at the workbench, she picks red.",
@@ -5382,8 +5382,8 @@ window.LIBRARY = {
    "id": "X06",
    "ratio": 2.0454545454545454,
    "title": [
-    "The Golden Cup",
-    "金杯前的停顿"
+    "Hand Motion Between Keyframes",
+    "首尾帧约束手部动作"
    ],
    "desc": [
     "A young man leans closer as an elder holds a small golden cup. Footsteps sound outside, and the young man’s fingers stop just short of the rim.",
@@ -5422,8 +5422,8 @@ window.LIBRARY = {
    "id": "W07",
    "ratio": 2.4,
    "title": [
-    "A Bridge to the North",
-    "北边有座桥"
+    "Text-Generated Q&A",
+    "文本生成双人轮流问答"
    ],
    "desc": [
     "A surveyor looks up from the map and asks if they can cross the river. Her colleague tells her there’s a bridge to the north.",
@@ -5453,8 +5453,8 @@ window.LIBRARY = {
    "id": "Z04",
    "ratio": 2.4,
    "title": [
-    "The Dossier",
-    "呈上卷宗"
+    "Action Timing from Sound Effects",
+    "音效驱动脚步与放置动作"
    ],
    "desc": [
     "A courier approaches a wooden desk. The footsteps, rustling paper and heavy thump of the folder follow the supplied sound effects.",
@@ -5563,8 +5563,8 @@ window.LIBRARY = {
    "id": "Y10",
    "ratio": 0.5476190476190477,
    "title": [
-    "A Turn in Red Silk",
-    "红丝巾的回旋"
+    "Recasting a Dance Performance",
+    "舞蹈人物换角"
    ],
    "desc": [
     "A woman in a cream suit follows the original dancer’s steps and hand sweeps. Her red scarf swings as she pivots from side to side.",
@@ -5598,8 +5598,8 @@ window.LIBRARY = {
    "id": "W10",
    "ratio": 1.826086956521739,
    "title": [
-    "A Perfect Fit",
-    "正合适"
+    "German Speech from Text",
+    "文本生成德语对白"
    ],
    "desc": [
     "A furniture maker checks a chair and gives her verdict in German. She pauses before adding a quiet “Sehr gut.”",
@@ -5628,8 +5628,8 @@ window.LIBRARY = {
    "id": "B493",
    "ratio": 2.5833333333333335,
    "title": [
-    "Home So Soon?",
-    "怎么这么早回家"
+    "Two-Person Recasting with One Speaker",
+    "双人换角与单人发声控制"
    ],
    "desc": [
     "Two men in the park become a woman in a trench coat and a bearded librarian. Only the librarian speaks.",
@@ -5831,8 +5831,8 @@ window.LIBRARY = {
    "id": "X20",
    "ratio": 1.826086956521739,
    "title": [
-    "Curtain Call",
-    "谢幕"
+    "Synchronized Bow from Two Portraits",
+    "双人像引导同步鞠躬"
    ],
    "desc": [
     "A man in a checked jacket and a woman in yellow exchange a glance and bow together as the audience applauds.",
@@ -5873,8 +5873,8 @@ window.LIBRARY = {
    "id": "W05",
    "ratio": 1.826086956521739,
    "title": [
-    "Lantern at Dusk",
-    "纸灯亮了"
+    "Japanese Speech from Text",
+    "文本生成日语对白"
    ],
    "desc": [
     "A lantern lights up at dusk. The craftsman turns and quietly calls someone’s attention to it in Japanese.",
@@ -5902,8 +5902,8 @@ window.LIBRARY = {
    "id": "Y07",
    "ratio": 1.7916666666666667,
    "title": [
-    "The Wooden Floor",
-    "闻声抬眼"
+    "Head Motion and Gaze Transfer",
+    "头部动作与视线迁移"
    ],
    "desc": [
     "A muffled knock interrupts a woman at work. She looks toward the window, then lowers her gaze again.",
@@ -5943,8 +5943,8 @@ window.LIBRARY = {
    "id": "Z14",
    "ratio": 2.1052631578947367,
    "title": [
-    "A Sound in the Courtyard",
-    "庭院惊声"
+    "Last-Frame Control with a Mixed Track",
+    "尾帧与混合音轨控制"
    ],
    "desc": [
     "A woman clutches her robe and turns at a sound. As the score rises, she lowers her sleeve and faces her companion in the pose from the final frame.",
@@ -6059,8 +6059,8 @@ window.LIBRARY = {
    "id": "D-01",
    "ratio": 1.826086956521739,
    "title": [
-    "A High Five on Two Tracks",
-    "分轨击掌"
+    "Split into Two Pose Tracks",
+    "拆成两条骨架"
    ],
    "desc": [
     "Each friend follows a separate pose video. One lifts the other’s wrist and they high-five by the bicycle racks.",
@@ -6121,8 +6121,8 @@ window.LIBRARY = {
    "id": "Y13",
    "ratio": 1.826086956521739,
    "title": [
-    "An Evening Smile",
-    "夜色里的微笑"
+    "Two-Person Expression Transfer",
+    "双人表情迁移"
    ],
    "desc": [
     "With his arm around her shoulders, the man glances ahead and turns back to her. Both smile as traffic passes in the distance.",
@@ -6168,8 +6168,8 @@ window.LIBRARY = {
    "id": "Z07",
    "ratio": 2.736842105263158,
    "title": [
-    "Just Out of Reach",
-    "够不着"
+    "Speech-Driven Facial Animation",
+    "对白录音驱动表情生成"
    ],
    "desc": [
     "An elderly diner raises his chin and protests that the dish is out of reach. His complaint ends in a grin.",
@@ -6280,8 +6280,8 @@ window.LIBRARY = {
    "id": "Z27",
    "ratio": 2.1052631578947367,
    "title": [
-    "Who’s There?",
-    "谁呀？"
+    "Speech and Sound Effect Control",
+    "对白与音效分轨控制"
    ],
    "desc": [
     "A carpenter hears a creak outside his window. He calls out, glances to one side and waits.",
@@ -6474,8 +6474,8 @@ window.LIBRARY = {
    "id": "Z20",
    "ratio": 2.4,
    "title": [
-    "Osmanthus in Bloom",
-    "桂花又开了"
+    "Voice Transfer for an Invitation",
+    "指定音色生成邀请语"
    ],
    "desc": [
     "By a moon gate, a young woman invites her visitor to smell the osmanthus. She looks up at the orange blossoms with a smile.",
@@ -6586,8 +6586,8 @@ window.LIBRARY = {
    "id": "Z22",
    "ratio": 2.4,
    "title": [
-    "One More Turn",
-    "再上紧一圈"
+    "Voice Transfer for Instructions",
+    "指定音色生成操作说明"
    ],
    "desc": [
     "A watchmaker tells his customer that one more turn should get the watch running. He looks up, smiles and returns to his work.",
@@ -6698,8 +6698,8 @@ window.LIBRARY = {
    "id": "Y05",
    "ratio": 0.55,
    "title": [
-    "Trackside Warm-up",
-    "跑道上的热身"
+    "Motion Transfer to a Runner",
+    "健身动作换角与换景"
    ],
    "desc": [
     "A runner in blue brings a dancer’s steps to the track. He crosses his feet, then balances on one leg and reaches up with each hand in turn.",
@@ -6733,8 +6733,8 @@ window.LIBRARY = {
    "id": "X14",
    "ratio": 2.1904761904761907,
    "title": [
-    "Supper by Lamplight",
-    "灯下晚膳"
+    "Last-Frame Control of Dining Gestures",
+    "尾帧约束用餐动作"
    ],
    "desc": [
     "A dish clinks. The man in gold lifts a bite to inspect it, and the woman smiles over her bowl as the scene settles into the supplied final frame.",
@@ -6767,8 +6767,8 @@ window.LIBRARY = {
    "id": "X18",
    "ratio": 2.0,
    "title": [
-    "Footsteps in the Hall",
-    "门外的脚步"
+    "Last-Frame Control of a Head Turn",
+    "尾帧约束转头动作"
    ],
    "desc": [
     "Footsteps make the woman turn toward the doorway. As they fade, she faces the man again, exhales and lowers her gaze to match the final frame.",
@@ -6801,8 +6801,8 @@ window.LIBRARY = {
    "id": "Y04",
    "ratio": 2.4,
    "title": [
-    "One Quick Clap",
-    "赢了这一局"
+    "Recasting a Two-Person Reaction",
+    "双人换角与笑容保留"
    ],
    "desc": [
     "Two friends lean over a phone on the sofa. She sits back and claps once as he smiles at the screen.",
@@ -6836,8 +6836,8 @@ window.LIBRARY = {
    "id": "Z06b",
    "ratio": 2.0454545454545454,
    "title": [
-    "Every Second Counts",
-    "争分夺秒"
+    "Speech Timing from a Recording",
+    "录音驱动说话节奏"
    ],
    "desc": [
     "Inside a field tent, an expedition leader tells his team that every second counts. He pauses, then asks them to work together.",
@@ -6949,8 +6949,8 @@ window.LIBRARY = {
    "id": "L08",
    "ratio": 2.0,
    "title": [
-    "Under the White Sail",
-    "白帆之下"
+    "Walking with Reference Music",
+    "配乐引导行走生成"
    ],
    "desc": [
     "A man in a blue sweater slows beside a white sail. He looks up and smiles as a strip of turquoise water comes into view.",
@@ -7066,8 +7066,8 @@ window.LIBRARY = {
    "id": "G01b",
    "ratio": 1.6666666666666667,
    "title": [
-    "A Glance Across the River",
-    "望向对岸"
+    "Keyframe Animation with Music",
+    "首尾帧与配乐控制视线变化"
    ],
    "desc": [
     "A woman looks up from her phone toward the river. Her hair sweeps across her shoulders as she turns back to the screen.",
@@ -7188,8 +7188,8 @@ window.LIBRARY = {
    "id": "G07b",
    "ratio": 1.7916666666666667,
    "title": [
-    "Following the Blue Butterfly",
-    "目送蓝蝶"
+    "Gaze Tracking with Reference Music",
+    "人像与配乐引导视线跟随"
    ],
    "desc": [
     "A blue butterfly rises beside a white blossom. The woman follows it with her eyes and smiles as it flies out of view.",
@@ -7305,8 +7305,8 @@ window.LIBRARY = {
    "id": "G02",
    "ratio": 1.6666666666666667,
    "title": [
-    "Beyond the Sliding Screen",
-    "纸门之后"
+    "Character Exit with Reference Music",
+    "尾帧与配乐控制人物离场"
    ],
    "desc": [
     "A woman in an indigo kimono walks left across the sunlit room. She slips behind a sliding screen, leaving the garden in view.",
@@ -7421,8 +7421,8 @@ window.LIBRARY = {
    "id": "DVI03",
    "ratio": 2.6666666666666665,
    "title": [
-    "The Guest on the Left",
-    "左席来客"
+    "Enter from the Left",
+    "改为左侧入场"
    ],
    "desc": [
     "The man in dark blue walks in from the left and sits at the table. His companion steps closer and leans in to meet his gaze.",
@@ -7462,8 +7462,8 @@ window.LIBRARY = {
    "id": "DVA06",
    "ratio": 1.826086956521739,
    "title": [
-    "Plucked Strings by the Wall",
-    "城下拨弦"
+    "Switch to Plucked Strings",
+    "换拨弦配乐"
    ],
    "desc": [
     "A man with a bow and a woman in blue look up at the battlements as the camera slips past the tall grass.",
@@ -7593,8 +7593,8 @@ window.LIBRARY = {
    "id": "DVI09b",
    "ratio": 2.1052631578947367,
    "title": [
-    "Ready for a Ride?",
-    "准备出发了吗"
+    "New Departure Dialogue",
+    "换成出发前的问答"
    ],
    "desc": [
     "The driver asks if his passenger is ready for a ride. The engine turns over, and the passenger grins and calls out, “Let’s hit the road!”",
@@ -7645,8 +7645,8 @@ window.LIBRARY = {
    "id": "DVA10",
    "ratio": 2.4,
    "title": [
-    "Under Your Arm",
-    "在你胳膊底下"
+    "English to Mandarin",
+    "英语改为普通话"
    ],
    "desc": [
     "Over a jigsaw puzzle, the woman asks in Mandarin if a piece is missing. The man tells her to look under her arm, and she looks down with a grin.",
@@ -7682,8 +7682,8 @@ window.LIBRARY = {
    "id": "DVR13",
    "ratio": 2.0,
    "title": [
-    "Two Days Off",
-    "只想歇两天"
+    "New Request for Time Off",
+    "台词改为请假"
    ],
    "desc": [
     "The woman rests her arm along the sofa and tells the man beside her that she just wants two days off. He listens in silence.",
@@ -7740,8 +7740,8 @@ window.LIBRARY = {
    "id": "DVR07",
    "ratio": 1.826086956521739,
    "title": [
-    "Plans in the Greenhouse",
-    "温室里的图纸"
+    "Greenhouse Setting",
+    "换成温室"
    ],
    "desc": [
     "Beneath the glass roof, a young man turns a paper plan toward his colleague. She folds her arms as he lowers it.",
@@ -7782,8 +7782,8 @@ window.LIBRARY = {
    "id": "DVR17",
    "ratio": 2.142857142857143,
    "title": [
-    "A New Face, the Same Advice",
-    "同一句鼓励"
+    "Recast the Speaker",
+    "更换说话人"
    ],
    "desc": [
     "A woman with short silver hair and a teal blazer gives the same words of encouragement in Mandarin. She nods and ends with a small smile.",
@@ -7826,8 +7826,8 @@ window.LIBRARY = {
    "id": "Q04",
    "ratio": 2.0,
    "title": [
-    "He’s Fine",
-    "他没病"
+    "Three-Person Scene with Two Speakers",
+    "首帧引导三人场景双人发声"
    ],
    "desc": [
     "The woman holds the young man’s wrist and reassures him. The man by the cart says there is nothing wrong with him. She turns and replies, “I know.”",
@@ -8031,8 +8031,8 @@ window.LIBRARY = {
    "id": "DVA09",
    "ratio": 1.8695652173913044,
    "title": [
-    "A Deal by the Marina",
-    "码头边的约定"
+    "Marina Background",
+    "换成码头背景"
    ],
    "desc": [
     "White sailboats line the harbor behind the convertible. The driver raises his ringed hand as he asks for a show of good faith. His passenger rests a finger against his chin.",
@@ -8169,8 +8169,8 @@ window.LIBRARY = {
    "id": "DVA08",
    "ratio": 1.875,
    "title": [
-    "Waiting for Dinner",
-    "等你吃饭"
+    "New Reply from the Woman",
+    "改女方回答"
    ],
    "desc": [
     "The man explains that he was checking whether she was asleep. She lifts a white bowl and tells him she waited for him to come home for dinner.",
@@ -8380,8 +8380,8 @@ window.LIBRARY = {
    "id": "DVA05b",
    "ratio": 2.0,
    "title": [
-    "The Exam Room",
-    "考场里的报时"
+    "Exam Room Setting",
+    "换成考场"
    ],
    "desc": [
     "A man in a white training jacket looks up from a stack of papers and tells a student when he will mark the exam.",
@@ -8506,8 +8506,8 @@ window.LIBRARY = {
    "id": "DVR19",
    "ratio": 2.0,
    "title": [
-    "At the Design Desk",
-    "工作室里的选题会"
+    "Design Studio Setting",
+    "换成设计室"
    ],
    "desc": [
     "Surrounded by sketches and rolls of paper, the presenter lowers her pen to the desk. She looks up as she finishes describing next week’s feature.",
@@ -8551,8 +8551,8 @@ window.LIBRARY = {
    "id": "DVR03",
    "ratio": 1.7916666666666667,
    "title": [
-    "The Shop Bell",
-    "橱窗边的铃响"
+    "New Portrait in Plaid",
+    "换格纹外套人像"
    ],
    "desc": [
     "A woman in a plaid jacket stands beside a paper star. She glances up toward the street as a bell rings, then lowers her eyes again.",
@@ -8601,8 +8601,8 @@ window.LIBRARY = {
    "id": "DVR11",
    "ratio": 2.0,
    "title": [
-    "The Blue Ledger",
-    "蓝封账本"
+    "Replace the Left Portrait",
+    "更换左侧人像"
    ],
    "desc": [
     "A visitor in blue overalls watches the bookseller lift a ledger from its case. They look up from the blue cover and meet each other’s gaze.",
@@ -8658,8 +8658,8 @@ window.LIBRARY = {
    "id": "DVI25",
    "ratio": 2.4,
    "title": [
-    "More Than Fifty",
-    "五十多只"
+    "Report the Bird Count",
+    "台词改为报告数量"
    ],
    "desc": [
     "From a lakeside hide, the photographer listens to the geese and quietly reports his count.",
@@ -8694,8 +8694,8 @@ window.LIBRARY = {
    "id": "DVI17",
    "ratio": 2.1904761904761907,
    "title": [
-    "Was He Offside?",
-    "越位了吗"
+    "Ask About Offside",
+    "改问是否越位"
    ],
    "desc": [
     "The man in green asks if the player was offside. The woman shouts that the goal stands as the crowd starts to cheer.",
@@ -8731,8 +8731,8 @@ window.LIBRARY = {
    "id": "Q10",
    "ratio": 2.0,
    "title": [
-    "In the Back Seat",
-    "车里的钱"
+    "Motion Transfer with Three Audio Tracks",
+    "动作迁移与三轨音频控制"
    ],
    "desc": [
     "In the back seat of a moving car, a woman offers the man beside her some cash. He looks down, then turns to ask why.",
@@ -9031,8 +9031,8 @@ window.LIBRARY = {
    "id": "DVA01b",
    "ratio": 2.0416666666666665,
    "title": [
-    "A Second Voice at the Kiln",
-    "窑边的另一副声线"
+    "Use the Official’s Voice",
+    "换成官员音色"
    ],
    "desc": [
     "The potter judges the blue glaze and tells his apprentice when to open the kiln.",
@@ -9159,8 +9159,8 @@ window.LIBRARY = {
    "id": "DVA02b",
    "ratio": 2.125,
    "title": [
-    "A Brisk Order",
-    "开仓的急令"
+    "Use the Potter’s Voice",
+    "换成陶匠音色"
    ],
    "desc": [
     "The official calls for an attendant and orders the granary opened.",
@@ -9287,8 +9287,8 @@ window.LIBRARY = {
    "id": "DVR01",
    "ratio": 2.625,
    "title": [
-    "The Young Caller",
-    "街头的年轻人"
+    "Recast the Caller",
+    "更换接电话的人"
    ],
    "desc": [
     "A young man in an orange work jacket calls his father under the streetlights. He glances down as he lowers the phone.",
@@ -9331,8 +9331,8 @@ window.LIBRARY = {
    "id": "DVR09",
    "ratio": 2.736842105263158,
    "title": [
-    "A New Lookout",
-    "换人值班"
+    "Replace the Foreground Speaker",
+    "更换前景说话人"
    ],
    "desc": [
     "A dark-haired man in a gray coat turns to report a signal. His colleague in glasses watches from behind him.",
@@ -9389,8 +9389,8 @@ window.LIBRARY = {
    "id": "DVI13",
    "ratio": 1.826086956521739,
    "title": [
-    "A Tiny Umbrella",
-    "水母像把小伞"
+    "New Jellyfish Dialogue",
+    "改写女孩台词"
    ],
    "desc": [
     "The girl follows the jellyfish as it rises. She calls to her mother and compares it to a little umbrella.",
@@ -9432,8 +9432,8 @@ window.LIBRARY = {
    "id": "DVR08",
    "ratio": 1.826086956521739,
    "title": [
-    "A New Boatbuilder",
-    "换一位造船工"
+    "Recast the Person on the Right",
+    "更换右侧人物"
    ],
    "desc": [
     "A woman in a mustard shirt turns the plan toward her colleague, who folds her arms to study it.",
@@ -9474,8 +9474,8 @@ window.LIBRARY = {
    "id": "DVI12",
    "ratio": 1.7916666666666667,
    "title": [
-    "A Wave of the Hand",
-    "挥手拨开蒸汽"
+    "Wave Away the Steam",
+    "改为挥手扇蒸汽"
    ],
    "desc": [
     "As steam rises from the pot, the woman sweeps one hand toward the window. She smiles and leans in again.",
@@ -9516,8 +9516,8 @@ window.LIBRARY = {
    "id": "DVA11",
    "ratio": 2.4,
    "title": [
-    "Your Arm Ate It",
-    "被你胳膊吃了"
+    "Replace the Reply with a Joke",
+    "把回答换成玩笑"
    ],
    "desc": [
     "The woman asks about a missing puzzle piece. This time the young man jokes that her arm ate it.",
@@ -9553,8 +9553,8 @@ window.LIBRARY = {
    "id": "DVI04",
    "ratio": 2.6666666666666665,
    "title": [
-    "Pulling Back to the Courtyard",
-    "从近景拉回庭院"
+    "Add a Camera Pullback",
+    "改为镜头拉远"
    ],
    "desc": [
     "The camera pulls back from the seated man’s face to reveal a visitor hurrying toward his table.",
@@ -9594,8 +9594,8 @@ window.LIBRARY = {
    "id": "DVI18",
    "ratio": 2.1904761904761907,
    "title": [
-    "¡Dos minutos!",
-    "还剩两分钟！"
+    "English to Spanish",
+    "英语改为西班牙语"
    ],
    "desc": [
     "The man asks how much time is left in Spanish. His companion shouts “¡Dos minutos! ¡Vamos!” over the crowd.",
@@ -9631,8 +9631,8 @@ window.LIBRARY = {
    "id": "DVR18",
    "ratio": 2.142857142857143,
    "title": [
-    "Tomorrow’s Audition",
-    "明天的试镜"
+    "New Audition Dialogue",
+    "台词改为鼓励试镜"
    ],
    "desc": [
     "The woman nods and reassures her friend that tomorrow’s audition will go well.",
@@ -9675,8 +9675,8 @@ window.LIBRARY = {
    "id": "DVR20",
    "ratio": 2.0,
    "title": [
-    "A Decade Since the Move",
-    "老码头搬迁十周年"
+    "Change the Second Sentence",
+    "改第二句台词"
    ],
    "desc": [
     "The presenter takes notes and looks up as she introduces a report on the old wharf, ten years after the move.",
@@ -9720,8 +9720,8 @@ window.LIBRARY = {
    "id": "DVI14",
    "ratio": 1.826086956521739,
    "title": [
-    "A Golden Seahorse",
-    "金色海马"
+    "Replace Jellyfish with Seahorse",
+    "水母换成海马"
    ],
    "desc": [
     "A golden seahorse rises past the glass. The girl follows its curled tail with her eyes and calls out that it glows.",
@@ -9763,8 +9763,8 @@ window.LIBRARY = {
    "id": "Q01",
    "ratio": 2.75,
    "title": [
-    "Whose Noodles?",
-    "这碗面是谁的？"
+    "Recasting a Seated Conversation",
+    "双人对白场景换角"
    ],
    "desc": [
     "Two friends tease each other about a bowl of beef noodles. She gives him a light pat on the shoulder as he looks down and laughs.",
@@ -9804,8 +9804,8 @@ window.LIBRARY = {
    "id": "DVR04",
    "ratio": 1.7916666666666667,
    "title": [
-    "Outside the Florist’s",
-    "花店门外"
+    "Flower Shop Setting",
+    "换成花店"
    ],
    "desc": [
     "A bell rings beside a window full of red tulips. The woman glances up toward the street, then lowers her eyes again.",
@@ -9852,8 +9852,8 @@ window.LIBRARY = {
    "id": "DVR12",
    "ratio": 2.0,
    "title": [
-    "Inside the Vault",
-    "库房里的账本"
+    "Vault Setting",
+    "换成库房"
    ],
    "desc": [
     "The bookseller lifts a blue ledger from its case and turns it toward the woman. Brass drawers line the wall behind them.",
@@ -9906,8 +9906,8 @@ window.LIBRARY = {
    "id": "DVI22",
    "ratio": 2.4,
    "title": [
-    "The Dune in Watercolor",
-    "水彩沙丘"
+    "Switch to Watercolor",
+    "改为水彩风格"
    ],
    "desc": [
     "A blue figure walks along a ridge painted in ochre. As the sand clears, a trail of footprints comes back into view.",
@@ -9940,8 +9940,8 @@ window.LIBRARY = {
    "id": "DVI24",
    "ratio": 2.4,
    "title": [
-    "A Perch on a Green Hat",
-    "落在绿帽上的纸鸟"
+    "Make the Bird Land",
+    "改为纸鸟落在帽上"
    ],
    "desc": [
     "A white paper owl flutters down onto the traveler’s green hat and folds its wings. The lantern swings below.",
@@ -9974,8 +9974,8 @@ window.LIBRARY = {
    "id": "DVI16",
    "ratio": 2.0,
    "title": [
-    "A Forge Above the Pines",
-    "雪峰下的锻炉"
+    "Outdoor Forge Setting",
+    "换成露天锻炉"
    ],
    "desc": [
     "Against a snowy mountain skyline, the smith brings his hammer down once. Sparks scatter across the anvil.",
@@ -10016,8 +10016,8 @@ window.LIBRARY = {
    "id": "DVI26",
    "ratio": 2.4,
    "title": [
-    "By the Lake",
-    "湖边的观鸟帐篷"
+    "Lakeside Tent Setting",
+    "换成湖边帐篷"
    ],
    "desc": [
     "From a green tent overlooking the lake, a wildlife photographer hears the geese and remarks on their early return.",
@@ -10052,8 +10052,8 @@ window.LIBRARY = {
    "id": "DVR14",
    "ratio": 2.0,
    "title": [
-    "City Lights Behind the Sofa",
-    "沙发后的城市灯火"
+    "City Skyline Background",
+    "换成城市夜景"
    ],
    "desc": [
     "The woman tells her companion what she wants to do. City lights glow through the windows behind them.",
@@ -10110,8 +10110,8 @@ window.LIBRARY = {
    "id": "DVI10b",
    "ratio": 2.1052631578947367,
    "title": [
-    "Listen to That Engine",
-    "听这声音"
+    "English to Mandarin",
+    "英语改为普通话"
    ],
    "desc": [
     "The driver asks in Mandarin if the car will start. When the engine catches, his passenger grins and answers.",
@@ -10162,8 +10162,8 @@ window.LIBRARY = {
    "id": "DVR06",
    "ratio": 1.7916666666666667,
    "title": [
-    "Under the Overpass",
-    "高架桥下"
+    "Underpass Setting",
+    "换成高架桥下"
    ],
    "desc": [
     "A man in a red raincoat glances toward the right edge of the frame under a row of amber lights. Tires hiss on the wet road.",
@@ -10204,8 +10204,8 @@ window.LIBRARY = {
    "id": "DVR16",
    "ratio": 2.0833333333333335,
    "title": [
-    "Votes Under the Stars",
-    "星空下的选票"
+    "Planetarium Background",
+    "换成星空穹顶"
    ],
    "desc": [
     "Under a planetarium projection, two friends try to work out why their candidate got no votes.",
@@ -10258,8 +10258,8 @@ window.LIBRARY = {
    "id": "DVR10",
    "ratio": 2.736842105263158,
    "title": [
-    "Dawn on the Ice",
-    "晨光中的冰壁"
+    "Switch to Ice Cliffs at Dawn",
+    "换成晨光冰壁"
    ],
    "desc": [
     "A crewman turns to report a signal as blue ice comes into view through the windows. His colleague watches in silence.",
@@ -10314,8 +10314,8 @@ window.LIBRARY = {
    "id": "HSA10",
    "ratio": 1.826086956521739,
    "title": [
-    "The Corn Harvest",
-    "玉米落仓"
+    "Pouring Motion from Sound",
+    "倾倒音效驱动动作生成"
    ],
    "desc": [
     "A farmer tips a woven basket over a wooden bin. Corn tumbles out in a rush, followed by a few stray ears.",
@@ -10424,8 +10424,8 @@ window.LIBRARY = {
    "id": "HSA07",
    "ratio": 2.736842105263158,
    "title": [
-    "On the Mountain Pass",
-    "山间对质"
+    "Dialogue from Separate Speech Tracks",
+    "分轨对白驱动双人发言"
    ],
    "desc": [
     "The man in maroon demands an explanation. The man in blue lifts his chin and quietly denies the accusation.",
@@ -10622,8 +10622,8 @@ window.LIBRARY = {
    "id": "HSA02",
    "ratio": 2.0454545454545454,
    "title": [
-    "Under the Bamboo Eaves",
-    "竹亭观局"
+    "Motion Transfer with Mixed Audio",
+    "双人动作迁移与混音复用"
    ],
    "desc": [
     "Two elders follow a game just out of view. The man in red looks up as his companion turns toward him.",
@@ -10751,8 +10751,8 @@ window.LIBRARY = {
    "id": "HSA09",
    "ratio": 2.0,
    "title": [
-    "Outside the Darkroom",
-    "暗房门外"
+    "Speech and Door Sounds on Two Tracks",
+    "对白与关门声分轨控制"
    ],
    "desc": [
     "A man gives a quick reply, then turns as the darkroom door slides shut behind him.",
@@ -10945,8 +10945,8 @@ window.LIBRARY = {
    "id": "SVA04",
    "ratio": 2.4,
    "title": [
-    "Aboard the Night Train",
-    "夜车上的卷宗"
+    "Night Train Setting",
+    "换成夜班火车"
    ],
    "desc": [
     "A courier walks down a train carriage and drops a folder on the table by the window.",
@@ -11062,8 +11062,8 @@ window.LIBRARY = {
    "id": "HVA08",
    "ratio": 2.142857142857143,
    "title": [
-    "Jasmine in Bloom",
-    "茉莉开了"
+    "Voice Transfer for a Short Statement",
+    "指定音色生成短句"
    ],
    "desc": [
     "A woman looks up from the little white flowers on her windowsill and shares the news with a smile.",
@@ -11174,8 +11174,8 @@ window.LIBRARY = {
    "id": "HVA05",
    "ratio": 1.8695652173913044,
    "title": [
-    "And the Winner Is…",
-    "获奖的是……"
+    "Voice Transfer for an Announcement",
+    "指定音色生成英语报幕"
    ],
    "desc": [
     "A host looks up from the envelope and holds the audience in suspense before announcing the winning costume.",
@@ -11286,8 +11286,8 @@ window.LIBRARY = {
    "id": "HSA03",
    "ratio": 2.0454545454545454,
    "title": [
-    "Call It Ambition",
-    "这叫有理想"
+    "Portrait Animation with Mixed Audio",
+    "单人像与混合音轨驱动生成"
    ],
    "desc": [
     "A young man in sunglasses defends his ambition. A smile breaks through as the guitar plays on.",
@@ -11406,8 +11406,8 @@ window.LIBRARY = {
    "id": "HSA04",
    "ratio": 2.6842105263157894,
    "title": [
-    "A Familiar Photograph",
-    "这张照片在哪儿拍的"
+    "Two-Track Question and Answer",
+    "双轨录音驱动一问一答"
    ],
    "desc": [
     "A woman leans over a photograph and turns to ask where it was taken. Her companion answers as he studies the print.",
@@ -11606,8 +11606,8 @@ window.LIBRARY = {
    "id": "HSA01",
    "ratio": 2.6842105263157894,
    "title": [
-    "The Door Latch",
-    "门闩响了"
+    "First-Frame Animation with Mixed Audio",
+    "首帧与混合音轨驱动生成"
    ],
    "desc": [
     "A woman crosses a sunlit apartment. A metallic rattle brings her to a stop by the doorway.",
@@ -11722,8 +11722,8 @@ window.LIBRARY = {
    "id": "HSA05",
    "ratio": 2.6842105263157894,
    "title": [
-    "May I Start?",
-    "可以开始了吗"
+    "Speaker Turns from Two Recordings",
+    "双轨录音控制发言顺序"
    ],
    "desc": [
     "An apprentice asks if he can start. He repeats one word in his rush, and the potter answers with a nod and a quiet “可以”.",
@@ -11920,8 +11920,8 @@ window.LIBRARY = {
    "id": "SVA05",
    "ratio": 2.4,
    "title": [
-    "The Red Ledger",
-    "红封账本"
+    "Replace File with Ledger",
+    "卷宗换成账本"
    ],
    "desc": [
     "The courier sets a red ledger on the desk. Its cover springs up, then settles as he pulls his hand away.",
@@ -12037,8 +12037,8 @@ window.LIBRARY = {
    "id": "SVA02",
    "ratio": 1.875,
    "title": [
-    "A Brighter Reply",
-    "更明亮的回答"
+    "Change the Left Voice",
+    "换左侧音色"
    ],
    "desc": [
     "In the courtyard, the woman answers in a new voice. The man’s voice sample and both speakers’ words stay the same.",
@@ -12250,8 +12250,8 @@ window.LIBRARY = {
    "id": "TVA01",
    "ratio": 2.5833333333333335,
    "title": [
-    "The Librarian’s Voice",
-    "馆员的声音"
+    "Raspier Male Voice",
+    "换沙哑男声"
    ],
    "desc": [
     "The librarian asks why the star came home so early. The woman beside him listens in silence.",
@@ -12462,8 +12462,8 @@ window.LIBRARY = {
    "id": "CPL07",
    "ratio": 2.4,
    "title": [
-    "Can We Get Across?",
-    "能过去吗？"
+    "Mandarin to English",
+    "普通话改为英语"
    ],
    "desc": [
     "In a field tent, two surveyors discuss a river crossing in English. The man points out a bridge to the north.",
@@ -12499,8 +12499,8 @@ window.LIBRARY = {
    "id": "CPL01",
    "ratio": 2.4,
    "title": [
-    "A Book on Hold",
-    "留书"
+    "New Bookshop Dialogue",
+    "改为留书台词"
    ],
    "desc": [
     "The bookseller offers to set the book aside until tomorrow.",
@@ -12618,8 +12618,8 @@ window.LIBRARY = {
    "id": "CPL06",
    "ratio": 2.4,
    "title": [
-    "How’s the Engine?",
-    "引擎怎么样？"
+    "Ask About the Engine",
+    "改问引擎状况"
    ],
    "desc": [
     "The captain asks, “How’s the engine?” Her copilot replies, “Purring, ma’am.” The propeller grows louder.",
@@ -12655,8 +12655,8 @@ window.LIBRARY = {
    "id": "CPV08",
    "ratio": 1.7916666666666667,
    "title": [
-    "Silk in the Sunlight",
-    "日光下的织坊"
+    "Weaving Workshop Setting",
+    "换成织坊"
    ],
    "desc": [
     "A woman pauses over her fabric and looks up to the right. Sunlight filters through rows of red and turquoise silk.",
@@ -12703,8 +12703,8 @@ window.LIBRARY = {
    "id": "CPL08",
    "ratio": 2.4,
    "title": [
-    "Dark Green",
-    "墨绿，耐看！"
+    "Change the Color in the Reply",
+    "改回答中的颜色"
    ],
    "desc": [
     "The older tailor asks which color to use. His colleague keeps her eyes on the workbench and chooses dark green.",
@@ -12740,8 +12740,8 @@ window.LIBRARY = {
    "id": "CPM13",
    "ratio": 2.0,
    "title": [
-    "The Gold Envelope",
-    "金色信封"
+    "Replace the Left Portrait",
+    "更换左侧人像"
    ],
    "desc": [
     "A man in a plaid suit takes a gold envelope from a woman in pink. She looks up as he studies it.",
@@ -12806,8 +12806,8 @@ window.LIBRARY = {
    "id": "CPM16",
    "ratio": 2.4,
    "title": [
-    "Sails Beyond the Rocks",
-    "岩壁尽头的白帆"
+    "Seascape Outside the Train",
+    "窗外换成海面"
    ],
    "desc": [
     "Sunlight crosses a passenger’s face as the train clears the rock wall. White sails appear on the open sea.",
@@ -12923,8 +12923,8 @@ window.LIBRARY = {
    "id": "CPL05b",
    "ratio": 2.1052631578947367,
    "title": [
-    "A Secret Wish",
-    "不能说的愿望"
+    "Ask About a Wish",
+    "改问是否许愿"
    ],
    "desc": [
     "As a meteor crosses the sky, she asks if he made a wish. He pauses, then says he did but won’t tell her what it was.",
@@ -12974,8 +12974,8 @@ window.LIBRARY = {
    "id": "CPV09",
    "ratio": 2.0454545454545454,
    "title": [
-    "A Glint of Gold",
-    "金杯特写"
+    "Cut to a Close-Up",
+    "增加金杯特写"
    ],
    "desc": [
     "As footsteps approach, the camera cuts to the gold cup in the elder’s hand, then back to the two men.",
@@ -13021,8 +13021,8 @@ window.LIBRARY = {
    "id": "CPL11b",
    "ratio": 2.125,
    "title": [
-    "Open the Grain Stores",
-    "开仓令"
+    "Mandarin to English",
+    "普通话改为英语"
    ],
    "desc": [
     "The official calls for the steward in English, lowers his clasped hands and orders him to open the grain stores.",
@@ -13147,8 +13147,8 @@ window.LIBRARY = {
    "id": "CPV05",
    "ratio": 0.5476190476190477,
    "title": [
-    "A Turn in Sapphire",
-    "蓝裙回旋"
+    "Recast the Dancer",
+    "更换舞者"
    ],
    "desc": [
     "A silver-haired dancer in a sapphire dress turns on the wooden floor. Her red scarf swings out behind her as she turns back.",
@@ -13189,8 +13189,8 @@ window.LIBRARY = {
    "id": "CPV06",
    "ratio": 1.826086956521739,
    "title": [
-    "Autumn Above the Fog",
-    "雾上秋林"
+    "Peaks to Autumn Forest",
+    "雪峰换成秋林"
    ],
    "desc": [
     "As the cable car rises out of the fog, a hillside of red and orange trees comes into view. The woman turns to the window.",
@@ -13239,8 +13239,8 @@ window.LIBRARY = {
    "id": "CPV07",
    "ratio": 2.1904761904761907,
    "title": [
-    "Listening Closely",
-    "侧耳细听"
+    "Raise a Hand to Listen",
+    "改为抬手细听"
    ],
    "desc": [
     "At the sound of a chime, the woman turns to the right and cups a hand behind her ear. She lowers it and settles back into the sofa.",
@@ -13286,8 +13286,8 @@ window.LIBRARY = {
    "id": "CPL09",
    "ratio": 2.0833333333333335,
    "title": [
-    "Two More Votes",
-    "我还拉了两票"
+    "Change the Second Reply",
+    "改右侧男子回答"
    ],
    "desc": [
     "The man on the left asks why Feng got no votes. His friend says he persuaded two more people to vote for Feng.",
@@ -13340,8 +13340,8 @@ window.LIBRARY = {
    "id": "CPL10b",
    "ratio": 2.0416666666666665,
    "title": [
-    "Let It Cool",
-    "等火退了"
+    "Mandarin to English",
+    "普通话改为英语"
    ],
    "desc": [
     "The potter studies the blue glaze, looks up at his apprentice and tells him to let the kiln cool before opening it.",
@@ -13466,8 +13466,8 @@ window.LIBRARY = {
    "id": "CPV04",
    "ratio": 1.826086956521739,
    "title": [
-    "Tea by Lantern Light",
-    "灯下奉茶"
+    "Lantern-Lit Setting",
+    "换成灯下场景"
    ],
    "desc": [
     "Under rows of red lanterns, a masked man carries a bowl of tea toward the woman waiting by a pillar.",
@@ -13520,8 +13520,8 @@ window.LIBRARY = {
    "id": "CPV03",
    "ratio": 2.1904761904761907,
    "title": [
-    "She Gets Up at the Sound of Thunder",
-    "她闻雷起身"
+    "Switch Who Stands Up",
+    "改为女方起身"
    ],
    "desc": [
     "Thunder rolls. The woman rises beside the red handbag and turns to the window. The man stays on the sofa.",
@@ -13561,8 +13561,8 @@ window.LIBRARY = {
    "id": "CPM08b",
    "ratio": 2.125,
    "title": [
-    "The Official in Blue",
-    "蓝袍官员"
+    "Replace the Official’s Portrait",
+    "更换官员人像"
    ],
    "desc": [
     "An official in a blue brocade robe lowers his clasped hands and orders the grain released that day.",
@@ -13690,8 +13690,8 @@ window.LIBRARY = {
    "id": "CPL04",
    "ratio": 1.875,
    "title": [
-    "Why He Didn’t Knock",
-    "为何没敲门"
+    "New Reply from the Man",
+    "改男方回答"
    ],
    "desc": [
     "The man gestures toward the window as he explains why he didn’t knock. The woman lifts a basin and tells him she’s worried about Abi.",
@@ -13901,8 +13901,8 @@ window.LIBRARY = {
    "id": "CPM05",
    "ratio": 1.7916666666666667,
    "title": [
-    "A Sound by the Window",
-    "窗边的声响"
+    "New Portrait in Red",
+    "换红衣女子人像"
    ],
    "desc": [
     "A woman in a burgundy robe pauses at a soft knock. She glances up toward the window, then returns to her work.",
@@ -13951,8 +13951,8 @@ window.LIBRARY = {
    "id": "CPM06",
    "ratio": 1.826086956521739,
    "title": [
-    "The Guest in Russet",
-    "湖亭红衣客"
+    "Replace the Guest’s Portrait",
+    "更换客人人像"
    ],
    "desc": [
     "A woman in a russet robe holds a hand to her lips as a masked man approaches with a bowl of tea.",
@@ -14008,8 +14008,8 @@ window.LIBRARY = {
    "id": "CPV11",
    "ratio": 0.5476190476190477,
    "title": [
-    "A Playful Shrug",
-    "笑着摊手"
+    "Recast with a Text Prompt",
+    "用文字更换人物"
    ],
    "desc": [
     "An older man in an orange shirt smiles at the camera, tilts his head and turns his palms up in a shrug.",
@@ -14050,8 +14050,8 @@ window.LIBRARY = {
    "id": "CPM10",
    "ratio": 1.826086956521739,
    "title": [
-    "Through the Blue Tunnel",
-    "蓝色隧道"
+    "Replace the Right Portrait",
+    "更换右侧人像"
    ],
    "desc": [
     "A woman with a short black bob looks up as a ray passes over the glass tunnel. She turns to the right to follow its tail.",
@@ -14101,8 +14101,8 @@ window.LIBRARY = {
    "id": "CPM01",
    "ratio": 2.4,
    "title": [
-    "A Different Voice at the Bookshop",
-    "换一种声音留灯"
+    "Change the Voice Sample",
+    "更换参考音色"
    ],
    "desc": [
     "The bookseller looks up and smiles as she reassures a customer that the light by the door is still on.",
@@ -14222,8 +14222,8 @@ window.LIBRARY = {
    "id": "CPM03",
    "ratio": 2.5833333333333335,
    "title": [
-    "A Brighter Voice",
-    "馆员的声音"
+    "Brighter Male Voice",
+    "换明亮男声"
    ],
    "desc": [
     "With his arms folded, the librarian asks why the star came home so early. The listener glances away.",
@@ -14434,8 +14434,8 @@ window.LIBRARY = {
    "id": "CPM12",
    "ratio": 1.826086956521739,
    "title": [
-    "A New Partner on Stage",
-    "谢幕时的新搭档"
+    "Replace the Stage Partner",
+    "更换舞台搭档"
    ],
    "desc": [
     "The man in glasses exchanges a glance with his partner. They turn to the audience, bow and smile as the applause continues.",
@@ -14485,8 +14485,8 @@ window.LIBRARY = {
    "id": "CPM14",
    "ratio": 2.0,
    "title": [
-    "In the Conservatory",
-    "温室里的请柬"
+    "Conservatory Setting",
+    "换成玻璃温室"
    ],
    "desc": [
     "In a sunlit conservatory, a woman in pink holds out a gold envelope. The man takes it and looks down while she watches him.",
@@ -14548,8 +14548,8 @@ window.LIBRARY = {
    "id": "VMR09",
    "ratio": 1.8,
    "title": [
-    "A Toast",
-    "为重逢干杯"
+    "Voice and Music for a Toast",
+    "音色与配乐引导祝酒词"
    ],
    "desc": [
     "A man in a cream suit looks up from the table and proposes a toast to old friends.",
@@ -14748,8 +14748,8 @@ window.LIBRARY = {
    "id": "VMU01",
    "ratio": 1.8,
    "title": [
-    "A Window for Two",
-    "靠窗的座位"
+    "Voice and Music for a Greeting",
+    "音色与配乐引导迎客对白"
    ],
    "desc": [
     "A woman looks up with a smile and tells a friend she saved them a seat by the window.",
@@ -14948,8 +14948,8 @@ window.LIBRARY = {
    "id": "VMY05",
    "ratio": 1.8,
    "title": [
-    "Seashells",
-    "去捡贝壳"
+    "Spoken Invitation with Reference Music",
+    "音色与配乐引导邀请语"
    ],
    "desc": [
     "On a terrace overlooking the bay, a man grins and invites a friend to collect seashells.",
@@ -15148,8 +15148,8 @@ window.LIBRARY = {
    "id": "VMY12",
    "ratio": 1.8,
    "title": [
-    "First Brew",
-    "新茶"
+    "Voice and Music for Tea Service",
+    "音色与配乐引导请茶对白"
    ],
    "desc": [
     "A man looks up from the table and invites his guest to try the new tea.",
@@ -15348,8 +15348,8 @@ window.LIBRARY = {
    "id": "VMR04",
    "ratio": 1.8,
    "title": [
-    "The Encore",
-    "再来一首"
+    "Stage Dialogue with Two Voices and Music",
+    "舞台对白的双音色与配乐控制"
    ],
    "desc": [
     "Under warm stage lights, a woman asks the man beside her if he wants to hear more. He nods and asks for another song.",
@@ -15641,8 +15641,8 @@ window.LIBRARY = {
    "id": "G08b",
    "ratio": 1.7916666666666667,
    "title": [
-    "After the Last Bell",
-    "放学后的教室"
+    "Last-Frame Exit with Music",
+    "尾帧与配乐引导走出教室"
    ],
    "desc": [
     "A student with a yellow backpack looks back across the desks, walks past the camera and leaves the classroom empty.",
@@ -15757,8 +15757,8 @@ window.LIBRARY = {
    "id": "L01",
    "ratio": 2.7083333333333335,
    "title": [
-    "Out of the Smoke",
-    "烟中起身"
+    "Motion Transfer with Reference Music",
+    "动作迁移与配乐控制"
    ],
    "desc": [
     "A man in a plaid shirt crouches in the smoke. He looks down past his shoulder, then rises and turns toward the light.",
@@ -15881,8 +15881,8 @@ window.LIBRARY = {
    "id": "B143",
    "ratio": 2.0,
    "title": [
-    "Something of My Own",
-    "想做的事"
+    "Speaker and Listener Motion Transfer",
+    "说话人与听者动作迁移"
    ],
    "desc": [
     "Two portraits replace the actors on the sofa while the silent clip guides the woman’s glance and the man’s reaction.",
@@ -15932,8 +15932,8 @@ window.LIBRARY = {
    "id": "Y03",
    "ratio": 1.7916666666666667,
    "title": [
-    "Under the Green Light",
-    "绿灯下"
+    "Text-Guided Actor Replacement",
+    "文本指定人物替换"
    ],
    "desc": [
     "A man in a red raincoat takes the woman’s place. He glances to the right as tires sweep past on the wet street.",
@@ -15967,8 +15967,8 @@ window.LIBRARY = {
    "id": "E2-04",
    "ratio": 1.8695652173913044,
    "title": [
-    "A Change of Heart",
-    "笑意渐收"
+    "Speech and Final Expression Control",
+    "尾帧与录音约束表情变化"
    ],
    "desc": [
     "Her smile fades over the recorded line as she turns toward the pose in the final frame.",
@@ -16085,8 +16085,8 @@ window.LIBRARY = {
    "id": "B90",
    "ratio": 1.7916666666666667,
    "title": [
-    "Lost in Thought",
-    "出神"
+    "Portrait-Guided Head Turn",
+    "人像引导转头动作"
    ],
    "desc": [
     "A woman in a cream sweater turns away from the light.",
@@ -16120,8 +16120,8 @@ window.LIBRARY = {
    "id": "B414",
    "ratio": 1.7916666666666667,
    "title": [
-    "A Second Look",
-    "从文件上抬眼"
+    "Recasting with Source Audio",
+    "保留原声换角"
    ],
    "desc": [
     "A silver-haired woman takes the reader’s place. Her glance and the sound of the folder follow the source clip.",
@@ -16238,8 +16238,8 @@ window.LIBRARY = {
    "id": "R13",
    "ratio": 0.55,
    "title": [
-    "Lakeside Hop",
-    "湖边轻跳"
+    "Dance Transfer to a New Setting",
+    "跨场景舞步迁移"
    ],
    "desc": [
     "The dancer steps out, lifts a knee and reaches forward, following the performer in the white suit.",
@@ -16279,8 +16279,8 @@ window.LIBRARY = {
    "id": "MV04",
    "ratio": 2.1904761904761907,
    "title": [
-    "The 9:40 Departure",
-    "九点四十开"
+    "Voice Transfer to a Ticket Clerk",
+    "指定音色播报发车时间"
    ],
    "desc": [
     "A ticket clerk looks up at a traveler and gives him the next departure time.",
@@ -16398,8 +16398,8 @@ window.LIBRARY = {
    "id": "MV07",
    "ratio": 2.1904761904761907,
    "title": [
-    "Dinner Is Almost Ready",
-    "饭马上就好"
+    "Portrait and Voice Control",
+    "人像与音色联合控制"
    ],
    "desc": [
     "An older woman reminds someone to wash up before dinner. She smiles and looks back down at a basket of beans.",
@@ -16517,8 +16517,8 @@ window.LIBRARY = {
    "id": "G06",
    "ratio": 2.0,
    "title": [
-    "Under the Moving Sky",
-    "流光穹顶"
+    "Portrait and Music in a Tracking Shot",
+    "人像与配乐引导跟拍"
    ],
    "desc": [
     "A man in a gray sweater slows beneath a planetarium dome. A band of projected stars sweeps across his shoulder and cheek as he looks up.",
@@ -16634,8 +16634,8 @@ window.LIBRARY = {
    "id": "B53",
    "ratio": 2.3333333333333335,
    "title": [
-    "At the Tea Table",
-    "茶桌轻响"
+    "Portrait-Guided Tea Service",
+    "人像引导茶桌动作与音效"
    ],
    "desc": [
     "The young man from the portrait sits across from an older man. Each movement of the teaware brings a soft clink.",
@@ -16669,8 +16669,8 @@ window.LIBRARY = {
    "id": "B100",
    "ratio": 2.375,
    "title": [
-    "Breakfast by the Window",
-    "窗边早餐"
+    "Eating Motion from a Portrait",
+    "人像引导进食动作"
    ],
    "desc": [
     "The camera follows a boy to the table and settles as he reaches into the cereal bowl.",
@@ -16704,8 +16704,8 @@ window.LIBRARY = {
    "id": "R01",
    "ratio": 2.0,
    "title": [
-    "Opening Night",
-    "首演之夜"
+    "Object Handoff with Two Pose Tracks",
+    "双人分轨姿态控制物品交接"
    ],
    "desc": [
     "Two separate pose tracks guide a handoff in a theatre foyer. The man takes the gold envelope and looks down at it.",
@@ -16760,8 +16760,8 @@ window.LIBRARY = {
    "id": "B22",
    "ratio": 1.7916666666666667,
    "title": [
-    "Before the Scan",
-    "检查前"
+    "Assisted Motion from Two Portraits",
+    "双人像引导搀扶动作"
    ],
    "desc": [
     "A clinician supports a patient as he leans back onto the scanner table.",
@@ -16802,8 +16802,8 @@ window.LIBRARY = {
    "id": "EXT-46-2",
    "ratio": 2.238095238095238,
    "title": [
-    "Behind the Counter",
-    "柜台后的掌柜"
+    "Motion Transfer with Props and Speech",
+    "道具与对白引导动作迁移"
    ],
    "desc": [
     "Two portraits, an abacus and a landscape painting change the scene as the shopkeeper rises to ask a question.",
@@ -16945,8 +16945,8 @@ window.LIBRARY = {
    "id": "C16b",
    "ratio": 2.1052631578947367,
    "title": [
-    "A Shooting Star",
-    "一道流星"
+    "Two-Person Dialogue and Shared Gaze",
+    "双人对白与共同视线生成"
    ],
    "desc": [
     "A streak of light crosses the palace sky. She turns to ask if he saw it. He answers, and they both look up again.",
@@ -16990,8 +16990,8 @@ window.LIBRARY = {
    "id": "B94",
    "ratio": 1.5833333333333333,
    "title": [
-    "A Hesitant Question",
-    "欲言又止"
+    "Portrait-Guided Speech and Pointing",
+    "人像引导说话与指向动作"
    ],
    "desc": [
     "A railway worker points both ways as she stammers out a question. Her colleague turns to listen.",
@@ -17028,8 +17028,8 @@ window.LIBRARY = {
    "id": "B154",
    "ratio": 2.0833333333333335,
    "title": [
-    "The Missing Votes",
-    "选票去哪了"
+    "Dialogue Motion Transfer",
+    "双人对话动作迁移"
    ],
    "desc": [
     "One man asks why Feng got no votes. His friend turns to him and says he voted for Feng too.",
@@ -17076,8 +17076,8 @@ window.LIBRARY = {
    "id": "X19",
    "ratio": 1.826086956521739,
    "title": [
-    "Above the Clouds",
-    "穿出云层"
+    "Coordinated Gaze from Two Portraits",
+    "双人像引导同步转头"
    ],
    "desc": [
     "A woman in red looks up through the cable car window. Her companion follows her gaze as the fog clears and snowy peaks come into view.",
@@ -17119,8 +17119,8 @@ window.LIBRARY = {
    "id": "B503",
    "ratio": 1.875,
    "title": [
-    "Still Awake",
-    "还没睡"
+    "Recasting with Two Reference Voices",
+    "双人换角与双音色控制"
    ],
    "desc": [
     "He explains that he was checking whether she was asleep. She looks down at the bowl and tells him what kept her awake.",
