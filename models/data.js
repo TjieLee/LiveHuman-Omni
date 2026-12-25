@@ -3,8 +3,8 @@ window.MODEL_CASES = [
   "id": "B7",
   "slug": "dining",
   "tab": [
-   "Dining car",
-   "餐车里的两人"
+   "Two-Person Placement",
+   "双人位置控制"
   ],
   "guide": [
    "Who picks up the white napkin? The woman in green should sit in front, with the woman in the printed top at the table behind her.",
@@ -79,14 +79,18 @@ window.MODEL_CASES = [
     "seconds": 11.03,
     "gain": 0.537
    }
+  ],
+  "focus": [
+   "Two portrait references",
+   "前后景人像"
   ]
  },
  {
   "id": "B548",
   "slug": "glance",
   "tab": [
-   "Turning back",
-   "回头一笑"
+   "Head Turn Transfer",
+   "转头动作迁移"
   ],
   "guide": [
    "The voice sample is a greeting. Listen for the new words about the landscape and compare her turn at 3.5 seconds with the source video.",
@@ -173,14 +177,18 @@ window.MODEL_CASES = [
   "cue": [
    "cross",
    2.6
+  ],
+  "focus": [
+   "Cross-pair voice",
+   "参考音色说新台词"
   ]
  },
  {
   "id": "B529",
   "slug": "lookup",
   "tab": [
-   "Looking up",
-   "抬眼回答"
+   "Gaze Transfer",
+   "视线迁移"
   ],
   "guide": [
    "Compare how far she bows her head at 2 seconds and when she looks up. Listen for “赞成我上书” in the voice from the greeting.",
@@ -267,14 +275,18 @@ window.MODEL_CASES = [
   "cue": [
    "cross",
    5.2
+  ],
+  "focus": [
+   "Cross-pair voice",
+   "参考音色说新台词"
   ]
  },
  {
   "id": "B64",
   "slug": "listener",
   "tab": [
-   "On the phone",
-   "只听不说"
+   "Off-Screen Speech",
+   "画外说话人控制"
   ],
   "guide": [
    "The voice comes from the other end of the call. Watch the man’s lips as he glances up from the monitor and then looks down again.",
@@ -341,14 +353,18 @@ window.MODEL_CASES = [
     "seconds": 14.03,
     "gain": 0.6683
    }
+  ],
+  "focus": [
+   "Silent listener on screen",
+   "画面内人物静默"
   ]
  },
  {
   "id": "B511",
   "slug": "pause",
   "tab": [
-   "A quiet pause",
-   "片刻停顿"
+   "Cross-Lingual Voice",
+   "跨语言音色迁移"
   ],
   "guide": [
    "The left voice sample is in Mandarin. Listen for the first Korean word, “어머니”, after the pause. Watch who looks up at the end.",
@@ -444,14 +460,18 @@ window.MODEL_CASES = [
   "cue": [
    "cross",
    1.8
+  ],
+  "focus": [
+   "Mandarin to Korean",
+   "普通话到韩语"
   ]
  },
  {
   "id": "B151",
   "slug": "bridge",
   "tab": [
-   "Bridge lights",
-   "夜桥对话"
+   "Two-Person Recast",
+   "双人换角"
   ],
   "guide": [
    "Match both men to the portraits by their hair and shirts. Watch the man in the white T-shirt look up to reply.",
@@ -537,14 +557,18 @@ window.MODEL_CASES = [
     "seconds": 10.03,
     "gain": 0.6918
    }
+  ],
+  "focus": [
+   "Dialogue motion transfer",
+   "对话动作迁移"
   ]
  },
  {
   "id": "B115",
   "slug": "advice",
   "tab": [
-   "A close conversation",
-   "交谈近景"
+   "Facial Motion Transfer",
+   "面部动作迁移"
   ],
   "guide": [
    "Match the speaker on the right to the portrait. Watch her eyebrows and lips as she says “以自我世界为中心” and pauses.",
@@ -622,14 +646,18 @@ window.MODEL_CASES = [
     "seconds": 7.04,
     "gain": 0.7413
    }
+  ],
+  "focus": [
+   "Speaker recasting",
+   "说话人换角"
   ]
  },
  {
   "id": "B525",
   "slug": "question",
   "tab": [
-   "A new question",
-   "换声提问"
+   "Male Voice Transfer",
+   "男声音色迁移"
   ],
   "guide": [
    "The sample is a greeting. Listen for the same voice asking where he will go next. Compare the dip of the head with the source at 4 seconds.",
@@ -716,14 +744,18 @@ window.MODEL_CASES = [
   "cue": [
    "cross",
    5.5
+  ],
+  "focus": [
+   "New speaker & script",
+   "更换人物和台词"
   ]
  },
  {
   "id": "B170",
   "slug": "window",
   "tab": [
-   "A call by the window",
-   "窗边来电"
+   "Gesture Transfer",
+   "手势迁移"
   ],
   "guide": [
    "Compare the caller with the portrait. Watch how she holds the phone and folds her other arm as she says “我马上下来”.",
@@ -801,14 +833,18 @@ window.MODEL_CASES = [
     "seconds": 7.04,
     "gain": 0.4519
    }
+  ],
+  "focus": [
+   "Hand and arm motion",
+   "手持电话动作"
   ]
  },
  {
   "id": "B596",
   "slug": "woodland",
   "tab": [
-   "Woodland path",
-   "林间换景"
+   "Background Swap",
+   "背景替换"
   ],
   "guide": [
    "Play the source to hear the Korean dialogue. In the woods, check who looks down at the brochure at 2 seconds and up to the right at 4.",
@@ -887,6 +923,10 @@ window.MODEL_CASES = [
     "seconds": 8.03,
     "gain": 1.9275
    }
+  ],
+  "focus": [
+   "Original audio retained",
+   "保留原声"
   ]
  }
 ];

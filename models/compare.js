@@ -429,14 +429,6 @@ function createModelWall(cases){
   if(item!==current)render(item);
   setHash('#models/'+item.slug);
  }
- function exampleType(item){
-  if(item.cue?.[0]==='soundtrack')return tx('Lip sync','音轨驱动口型');
-  if(item.cue?.[0]==='cross')return tx('Cross-pair voice','跨配音色');
-  if(item.refs.some(r=>r.withAudio)&&!item.refs.some(r=>r.kind==='image'))return tx('Appearance edit','外观编辑');
-  if(item.refs.some(r=>r.withAudio)&&item.refs.some(r=>r.kind==='image'))return tx('Background edit','背景替换');
-  if(item.refs.some(r=>r.kind==='video'))return tx('Motion transfer','动作迁移');
-  return item.refs.length===2?tx('Two portraits','双人像'):tx('One portrait','单人像');
- }
  prev.onclick=()=>choose(cases.indexOf(current)-1);
  next.onclick=()=>choose(cases.indexOf(current)+1);
  picker.onchange=()=>choose(picker.selectedIndex);
@@ -462,7 +454,7 @@ function createModelWall(cases){
   label(prev,tx('Previous example','上一组对比'));label(next,tx('Next example','下一组对比'));
   for(const [i,s] of cases.entries()){
    const b=tabs.children[i];
-   const type=exampleType(s);
+   const type=s.focus[lang];
    const hasVoice=s.cue?.[0]==='cross'&&s.refs.some(r=>r.kind==='audio');
    b.textContent=s.tab[lang];b.dataset.type=type;
    b.classList.toggle('mc-cross',hasVoice);
@@ -471,9 +463,7 @@ function createModelWall(cases){
     title.innerHTML=icon('waveform');
     title.append(b.firstChild);
    }
-   const detail=hasVoice?tx('New dialogue in a reference voice','用参考音色说新台词'):
-    s.refs.some(r=>r.withAudio)?tx('Background edit with source audio','换背景并保留原片声音'):type;
-   label(b,s.tab[lang]+' · '+detail);
+   label(b,s.tab[lang]+' · '+type);
    b.setAttribute('aria-pressed',String(item===s));b.tabIndex=item===s?0:-1;
 
    picker.options[i].text=s.tab[lang]+(s===item?'':' · '+type);

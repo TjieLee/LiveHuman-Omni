@@ -161,14 +161,14 @@ function levelFor(el,gain){
 }
 
 const spotlight={
- C03:['image','One portrait sets the girl’s appearance.','女孩的长相来自一张人像照。'],
- 'NRV-04':['transfer','Two new actors mirror the original moves.','两张人物照复现棋局中的起身与后仰。'],
- Z17:['audioVoice','A voice sample guides a new line.','店主用参考音色说出一句新台词。'],
- B275:['dialogue','Each speaker has a separate voice sample.','两人轮流说话，各有一份音色参考。'],
- 'F-01':['pose','Each woman follows her own pose track.','两条骨架分别控制两人的动作。'],
- 'APP-07-1':['first','The opening frame sets up a card exchange.','用一张首帧图生成递卡的过程。'],
- Y22:['edit','A new actor repeats the caller’s gestures.','按文字描述换角，保留接电话的动作。'],
- T01b:['text','A text prompt sets the scene and voice.','仅用文字生成渔港画面和渔民的喊声。']
+ C03:['image','A single portrait guides the girl’s appearance.','一张参考图指定女孩的外貌和服饰。'],
+ 'NRV-04':['transfer','Two new actors follow the players’ movements.','两位新角色复现棋盘前的起身和后仰。'],
+ Z17:['audioVoice','The shopkeeper speaks new words in the reference voice.','店主用参考录音里的音色说出新台词。'],
+ B275:['dialogue','Each speaker has a portrait and a voice sample.','两位说话人各有一张人像和一段音色参考。'],
+ 'F-01':['pose','Each woman follows her own pose track.','两条骨架分别控制两位女子的动作。'],
+ 'APP-07-1':['first','The opening image sets up the card exchange.','首帧确定递卡前的人物和构图。'],
+ Y22:['edit','A new caller follows the motion in the reference video.','文字指定新角色，参考视频控制通话动作。'],
+ T01b:['text','The prompt specifies the fisherman, his words and the harbor.','提示词指定渔民、台词和港口场景。']
 };
 const reel=Object.keys(spotlight).map(find).filter(c=>scenes.includes(c));
 if(!reel.length)reel.push(...scenes.slice(0,8));
@@ -897,10 +897,10 @@ const dimensionName=key=>dimensionNames[key]?.[lang]||words[key]?.[lang]||key;
 const variantTotal=n=>n+' '+tr(n===1?'version':'versions');
 
 const rowHighlights=[
- {base:'Y08',takes:['DVR03','DVR04'],title:['Portrait & setting','人物与场景'],
+ {base:'Y08',takes:['DVR03','DVR04'],title:['Vary the Portrait or Setting','更换人像或场景'],
   note:['One reference video guides the glance toward the bell.','三版都跟随同一段参考视频，在铃响时抬眼。'],
   captions:[['Base version','基础版'],['New portrait','换人像'],['New setting','换场景']]},
- {base:'Z17',takes:['CPM01','CPL01'],title:['Voice & dialogue','音色与台词'],
+ {base:'Z17',takes:['CPM01','CPL01'],title:['Vary the Voice or Dialogue','更换音色或台词'],
   note:['The last clip uses the first voice to say something new.','第三版沿用第一版的音色，换了一句台词。'],
   captions:[['Base version','基础版'],['New voice','换音色'],['New dialogue','换台词']]}
 ];
@@ -971,7 +971,7 @@ function appendVariantRow(base){
  const intro=group('variantIntro',row);
  const title=textNode(intro,'h3',(highlight?.title||base.title)[lang]);
  const changes=[...new Set(versions.map(c=>dimensionName(c.variation.dimension)))];
- textNode(intro,'p',highlight?.note[lang]||changes.join(' · '));
+ textNode(intro,'p',highlight?.note[lang]||tr('change')+' · '+changes.join(' · '));
  const tools=group('variantActions',intro),play=group('rowPlay',tools,'button'),inputs=group('rowInputs',tools,'button');
  play.innerHTML=icon('play');textNode(play,'span',tr('playRow'));
  inputs.innerHTML=icon('panels');textNode(inputs,'span',tr('pairInputs'));
@@ -997,7 +997,7 @@ function appendVariantRow(base){
   const name=group('variantCaption',button,'span'),speaker=group('',name,'i');
   const caption=highlight?.captions[i][lang]||(i?clip.title[lang]:tr('originalTake'));
   textNode(name,'span',caption);
-  button.dataset.clip=clip.id;label(button,caption+' · '+clip.title[lang]);
+  button.dataset.clip=clip.id;label(button,caption+' · '+base.title[lang]);
   button.onclick=()=>activate(i);
   return {clip,button,frame,speaker};
  });
@@ -1103,7 +1103,7 @@ function variationView(initial){
   b.dataset.base=source.id;
   const img=group('',b,'img');img.src=source.poster;img.alt='';img.loading='lazy';
   const name=group('',b,'span');
-  textNode(name,'strong',source.title[lang]);textNode(name,'small',tr(section(source))+' · '+variantTotal(versions.length));
+  textNode(name,'strong',source.title[lang]);textNode(name,'small',[...new Set(versions.map(v=>dimensionName(v.variation.dimension)))].join(' · ')+' · '+variantTotal(versions.length));
   b.title=source.title[lang];b.onclick=()=>openSource(source);
   const options=group('',picker,'optgroup');options.label=source.title[lang];options.dataset.base=source.id;
   const dimensionsForSource=new Map();byDimension.set(source.id,dimensionsForSource);
