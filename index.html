@@ -18,16 +18,31 @@
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=tasks1">
 <link rel="stylesheet" href="models/compare.css?v=tasks1">
-<link rel="preload" href="posters/C03.jpg" as="image">
-<script src="library.js?v=tasks1" defer></script>
+<script>
+if(!location.hash||location.hash==='#showcase'){
+ const cover=document.createElement('link');
+ cover.rel='preload';cover.as='image';cover.href='posters/C03.jpg';
+ document.head.append(cover);
+}
+</script>
+<script src="library.js?v=fast1" defer></script>
 <script src="models/data.js?v=tasks1" defer></script>
-<script src="models/compare.js?v=tasks1" defer></script>
-<script src="app.js?v=tasks1" defer></script>
+<script src="models/compare.js?v=fast1" defer></script>
+<script src="app.js?v=fast1" defer></script>
 </head>
 <body>
 <section class="hero" id="showcase" aria-labelledby="project">
   <div class="billboard">
-    <div id="stage" aria-hidden="true"><video id="feature" playsinline muted preload="none" poster="posters/C03.jpg"></video></div>
+    <div id="stage" aria-hidden="true"><video id="feature" playsinline muted preload="none"></video></div>
+    <script>
+    if(!location.hash||location.hash==='#showcase'){
+     const hero=document.getElementById('feature');
+     hero.poster='posters/C03.jpg';
+     if(!document.hidden&&!navigator.connection?.saveData&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+      hero.preload='auto';hero.src='media/C03.mp4';
+     }
+    }
+    </script>
     <header class="wrap">
       <a class="brand" href="#showcase"><img src="mark.svg" width="36" height="34" alt="">LiveHuman<span>-Omni</span></a>
       <nav>
