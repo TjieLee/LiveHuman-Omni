@@ -241,13 +241,32 @@ function createModelWall(cases){
   download=new AbortController();
   const {signal}=download;
   labels();
-  const progress=()=>{clock.textContent=tx('Clips ','视频 ')+buffered.size+' / '+media.length};
+  const remaining=media.filter(v=>!buffered.has(v));
+  let bytes=0,total=0,sized=0;
+  const progress=()=>{
+   if(signal.aborted)return;
+   const value=sized===remaining.length&&total?Math.min(100,Math.floor(100*bytes/total))+'%':(bytes/1e6).toFixed(1)+' MB';
+   const status=buffered.size+'/'+media.length+' · '+value;
+   if(clock.textContent!==status)clock.textContent=status;
+  };
   progress();
-  await Promise.all(media.map(async v=>{
-   if(buffered.has(v))return;
+  await Promise.all(remaining.map(async v=>{
    const response=await fetch(v.dataset.file,{signal});
    if(!response.ok)throw new Error('Video unavailable');
-   const clip=await response.blob();
+   const length=Number(response.headers.get('content-length'));
+   if(length>0){total+=length;sized++}
+   let clip;
+   if(response.body?.getReader){
+    const reader=response.body.getReader(),parts=[];
+    while(true){
+     const {done,value}=await reader.read();
+     if(done)break;
+     parts.push(value);bytes+=value.byteLength;progress();
+    }
+    clip=new Blob(parts,{type:'video/mp4'});
+   }else{
+    clip=await response.blob();bytes+=clip.size;
+   }
    if(signal.aborted)return;
    buffered.set(v,URL.createObjectURL(clip));
    progress();
