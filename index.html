@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0d0f">
+<link rel="canonical" href="https://tjielee.github.io/LiveHuman-Omni/">
+<meta property="og:url" content="https://tjielee.github.io/LiveHuman-Omni/">
+<meta property="og:type" content="website">
+<meta name="description" content="Explore LiveHuman-Omni through audiovisual demos, reference inputs and side-by-side comparisons of six models.">
+<meta property="og:description" content="Explore LiveHuman-Omni through audiovisual demos, reference inputs and side-by-side comparisons of six models.">
+<meta property="og:image" content="https://tjielee.github.io/LiveHuman-Omni/posters/C03.jpg">
+<meta property="og:image:alt" content="A girl watches a jellyfish in a blue aquarium.">
+<meta name="twitter:card" content="summary_large_image">
+<title>LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation</title>
+<meta property="og:title" content="LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation">
+<meta name="citation_title" content="LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="models/compare.css">
+<link rel="preload" href="posters/C03.jpg" as="image">
+<script src="library.js" defer></script>
+<script src="models/data.js" defer></script>
+<script src="models/compare.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<section class="hero" id="showcase" aria-labelledby="project">
+  <div class="billboard">
+    <div id="stage" aria-hidden="true"><video id="feature" playsinline muted preload="none" poster="posters/C03.jpg"></video></div>
+    <header class="wrap">
+      <a class="brand" href="#showcase"><img src="mark.svg" width="36" height="34" alt="">LiveHuman<span>-Omni</span></a>
+      <nav>
+        <a href="#models" data-i="modelNav">Models</a>
+        <a href="#gallery" data-i="demos">Tasks</a>
+        <button id="compareNav" data-i="variantNav">Input variations</button>
+        <a href="#authors" data-i="authors">Authors</a>
+      </nav>
+      <div class="navright">
+        <button id="language"><i data-icon="globe"></i><span>中文</span></button>
+        <span class="paperlink"><span data-i="paper">Paper</span> · <span data-i="paperStatus">Soon</span></span>
+      </div>
+    </header>
+    <div class="wrap heroBody">
+      <div class="intro">
+        <h1 id="project">LiveHuman-Omni</h1>
+        <p class="subtitle" data-i="subtitle">Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation</p>
+        <div class="heroActions">
+          <button class="primary" id="playFeatured"><i data-icon="play"></i><span data-i="playdemo">Play demo</span></button>
+          <a href="#gallery" class="secondary"><span id="explore">Explore gallery</span><i data-icon="down"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="heroFoot wrap">
+      <div class="reel">
+        <span class="counter"><b id="now"></b> / <span id="total"></span></span>
+        <div class="featureText">
+          <strong id="featureName"></strong>
+          <span id="featureNote"></span>
+          <a id="moreTask" href="#gallery"><span data-i="moreTask"></span><i data-icon="right"></i></a>
+        </div>
+      </div>
+      <div class="reelButtons">
+        <button id="sound"></button>
+        <button class="round" id="heroToggle"></button>
+        <button class="round" id="backSlide" data-label="prev" data-icon="left"></button>
+        <button class="round" id="nextSlide" data-label="next" data-icon="right"></button>
+      </div>
+    </div>
+  </div>
+  <div class="wrap" id="segments" role="group" data-label="highlights"></div>
+</section>
+<main>
+  <section id="models" data-buffer-group class="wrap" aria-labelledby="modelTitle">
+    <div class="mc-heading">
+      <h2 id="modelTitle" data-i="modelTitle">Model comparison</h2>
+      <a href="#modelExamples" class="mc-skip"><span data-i="modelSkip">View videos</span><i data-icon="down"></i></a>
+    </div>
+    <figure class="mc-bench" aria-labelledby="benchmarkTitle">
+      <figcaption>
+        <h3 id="benchmarkTitle">HumanCtrl-Bench <span aria-hidden="true">·</span> <span data-i="benchmarkTask">Generation</span></h3>
+        <svg id="generationRadar" role="img" aria-labelledby="benchmarkTitle" aria-describedby="benchmarkScale"></svg>
+        <ul class="mc-legend" aria-hidden="true">
+          <li class="mc-ours">LiveHuman-Omni</li>
+          <li class="mc-h3">H3-Base</li>
+          <li class="mc-s20">Seedance 2.0</li>
+          <li class="mc-s25">Seedance 2.5</li>
+          <li class="mc-kling">Kling 4.0</li>
+          <li class="mc-wan">Wan 3.0</li>
+        </ul>
+        <p id="benchmarkScale" data-i="benchmarkScale"></p>
+      </figcaption>
+      <div class="mc-results">
+        <div class="mc-scroll" role="region" aria-labelledby="benchmarkTitle">
+          <table id="generationTable" aria-labelledby="benchmarkTitle" aria-describedby="benchmarkNote"></table>
+        </div>
+        <div class="mc-scale" id="benchmarkNote">
+          <span data-i="benchmarkTable">Table 1</span>
+          <span class="mc-key"><strong data-i="benchmarkBest"></strong><u data-i="benchmarkSecond"></u></span>
+          <span data-i="benchmarkRank"></span>
+        </div>
+      </div>
+    </figure>
+    <div id="modelExamples" role="group" aria-labelledby="modelVideos">
+    <div class="mc-head">
+      <h3 id="modelVideos" data-i="modelVideos">Qualitative Comparisons</h3>
+      <div class="mc-picker">
+        <button id="modelPrev" class="round" data-icon="left" aria-controls="modelTiles"></button>
+        <span class="mc-position"><span id="modelPosition"></span> / <span id="modelTotal"></span></span>
+        <div class="mc-select">
+          <select id="modelSelect" data-label="modelExamples" aria-controls="modelTiles"></select>
+          <i data-icon="chevron"></i>
+        </div>
+        <button id="modelNext" class="round" data-icon="right" aria-controls="modelTiles"></button>
+      </div>
+      <div class="mc-tabs" role="group" id="modelTabs" data-label="modelExamples"></div>
+    </div>
+    <div class="mc-context">
+      <div class="mc-inputs" id="modelInputs" role="group" data-label="modelInputs"></div>
+      <p id="modelGuide" aria-live="polite"></p>
+      <button id="modelMore" aria-haspopup="dialog" aria-controls="detail"><span data-i="modelInputs"></span><i data-icon="upRight"></i></button>
+    </div>
+    <div class="mc-tools">
+      <button id="modelPlay" aria-controls="modelTiles"></button>
+      <input type="range" id="modelSeek" data-label="modelSeek" min="0" step="0.01" value="0">
+      <span id="modelClock"></span>
+      <button id="modelLoop" aria-pressed="false"></button>
+    </div>
+    <div id="modelTiles" class="mc-tiles"></div>
+    <p id="modelError" role="alert" hidden data-i="modelError"></p>
+    </div>
+  </section>
+  <section id="gallery" class="wrap">
+    <div class="galleryTop"><h2><span data-i="gallery">More Results from LiveHuman-Omni</span><sup id="count" aria-live="polite"></sup></h2>
+      <div class="galleryTools">
+        <button id="recent" data-label="latest" aria-pressed="false"><i data-icon="recent"></i><span data-i="latest">Newest first</span></button>
+        <button id="studies" aria-haspopup="dialog" aria-controls="detail" hidden>
+          <i data-icon="panels"></i><span class="studyEntry"><span data-i="compareShort">Compare</span>
+          <small class="studyTotals"><span id="groupCount"></span> <span id="groupUnit"></span> · <span id="variantCount"></span> <span id="variantUnit"></span></small></span>
+        </button>
+        <div class="views"><button data-view="3" data-icon="grid3" data-label="small" aria-pressed="true"></button><button data-view="2" data-icon="grid2" data-label="large" aria-pressed="false"></button></div>
+      </div>
+    </div>
+    <div class="galleryFilters">
+      <div class="pickers">
+        <div class="picker familyPicker">
+          <button id="familyMenu" class="pick" aria-expanded="false" aria-controls="filters">
+            <i data-icon="layers"></i><span></span><i data-icon="chevron"></i>
+          </button>
+          <div id="filters" role="group" class="menu" hidden></div>
+        </div>
+        <div class="picker typePicker" hidden>
+          <button id="typeMenu" class="pick" aria-expanded="false" aria-controls="subfilters"><span></span><i data-icon="chevron"></i></button>
+          <div id="subfilters" role="group" class="menu" hidden></div>
+        </div>
+        <div class="picker" id="trackBar" hidden>
+          <button id="trackMenu" class="pick" aria-expanded="false" aria-controls="trackPanel"><span></span><i data-icon="chevron"></i></button>
+          <div id="trackPanel" class="menu" hidden>
+            <div id="trackOptions" role="group" data-label="filterTracks"></div>
+            <button id="browseTracks" aria-haspopup="dialog" aria-controls="detail" data-label="filterTracks"><span data-i="taskIndex"></span><i data-icon="upRight"></i></button>
+          </div>
+        </div>
+        <button id="browseTasks" aria-haspopup="dialog" aria-controls="detail" data-label="taskIndex"><i data-icon="search"></i><span data-i="taskIndex"></span></button>
+        <button id="collapseGallery" aria-controls="grid" hidden><i data-icon="chevron"></i><span data-i="showLess">Show less</span></button>
+      </div>
+      <div class="shortcuts">
+        <button id="voiceFilter" class="shortcut" aria-controls="grid subfilters" data-label="filterVoice" hidden><i data-icon="mic"></i><span data-i="voices"></span><small id="voiceCount"></small></button>
+        <button id="audioInputFilter" class="shortcut" aria-pressed="false" aria-controls="grid subfilters" data-label="filterAudio" hidden><i data-icon="waveform"></i><span data-i="audioInputs"></span><small id="audioInputCount"></small></button>
+        <button id="dialogueFilter" class="shortcut" aria-pressed="false" aria-controls="grid" data-label="dialogueOnly" hidden><i data-icon="chat"></i><span data-i="dialogue"></span><small id="dialogueCount"></small></button>
+      </div>
+    </div>
+    <p id="referenceHint" hidden>
+      <span aria-hidden="true"><i data-icon="imageMark"></i><i data-icon="film"></i><i data-icon="waveform"></i></span>
+      <span data-i="referenceHint"></span>
+    </p>
+    <div id="grid" class="grid"></div>
+    <div id="galleryFoot" hidden>
+      <p id="galleryStatus" aria-live="polite" aria-atomic="true"></p>
+      <button id="galleryToggle" aria-controls="grid" aria-expanded="false" aria-describedby="galleryStatus">
+        <span>View more</span><i data-icon="chevron"></i>
+      </button>
+    </div>
+  </section>
+  <section id="variants" class="wrap" aria-labelledby="variantHeading" hidden>
+    <div class="variantHead">
+      <h2 id="variantHeading" data-i="variantTitle">Prompt and Reference Variations</h2>
+      <button id="variantIndex" aria-haspopup="dialog" aria-controls="detail">
+        <i data-icon="panels"></i><span></span><i data-icon="upRight"></i>
+      </button>
+      <button id="collapseVariants" aria-controls="variantRows" hidden>
+        <i data-icon="chevron"></i><span data-i="showLess">Show less</span>
+      </button>
+    </div>
+    <p data-i="variantTip"></p>
+    <div id="variantRows"></div>
+    <div class="variantFoot">
+      <button id="variantToggle" aria-controls="variantRows" aria-expanded="false">
+        <span></span><i data-icon="chevron"></i>
+      </button>
+    </div>
+  </section>
+  <section id="authors" class="wrap info" aria-labelledby="authorsTitle">
+    <h2 id="authorsTitle" data-i="authors">Authors</h2>
+    <div class="prose">
+      <p class="authors"><span>Tengjie Li<sup>2,1,*</sup></span><span>Tao Liu<sup>1,*</sup></span><span>Xiyang Li<sup>1,*</sup></span><span>Rong Qin<sup>1,3</sup></span><span>Ke Lin<sup>1,†</sup></span><span>Shikui Tu<sup>2</sup></span><span>Youzheng Wu<sup>1</sup></span><span>Xiaodong He<sup>1</sup></span></p>
+      <p class="affiliation"><span><sup>1</sup> JD Technology</span><span><sup>2</sup> Shanghai Jiao Tong University</span><span><sup>3</sup> Nankai University</span></p>
+      <p class="credit" data-i="credit">* Equal contribution　 † Project leader and corresponding author</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#showcase"><img src="mark.svg" width="30" height="28" alt="">LiveHuman-Omni</a>
+  <span data-i="projectType">Research project</span>
+  <p class="projectNote resourceNote"><span data-i="resourceLead">Developed with limited compute and data, </span><span class="projectName">LiveHuman-Omni</span><span data-i="resourceResult"> performs well across multimodal tasks but still trails leading closed-source models in audiovisual quality.</span></p>
+  <a href="#showcase"><span data-i="top">Back to top</span><i data-icon="up"></i></a>
+</footer>
+<dialog id="viewer" aria-labelledby="clipTitle">
+  <div class="viewerBar"><button class="plain" id="goBack" data-label="close"><i data-icon="x"></i></button>
+    <div class="modalNav"><button class="plain" id="prev" data-icon="left" data-label="prev"></button><span id="position"></span><button class="plain" id="next" data-icon="right" data-label="next"></button></div>
+  </div>
+  <div class="viewerBody">
+    <div class="playerCol">
+      <div class="screen"><video id="player" controls playsinline preload="metadata"></video></div>
+      <div class="clipTitleRow"><h2 id="clipTitle"></h2><span id="family"></span></div>
+      <p id="caption"></p>
+      <div class="playerTools"><button id="compare"><i data-icon="panels"></i><span data-i="compare">Compare motion</span></button><button id="moreLike" hidden><i data-icon="panels"></i><span data-i="variants">Compare</span></button><button id="toggleLoop" aria-pressed="false"><i data-icon="loop"></i><span data-i="loop">Loop</span></button><button id="showPrompt"><i data-icon="text"></i><span data-i="prompt">Full prompt</span></button></div>
+    </div>
+    <aside id="inputs" aria-labelledby="inputHeading" tabindex="-1"></aside>
+  </div>
+</dialog>
+<dialog id="detail" aria-labelledby="detailTitle">
+  <div class="detailBar"><h3 id="detailTitle"></h3><button class="plain" id="closeDetail" data-label="close" data-icon="x"></button></div>
+  <div id="detailContent"></div>
+</dialog>
+<noscript>Enable JavaScript to view the video gallery.</noscript>
+</body>
+</html>
