@@ -82,6 +82,91 @@ window.MODEL_CASES = [
   ]
  },
  {
+  "id": "B115",
+  "slug": "advice",
+  "tab": [
+   "Facial Motion Transfer",
+   "面部动作迁移"
+  ],
+  "at": 3.74,
+  "refs": [
+   {
+    "kind": "image",
+    "src": "models/B115-ref0.webp",
+    "name": [
+     "Portrait",
+     "人像"
+    ]
+   },
+   {
+    "kind": "video",
+    "src": "models/B115-ref1.mp4",
+    "poster": "models/B115-ref1.jpg",
+    "name": [
+     "Reference video",
+     "参考视频"
+    ],
+    "seconds": 6.58,
+    "withAudio": false
+   }
+  ],
+  "videos": [
+   {
+    "id": "ours",
+    "name": "LiveHuman-Omni",
+    "file": "models/B115-ours.mp4",
+    "poster": "models/B115-ours.jpg",
+    "seconds": 6.58,
+    "gain": 0.1928,
+    "prompt": "subject_definitions:\n<Subject 1> is the person whose appearance is defined by <Picture 1>. Her speaking actions, expressions, gaze, and head movements come from the right-side performer in <Video 1>.\n<Subject 2> is the blurred foreground woman in the left foreground, with long brown hair and a light-blue garment, seen from behind/side; her placement, orientation, and still listening posture correspond to the left foreground figure in <Video 1>.\n<Video 1> is the silent source of the whole-video framing, camera movement, shot structure, and temporal pacing.\n\nsummary:\n[reference generation] The target video is a single medium close-up in which <Subject 1> speaks to <Subject 2>. <Subject 1>'s appearance comes from <Picture 1>, while her speaking actions, gaze, expression shifts, and head movements follow the right-side performer in <Video 1>; <Subject 2>'s placement and orientation follow the left foreground figure in <Video 1>. The shot reproduces <Video 1>'s over-the-shoulder composition, framing, viewpoint, and pacing.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the appearance defined by <Picture 1> is retained. The mapped speaking actions, gaze, expression shifts, and head movements are reproduced. The subject follows the actions, expressions, gaze, and interactions of its assigned source performer in <Video 1>, as specified shot by shot below.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the blurred foreground woman's target appearance, left-foreground placement, profile orientation, and still listening posture are retained.\n<Video 1> (whole-video framing, camera movement, cuts, and temporal pacing): fully_preserved - the structural sequence specified in detailed_description is followed, while target appearances are defined independently.\n\ndetailed_description:\nThe target video is live-action, cinematic, with warm indoor lighting and a shallow depth of field.\n[Shot 1] The shot opens as a static medium close-up over the shoulder, reproducing <Video 1>'s composition: <Subject 1> is seated on the right side of the frame, while <Subject 2> occupies the left foreground as a blurred profile, and the background remains softly out of focus with green foliage and warm interior lighting. Her posture stays upright and contained, with no hand or object movement. Her hands remain outside the frame. The blurred foreground figure's brown hair and shoulder edge the left side of the frame, creating depth without drawing focus. The out-of-focus foliage and warm wall lights remain unchanged, keeping the spatial relationship constant. The background foliage and wall lights stay fixed in the same positions. The warm lighting remains consistent on her face, and the shallow focus keeps the foreground and background separate. <Subject 1> begins with her gaze lowered, then lifts her eyes toward <Subject 2>, her brows drawing together into mild concern. She keeps her shoulders and torso still, with only small head movements accompanying her speech. <Subject 1> (S1) speaks, her mouth opening and closing with visible articulation, <d>[Chinese] 他现在正处在一个以自我世界为中心的年纪.</d> During the first line, her eyes remain fixed on <Subject 2>, and her head tilts slightly as the sentence unfolds. After the first line, she pauses with her lips slightly parted, maintaining her fixed gaze on <Subject 2>. <Subject 2> remains motionless in the foreground, listening, with no visible response. The foreground figure's head and shoulder remain in the same position, preserving the over-the-shoulder relationship. <Subject 1> (S1) then speaks again, <d>[Chinese] 你们的相处模式现在是这.</d> Her expression stays concerned, her eyes remain directed at <Subject 2>, and her head shifts subtly with the cadence of the words. The camera holds a static shot throughout, preserving the same framing, viewpoint, and pacing as <Video 1> while using <Subject 1>'s referenced appearance and the target's indoor setting. No zoom, pan, tilt, or cut occurs. The single continuous take ends with the same over-the-shoulder arrangement.\n\noverall_soundscape:\nQuiet indoor ambience with faint, indistinct background chatter and subtle room tone.\n\nnon_diegetic_music:\nA gentle, slow piano melody plays softly in the background, with sparse notes and a low, steady dynamic."
+   },
+   {
+    "id": "h3",
+    "name": "H3-Base",
+    "file": "models/B115-h3.mp4",
+    "poster": "models/B115-h3.jpg",
+    "seconds": 6.58,
+    "gain": 0.2818
+   },
+   {
+    "id": "seedance_2_0",
+    "name": "Seedance 2.0",
+    "file": "models/B115-seedance_2_0.mp4",
+    "poster": "models/B115-seedance_2_0.jpg",
+    "seconds": 7.1,
+    "gain": 0.3548
+   },
+   {
+    "id": "seedance_2_5",
+    "name": "Seedance 2.5",
+    "file": "models/B115-seedance_2_5.mp4",
+    "poster": "models/B115-seedance_2_5.jpg",
+    "seconds": 7.07,
+    "gain": 0.5754
+   },
+   {
+    "id": "kling_v4",
+    "name": "Kling 4.0",
+    "file": "models/B115-kling_v4.mp4",
+    "poster": "models/B115-kling_v4.jpg",
+    "seconds": 7.04,
+    "gain": 0.2917
+   },
+   {
+    "id": "wan_3_0",
+    "name": "Wan 3.0",
+    "file": "models/B115-wan_3_0.mp4",
+    "poster": "models/B115-wan_3_0.jpg",
+    "seconds": 7.04,
+    "gain": 0.7413
+   }
+  ],
+  "focus": [
+   "Speaker recasting",
+   "说话人换角"
+  ]
+ },
+ {
   "id": "B106",
   "slug": "coast",
   "tab": [
@@ -510,91 +595,6 @@ window.MODEL_CASES = [
   "focus": [
    "Dialogue motion transfer",
    "对话动作迁移"
-  ]
- },
- {
-  "id": "B115",
-  "slug": "advice",
-  "tab": [
-   "Facial Motion Transfer",
-   "面部动作迁移"
-  ],
-  "at": 3.74,
-  "refs": [
-   {
-    "kind": "image",
-    "src": "models/B115-ref0.webp",
-    "name": [
-     "Portrait",
-     "人像"
-    ]
-   },
-   {
-    "kind": "video",
-    "src": "models/B115-ref1.mp4",
-    "poster": "models/B115-ref1.jpg",
-    "name": [
-     "Reference video",
-     "参考视频"
-    ],
-    "seconds": 6.58,
-    "withAudio": false
-   }
-  ],
-  "videos": [
-   {
-    "id": "ours",
-    "name": "LiveHuman-Omni",
-    "file": "models/B115-ours.mp4",
-    "poster": "models/B115-ours.jpg",
-    "seconds": 6.58,
-    "gain": 0.1928,
-    "prompt": "subject_definitions:\n<Subject 1> is the person whose appearance is defined by <Picture 1>. Her speaking actions, expressions, gaze, and head movements come from the right-side performer in <Video 1>.\n<Subject 2> is the blurred foreground woman in the left foreground, with long brown hair and a light-blue garment, seen from behind/side; her placement, orientation, and still listening posture correspond to the left foreground figure in <Video 1>.\n<Video 1> is the silent source of the whole-video framing, camera movement, shot structure, and temporal pacing.\n\nsummary:\n[reference generation] The target video is a single medium close-up in which <Subject 1> speaks to <Subject 2>. <Subject 1>'s appearance comes from <Picture 1>, while her speaking actions, gaze, expression shifts, and head movements follow the right-side performer in <Video 1>; <Subject 2>'s placement and orientation follow the left foreground figure in <Video 1>. The shot reproduces <Video 1>'s over-the-shoulder composition, framing, viewpoint, and pacing.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the appearance defined by <Picture 1> is retained. The mapped speaking actions, gaze, expression shifts, and head movements are reproduced. The subject follows the actions, expressions, gaze, and interactions of its assigned source performer in <Video 1>, as specified shot by shot below.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the blurred foreground woman's target appearance, left-foreground placement, profile orientation, and still listening posture are retained.\n<Video 1> (whole-video framing, camera movement, cuts, and temporal pacing): fully_preserved - the structural sequence specified in detailed_description is followed, while target appearances are defined independently.\n\ndetailed_description:\nThe target video is live-action, cinematic, with warm indoor lighting and a shallow depth of field.\n[Shot 1] The shot opens as a static medium close-up over the shoulder, reproducing <Video 1>'s composition: <Subject 1> is seated on the right side of the frame, while <Subject 2> occupies the left foreground as a blurred profile, and the background remains softly out of focus with green foliage and warm interior lighting. Her posture stays upright and contained, with no hand or object movement. Her hands remain outside the frame. The blurred foreground figure's brown hair and shoulder edge the left side of the frame, creating depth without drawing focus. The out-of-focus foliage and warm wall lights remain unchanged, keeping the spatial relationship constant. The background foliage and wall lights stay fixed in the same positions. The warm lighting remains consistent on her face, and the shallow focus keeps the foreground and background separate. <Subject 1> begins with her gaze lowered, then lifts her eyes toward <Subject 2>, her brows drawing together into mild concern. She keeps her shoulders and torso still, with only small head movements accompanying her speech. <Subject 1> (S1) speaks, her mouth opening and closing with visible articulation, <d>[Chinese] 他现在正处在一个以自我世界为中心的年纪.</d> During the first line, her eyes remain fixed on <Subject 2>, and her head tilts slightly as the sentence unfolds. After the first line, she pauses with her lips slightly parted, maintaining her fixed gaze on <Subject 2>. <Subject 2> remains motionless in the foreground, listening, with no visible response. The foreground figure's head and shoulder remain in the same position, preserving the over-the-shoulder relationship. <Subject 1> (S1) then speaks again, <d>[Chinese] 你们的相处模式现在是这.</d> Her expression stays concerned, her eyes remain directed at <Subject 2>, and her head shifts subtly with the cadence of the words. The camera holds a static shot throughout, preserving the same framing, viewpoint, and pacing as <Video 1> while using <Subject 1>'s referenced appearance and the target's indoor setting. No zoom, pan, tilt, or cut occurs. The single continuous take ends with the same over-the-shoulder arrangement.\n\noverall_soundscape:\nQuiet indoor ambience with faint, indistinct background chatter and subtle room tone.\n\nnon_diegetic_music:\nA gentle, slow piano melody plays softly in the background, with sparse notes and a low, steady dynamic."
-   },
-   {
-    "id": "h3",
-    "name": "H3-Base",
-    "file": "models/B115-h3.mp4",
-    "poster": "models/B115-h3.jpg",
-    "seconds": 6.58,
-    "gain": 0.2818
-   },
-   {
-    "id": "seedance_2_0",
-    "name": "Seedance 2.0",
-    "file": "models/B115-seedance_2_0.mp4",
-    "poster": "models/B115-seedance_2_0.jpg",
-    "seconds": 7.1,
-    "gain": 0.3548
-   },
-   {
-    "id": "seedance_2_5",
-    "name": "Seedance 2.5",
-    "file": "models/B115-seedance_2_5.mp4",
-    "poster": "models/B115-seedance_2_5.jpg",
-    "seconds": 7.07,
-    "gain": 0.5754
-   },
-   {
-    "id": "kling_v4",
-    "name": "Kling 4.0",
-    "file": "models/B115-kling_v4.mp4",
-    "poster": "models/B115-kling_v4.jpg",
-    "seconds": 7.04,
-    "gain": 0.2917
-   },
-   {
-    "id": "wan_3_0",
-    "name": "Wan 3.0",
-    "file": "models/B115-wan_3_0.mp4",
-    "poster": "models/B115-wan_3_0.jpg",
-    "seconds": 7.04,
-    "gain": 0.7413
-   }
-  ],
-  "focus": [
-   "Speaker recasting",
-   "说话人换角"
   ]
  },
  {
