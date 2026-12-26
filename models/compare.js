@@ -254,15 +254,23 @@ function createModelWall(cases){
    }
   }
  ],
- "B113": [
+ "B204": [
   {
-   "start": 0,
-   "end": 2.25,
-   "at": 0.21,
+   "start": 10.22,
+   "end": null,
+   "at": 11.46,
    "focus": [
-    "Recasting",
-    "人物替换"
+    "Off-screen voice",
+    "末句画外音"
    ],
+   "onset": {
+    "ours": 11.45,
+    "h3": 11.3,
+    "seedance_2_0": 11.1,
+    "seedance_2_5": 10.22,
+    "kling_v4": 10.74,
+    "wan_3_0": 10.84
+   },
    "match": [
     "ours",
     "seedance_2_0",
@@ -272,35 +280,8 @@ function createModelWall(cases){
    ],
    "miss": {
     "h3": [
-     "Actor kept",
-     "主角未替换"
-    ]
-   }
-  },
-  {
-   "start": 2.25,
-   "end": null,
-   "at": 2.67,
-   "focus": [
-    "Cast & gesture",
-    "换角与翻掌"
-   ],
-   "match": [
-    "ours",
-    "seedance_2_5",
-    "kling_v4",
-    "wan_3_0"
-   ],
-   "partial": {
-    "seedance_2_0": [
-     "Late lift",
-     "翻掌滞后"
-    ]
-   },
-   "miss": {
-    "h3": [
-     "Actor kept",
-     "主角未替换"
+     "Mouths “还闹”",
+     "女子跟读“还闹”"
     ]
    }
   }
@@ -599,7 +580,7 @@ function createModelWall(cases){
   focusLabel(active);
   for(const layer of layers){
    const {v,frame,tag,id,name}=layer;
-   const note=v.error?null:active;
+   const note=v.error||time<(active?.onset?.[id]??0)?null:active;
    if(layer.active===note)continue;
    layer.active=note;
    const status=note?.miss?.[id]?'no':note?.partial?.[id]?'partial':note?.match.includes(id)?'yes':null;
@@ -948,7 +929,7 @@ function createModelWall(cases){
   }
   picker.value=item.slug;
   position.textContent=pad(cases.indexOf(item)+1);
-  layers=[];row.classList.toggle('mc-hands',item.id==='B113');
+  layers=[];
   replay.replaceChildren();replay.hidden=!item.cue;
   if(item.cue){
    const [kind,sec]=item.cue, stamp=format(sec);
@@ -1038,7 +1019,7 @@ function createModelWall(cases){
  function route(){
   const match=location.hash.match(/^#models(?:\/([\w-]+))?$/);
   if(!match){pause();return}
-  const aliases={lookup:'recast',lily:'dining',narration:'dining',bedside:'dining',parcel:'dining',timbre:'coast',pause:'coast',cabin:'coast',votes:'dining',timing:'dining',phone:'listener',reaction:'listener',breakfast:'listener',lamplight:'recast',toast:'recast',silk:'recast',dialogue:'window',selfie:'window',desk:'advice',listening:'advice',study:'advice',doubt:'advice',expression:'bridge',sofa:'bridge'};
+  const aliases={lookup:'dialogue',lily:'dining',narration:'dining',bedside:'dining',parcel:'dining',timbre:'coast',pause:'coast',cabin:'coast',votes:'dining',timing:'dining',phone:'listener',reaction:'listener',breakfast:'listener',lamplight:'dialogue',toast:'dialogue',silk:'dialogue',recast:'dialogue',selfie:'window',desk:'advice',listening:'advice',study:'advice',doubt:'advice',expression:'bridge',sofa:'bridge'};
   if(match[1]==='cabin'||match[1]==='pause'){const url=new URL(location.href);url.searchParams.set('t','0.33');url.hash='models/coast';history.replaceState(history.state,'',url);initialMark='0.33'}
   const slug=aliases[match[1]]||match[1];
   const item=cases.find(s=>s.slug===slug)||cases[0];

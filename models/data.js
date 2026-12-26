@@ -248,96 +248,115 @@ window.MODEL_CASES = [
   ]
  },
  {
-  "id": "B113",
-  "slug": "recast",
+  "id": "B204",
+  "slug": "dialogue",
   "tab": [
-   "Speaker Recasting",
-   "说话人替换"
+   "Two-Speaker Dialogue",
+   "双人对话"
   ],
-  "at": 2.67,
+  "at": 5.12,
   "refs": [
    {
     "kind": "image",
-    "src": "models/B113-ref0.png",
+    "src": "models/B204-ref0.png",
     "name": [
-     "Portrait",
-     "人像"
+     "Portrait · right",
+     "右侧人像"
     ],
-    "thumb": "models/preview/B113-ref0.webp"
+    "thumb": "models/preview/B204-ref0.webp"
    },
    {
-    "kind": "video",
-    "src": "models/B113-ref1.mp4",
+    "kind": "image",
+    "src": "models/B204-ref1.png",
     "name": [
-     "Reference video",
-     "参考视频"
+     "Portrait · left",
+     "左侧人像"
     ],
-    "withAudio": false,
-    "poster": "models/B113-ref1.jpg",
-    "seconds": 5.88,
-    "gain": 1
+    "thumb": "models/preview/B204-ref1.webp"
+   },
+   {
+    "kind": "audio",
+    "src": "models/B204-ref2.wav",
+    "gain": 1.2735,
+    "name": [
+     "Voice · right",
+     "右侧音色"
+    ]
+   },
+   {
+    "kind": "audio",
+    "src": "models/B204-ref3.wav",
+    "gain": 2.7861,
+    "name": [
+     "Voice · left",
+     "左侧音色"
+    ]
    }
   ],
   "videos": [
    {
     "id": "ours",
     "name": "LiveHuman-Omni",
-    "file": "models/B113-ours.mp4",
-    "poster": "models/B113-ours.jpg",
-    "seconds": 5.88,
-    "gain": 0.2512,
-    "prompt": "subject_definitions:\n<Subject 1> is the person whose appearance is defined by <Picture 1>. His performance is guided by the bearded man in <Video 1>.\n<Subject 2> is the person seen from behind in the foreground, with a shaved forehead, dark braided queue, and grey garment; their performance is guided by the ponytailed man in <Video 1>.\n<Video 1> is the silent source of the whole-video framing, camera movement, shot structure, and temporal pacing.\n\nsummary:\n[reference generation] The target video shows <Subject 1> speaking to <Subject 2> in a warmly lit room hung with scroll paintings and a framed map. <Subject 1> gestures with an open palm while delivering two short statements, and <Subject 2> remains seen from behind in the foreground. <Picture 1> supplies <Subject 1>'s appearance, and <Video 1> supplies the single-shot composition, static framing, pacing, and the matched performers' actions, expressions, gaze, and interactions.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the identity and appearance defined by <Picture 1> are retained. The subject follows the actions, expressions, gaze, and interactions of its assigned source performer in <Video 1>, as specified shot by shot below.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the back-of-head position, shaved forehead, dark braided queue, and grey garment are retained throughout the shot.\n<Video 1> (whole-video framing, camera movement, cuts, and temporal pacing): fully_preserved - the structural sequence specified in detailed_description is followed, while target appearances are defined independently.\n\ndetailed_description:\nThe target video uses a realistic cinematic style with warm, soft indoor lighting and a shallow depth of field. Warm light falls across the man's face and jacket, while the foreground figure remains darker and softer. The shallow focus keeps the background readable but slightly soft.\n[Shot 1] A static medium over-the-shoulder shot frames <Subject 1>, whose appearance follows <Picture 1>, standing behind a wooden chair in a warmly lit room hung with scroll paintings and a framed map. The left hanging scroll shows a landscape, the right panel is a map with vertical text, and a dark curtain hangs at the right edge of the frame. The camera holds the same distance and angle, with no push, pan, or cut, keeping <Subject 1> left of center and <Subject 2> occupying the right foreground. In the right foreground, <Subject 2> is seen from behind, out of focus, with a shaved forehead, dark braided queue, and grey garment, facing <Subject 1>. The man's posture remains upright, with his weight settled behind the chair. <Subject 1> begins with his left hand raised to shoulder height, palm open and facing upward, fingers relaxed and the white cuff visible at the wrist, while his face shows a calm downward gaze. His right arm remains at his side. He lowers his left hand onto the top rail of the chair, keeps his head slightly bowed, and says, <Subject 1> (S1): <d>[Chinese] 镇级两个省.</d> His expression remains serious, his eyes stay lowered for a moment, and his mouth closes after the first statement. He then raises his left hand again in a small open-palm gesture, lifts his gaze toward <Subject 2>, and continues, <Subject 1> (S1): <d>[Chinese] 不可能做到.</d> His mouth moves steadily, his brows remain composed, and his left hand stays open near the chair back as he addresses the foreground figure. <Subject 2> remains mostly still, with only slight head and shoulder movement while listening, and his back continues to block the lower right portion of the frame. After the second statement, <Subject 1> lowers his left hand back onto the chair rail, holds his gaze toward <Subject 2>, and keeps his expression steady. The background scrolls, map, and curtain remain in place, softly lit, and the static shot continues through the full 5.68-second duration.\n\noverall_soundscape:\nQuiet indoor room tone continues throughout the video, with faint fabric rustling and subtle movement sounds as the man gestures.\n\nnon_diegetic_music:\nA sustained orchestral string score plays quietly beneath the scene, with slow sustained notes, low-register weight, and little dynamic change.",
-    "thumb": "models/B113-ours.jpg"
+    "file": "models/B204-ours.mp4",
+    "poster": "models/B204-ours.jpg",
+    "seconds": 12.25,
+    "gain": 0.4786,
+    "prompt": "subject_definitions:\n<Subject 1> is the person whose appearance is defined by <Picture 1>.\n<Subject 2> is the person whose appearance is defined by <Picture 2>.\n<Subject 3> is the heavily blurred green outdoor backdrop with soft, indistinct foliage shapes and diffuse natural light.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1); the reference recording's words are not copied.\n<Audio 2> is the voice-timbre reference for <Subject 2> (S2); the reference recording's words are not copied.\n\nsummary:\n[reference generation + audio reference] The target video is an 11.88-second live-action two-shot in which <Subject 1> and <Subject 2> exchange four Chinese dialogue lines against <Subject 3>. The dialogue and speaker assignments follow detailed_description.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the man's whole-person appearance from <Picture 1> is retained throughout the shot.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the woman's whole-person appearance from <Picture 2> is retained from her entrance to the end of the shot.\n<Subject 3> (appears in [Shot 1]): fully_preserved - the blurred green foliage backdrop remains behind both subjects throughout the shot.\n<Audio 1>: reference - its timbre guides <Subject 1>'s scheduled dialogue without copying the reference words.\n<Audio 2>: reference - its timbre guides <Subject 2>'s scheduled dialogue without copying the reference words.\n\ndetailed_description:\nThe target video is live-action cinematic footage with natural outdoor daylight, shallow depth of field, and a handheld medium close-up framing. [Shot 1] The shot opens on <Subject 1>, the middle-aged East Asian man from <Picture 1>, framed in a medium close-up against <Subject 3>, the blurred green foliage backdrop. He smiles broadly, showing his teeth, then his expression shifts with an animated, open-mouthed look, his gaze directed slightly off-camera. Around the middle of the shot, <Subject 2>, the young East Asian woman from <Picture 2>, enters from the left edge of the frame. She turns her head toward him with a wide-eyed, open-mouthed expression of surprise or protest, her hands raised near her chest. <Subject 1> glances toward her, his expression softening into a slight, closed-mouth smile. In the final moments, <Subject 2> lowers her gaze and brings her hands together near her chin in a clasped gesture while <Subject 1> looks down and to the side with a subdued expression. The camera remains relatively steady with subtle handheld movement throughout, keeping both subjects in a tight two-shot as the interaction unfolds.\n\nDuring this shot, the dialogue follows this order, coordinated with the visual actions described above:\n<Subject 1> (S1), using the voice timbre of <Audio 1>, says with synchronized lip movement: <d>[Chinese] 嘿嘿,他那是活该,就他那样,死十个来回也不亏.</d>\n<Subject 2> (S2), using the voice timbre of <Audio 2>, says with synchronized lip movement: <d>[Chinese] 啊!我看你也够死十个来回了.</d>\n<Subject 1> (S1), using the voice timbre of <Audio 1>, says with synchronized lip movement: <d>[Chinese] 我就死一个来回就就就够了.</d>\nThe off-screen speaker (S3) says in an off-screen voiceover: <d>[Chinese] 还闹.</d> while the on-screen characters' lips remain closed for this off-screen line.\n\noverall_soundscape:\nQuiet outdoor ambience with soft, diffuse natural background noise; no prominent physical or environmental sound effects are established.\n\nnon_diegetic_music:\nN/A",
+    "thumb": "models/B204-ours.jpg"
    },
    {
     "id": "h3",
     "name": "H3-Base",
-    "file": "models/B113-h3.mp4",
-    "poster": "models/B113-h3.jpg",
-    "seconds": 5.88,
-    "gain": 0.5888,
-    "thumb": "models/B113-h3.jpg"
+    "file": "models/B204-h3.mp4",
+    "poster": "models/B204-h3.jpg",
+    "seconds": 12.25,
+    "gain": 0.9226,
+    "thumb": "models/B204-h3.jpg"
    },
    {
     "id": "seedance_2_0",
     "name": "Seedance 2.0",
-    "file": "models/B113-seedance_2_0.mp4",
-    "poster": "models/B113-seedance_2_0.jpg",
-    "seconds": 6.08,
-    "gain": 0.5821,
-    "thumb": "models/B113-seedance_2_0.jpg"
+    "file": "models/B204-seedance_2_0.mp4",
+    "poster": "models/B204-seedance_2_0.jpg",
+    "seconds": 12.1,
+    "gain": 0.6998,
+    "thumb": "models/B204-seedance_2_0.jpg"
    },
    {
     "id": "seedance_2_5",
     "name": "Seedance 2.5",
-    "file": "models/B113-seedance_2_5.mp4",
-    "poster": "models/B113-seedance_2_5.jpg",
-    "seconds": 6.08,
-    "gain": 0.9772,
-    "thumb": "models/B113-seedance_2_5.jpg"
+    "file": "models/B204-seedance_2_5.mp4",
+    "poster": "models/B204-seedance_2_5.jpg",
+    "seconds": 12.06,
+    "gain": 0.8128,
+    "thumb": "models/B204-seedance_2_5.jpg"
    },
    {
     "id": "kling_v4",
     "name": "Kling 4.0",
-    "file": "models/B113-kling_v4.mp4",
-    "poster": "models/B113-kling_v4.jpg",
-    "seconds": 6.04,
+    "file": "models/B204-kling_v4.mp4",
+    "poster": "models/B204-kling_v4.jpg",
+    "seconds": 12.04,
     "gain": 0.5188,
-    "thumb": "models/B113-kling_v4.jpg"
+    "thumb": "models/B204-kling_v4.jpg"
    },
    {
     "id": "wan_3_0",
     "name": "Wan 3.0",
-    "file": "models/B113-wan_3_0.mp4",
-    "poster": "models/B113-wan_3_0.jpg",
-    "seconds": 6.04,
-    "gain": 1.3964,
-    "thumb": "models/B113-wan_3_0.jpg"
+    "file": "models/B204-wan_3_0.mp4",
+    "poster": "models/B204-wan_3_0.jpg",
+    "seconds": 12.03,
+    "gain": 0.6531,
+    "thumb": "models/B204-wan_3_0.jpg"
    }
   ],
   "focus": [
-   "Hand gesture transfer",
-   "手势迁移"
+   "Two portraits and two voices",
+   "双人像与双音色"
+  ],
+  "cue": [
+   "cross",
+   4.5
   ]
  },
  {
