@@ -150,7 +150,7 @@ function createModelWall(cases){
   const source={id:'reference',file:ref.src,poster:ref.poster,seconds:ref.seconds,gain:ref.gain||1,withAudio:ref.withAudio};
   return {...item,videos:[...item.videos,source]};
  });
- const events={B548:[3.54,4.3],B529:[2,4.08],B511:[7.67],B151:[4.67],B115:[3.74],B525:[4],B170:[2.54],B596:[2.12,4.08]};
+ const events={B548:[3.54,4.3],B151:[4.67],B115:[3.74],B525:[4],B170:[2.54],B596:[2.12,4.08]};
  const marks=document.createElement('div');
  marks.className='moments';
  $('modelSeek').after(marks);
@@ -159,8 +159,7 @@ function createModelWall(cases){
  const prev=$('modelPrev'), next=$('modelNext'), picker=$('modelSelect'), position=$('modelPosition');
  const play=$('modelPlay'), loop=$('modelLoop'), seek=$('modelSeek'), clock=$('modelClock');
  const tx=(en,zh)=>lang?zh:en;
- const guide=$('modelGuide'), copy=document.createElement('div');
- copy.className='mc-copy';guide.before(copy);copy.append(guide);
+ const copy=$('modelCopy');
  const replay=group('mc-replay',copy);
  replay.setAttribute('role','group');
 
@@ -203,6 +202,436 @@ function createModelWall(cases){
    if(preparing&&!document.hidden&&!economical()&&!viewer.open&&!detail.open)attach();
   },delay);
  }
+ const notes={
+ "B7": [
+  {
+   "start": 0,
+   "end": null,
+   "at": 3.58,
+   "focus": [
+    "Seating order",
+    "前后位置"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_0",
+    "seedance_2_5",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "miss": {
+    "h3": [
+     "Positions swapped",
+     "前后人物颠倒"
+    ]
+   }
+  }
+ ],
+ "B548": [
+  {
+   "start": 3.13,
+   "end": 4.04,
+   "at": 3.54,
+   "focus": [
+    "Head turn",
+    "转头"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_5",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "miss": {
+    "h3": [
+     "Missed head turn",
+     "未跟随转头"
+    ],
+    "seedance_2_0": [
+     "Missed head turn",
+     "未跟随转头"
+    ]
+   }
+  }
+ ],
+ "B113": [
+  {
+   "start": 0,
+   "end": 2.25,
+   "at": 0.21,
+   "focus": [
+    "Recasting",
+    "人物替换"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_0",
+    "seedance_2_5",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "miss": {
+    "h3": [
+     "Actor kept",
+     "主角未替换"
+    ]
+   }
+  },
+  {
+   "start": 2.25,
+   "end": null,
+   "at": 2.67,
+   "focus": [
+    "Cast & gesture",
+    "换角与翻掌"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_5",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "partial": {
+    "seedance_2_0": [
+     "Late lift",
+     "翻掌滞后"
+    ]
+   },
+   "miss": {
+    "h3": [
+     "Actor kept",
+     "主角未替换"
+    ]
+   }
+  }
+ ],
+ "B64": [
+  {
+   "start": 7.75,
+   "end": 9.05,
+   "at": 8.38,
+   "focus": [
+    "Off-screen voice",
+    "画外音"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_0",
+    "seedance_2_5",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "miss": {
+    "h3": [
+     "Listener moves lips",
+     "听者嘴唇跟动"
+    ]
+   }
+  }
+ ],
+ "B151": [
+  {
+   "start": 0,
+   "end": null,
+   "at": 4.67,
+   "focus": [
+    "Recasting",
+    "双人替换"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_0",
+    "seedance_2_5",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "miss": {
+    "h3": [
+     "Neither replaced",
+     "两人均未替换"
+    ]
+   }
+  }
+ ],
+ "B115": [
+  {
+   "start": 0,
+   "end": null,
+   "at": 3.74,
+   "focus": [
+    "Cast & framing",
+    "换角与构图"
+   ],
+   "match": [
+    "ours",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "partial": {
+    "seedance_2_0": [
+     "View from behind",
+     "听者侧脸变背影"
+    ],
+    "seedance_2_5": [
+     "View from behind",
+     "听者侧脸变背影"
+    ]
+   },
+   "miss": {
+    "h3": [
+     "Man on right kept",
+     "右侧人物未替换"
+    ]
+   }
+  }
+ ],
+ "B525": [
+  {
+   "start": 0,
+   "end": 1.5,
+   "at": 0.8,
+   "focus": [
+    "Face direction",
+    "开场脸部朝向"
+   ],
+   "match": [
+    "ours",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "miss": {
+    "h3": [
+     "Not facing right",
+     "开场脸未朝右"
+    ],
+    "seedance_2_0": [
+     "Not facing right",
+     "开场脸未朝右"
+    ],
+    "seedance_2_5": [
+     "Not facing right",
+     "开场脸未朝右"
+    ]
+   }
+  },
+  {
+   "start": 3.84,
+   "end": 5.13,
+   "at": 4,
+   "focus": [
+    "Head dip",
+    "低头"
+   ],
+   "match": [
+    "ours",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "miss": {
+    "h3": [
+     "Missed head dip",
+     "未跟随低头"
+    ],
+    "seedance_2_0": [
+     "Missed head dip",
+     "未跟随低头"
+    ],
+    "seedance_2_5": [
+     "Missed head dip",
+     "未跟随低头"
+    ]
+   }
+  }
+ ],
+ "B170": [
+  {
+   "start": 0,
+   "end": null,
+   "at": 2.54,
+   "focus": [
+    "Cast & angle",
+    "换角与朝向"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_5",
+    "kling_v4"
+   ],
+   "partial": {
+    "seedance_2_0": [
+     "More frontal",
+     "侧脸角度偏小"
+    ],
+    "wan_3_0": [
+     "More frontal",
+     "脸更朝向镜头"
+    ]
+   },
+   "miss": {
+    "h3": [
+     "Original man kept",
+     "接听者未替换"
+    ]
+   }
+  }
+ ],
+ "B596": [
+  {
+   "start": 1.12,
+   "end": 2.44,
+   "at": 2.12,
+   "focus": [
+    "Looking down",
+    "低头看册子"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_0",
+    "seedance_2_5",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "partial": {
+    "h3": [
+     "Looks down late",
+     "低头滞后"
+    ]
+   }
+  },
+  {
+   "start": 3.78,
+   "end": 4.62,
+   "at": 4.08,
+   "focus": [
+    "Pointing",
+    "指路手势"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_0",
+    "seedance_2_5",
+    "kling_v4",
+    "wan_3_0"
+   ],
+   "partial": {
+    "h3": [
+     "One finger only",
+     "改为单指"
+    ]
+   }
+  }
+ ],
+ "B106": [
+  {
+   "start": 0,
+   "end": 1.65,
+   "at": 0.33,
+   "focus": [
+    "Opening profile",
+    "开场侧脸"
+   ],
+   "match": [
+    "ours",
+    "seedance_2_5",
+    "kling_v4"
+   ],
+   "partial": {
+    "seedance_2_0": [
+     "Profile cropped at start",
+     "开场侧脸不完整"
+    ],
+    "wan_3_0": [
+     "Profile cropped at start",
+     "开场侧脸不完整"
+    ]
+   },
+   "miss": {
+    "h3": [
+     "Face out of frame at start",
+     "开场未见侧脸"
+    ]
+   }
+  }
+ ]
+};
+ const glyphs={
+  yes:'<path d="m3 8.2 3.2 3.1L13 4.6" stroke-width="2.25"/>',
+  partial:'<path d="M7 2.9a1.15 1.15 0 0 1 2 0l5.55 9.5a1.12 1.12 0 0 1-1 1.65H2.45a1.12 1.12 0 0 1-1-1.65Z" stroke-width="1.4"/><path d="M8 6.2v2.9m0 2.2v.1" stroke-width="1.7"/>',
+  no:'<path d="m4 4 8 8m0-8-8 8" stroke-width="2.2"/>'
+ };
+ let highlighted=true, layers=[];
+ const toggle=document.createElement('button');
+ toggle.type='button';
+ toggle.className='mc-toggle';
+ toggle.setAttribute('role','switch');
+ toggle.setAttribute('aria-controls','modelTiles');
+ $('modelMore').before(toggle);
+ group('',toggle,'i');
+ const toggleText=textNode(toggle,'span','');
+ function observation(){
+  if(!highlighted)return;
+  const list=notes[current.id];
+  if(!list)return;
+  for(let i=list.length-1;i>=0;i--){
+   const n=list[i];
+   if(time<n.start)continue;
+   const until=current.id==='B106'?n.end:Math.max(n.end,n.start+3);
+   if(n.end===null||time<until||max-until<.5)return n;
+   break;
+  }
+ }
+ function focusLabel(active){
+  const focus=marks.firstElementChild;
+  if(!focus)return;
+  const list=notes[current.id];
+  const heading=active||(highlighted&&list?.length===1?list[0]:null);
+  const name=heading?tx(...heading.focus):tx('Inspect','查看');
+  if(focus.textContent!==name)focus.textContent=name;
+  const exact=events[current.id]?.find(t=>Math.abs(time-t)<.022);
+  const pin=exact??(active&&(active.end!==null||active.start>0)?active.at:null);
+  for(const b of marks.querySelectorAll('button')){
+   const stamp=Number(b.dataset.t);
+   b.classList.toggle('at',pin===null?Math.abs(time-stamp)<.022:stamp===pin);
+  }
+ }
+ function tags(){
+  const active=observation();
+  focusLabel(active);
+  for(const layer of layers){
+   const {v,frame,tag,id,name}=layer;
+   const note=v.error?null:active;
+   if(layer.active===note)continue;
+   layer.active=note;
+   const status=note?.miss?.[id]?'no':note?.partial?.[id]?'partial':note?.match.includes(id)?'yes':null;
+   if(!status){
+    delete frame.dataset.match;
+    tag.hidden=true;
+    frame.setAttribute('aria-label',name);
+    frame.title=name;
+    continue;
+   }
+   const ok=status==='yes';
+   const part=status==='partial';
+   const hint=ok?tx('Match','匹配'):part?tx('Partial match','部分匹配'):tx('Mismatch','不匹配');
+   const words=ok?tx(...note.focus):tx(...(part?note.partial:note.miss)[id]);
+   frame.dataset.match=status;
+   tag.hidden=false;
+   tag.innerHTML='<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">'+glyphs[status]+'</svg>';
+   if(!ok)textNode(tag,'span',words);
+   frame.title=name+' · '+hint+' · '+words;
+   frame.setAttribute('aria-label',frame.title);
+  }
+ }
+ function updateToggle(){
+  const list=notes[current.id];
+  marks.classList.toggle('multiple',list?.length>1);
+  toggle.hidden=!list?.length;
+  toggleText.textContent=tx('Highlights','对比标注');
+  label(toggle,tx('Author annotations for the selected task. Green matches, yellow partly matches, red misses.','作者对所示条件的标注。绿色匹配，黄色部分匹配，红色不匹配。'));
+  toggle.setAttribute('aria-checked',String(highlighted));
+  tags();
+ }
+ toggle.onclick=()=>{highlighted=!highlighted;updateToggle()};
  let current, media=[], videos=[], master, max=0, time=0, running=false, looping=false;
  let solo=0, epoch=0, tick=0, resume=false, loaded=false, error=false;
  const streaming=root.hasAttribute('data-stream-preview');
@@ -214,7 +643,7 @@ function createModelWall(cases){
  function draw(t){
   time=Math.max(0,Math.min(max,t));
   seek.value=time;
-  for(const b of marks.querySelectorAll('button'))b.classList.toggle('at',Math.abs(time-Number(b.dataset.t))<.022);
+  tags();
   seek.style.setProperty('--played',(100*time/max)+'%');
   clock.textContent=format(time)+' / '+format(max);
   seek.setAttribute('aria-valuetext',clock.textContent);
@@ -456,8 +885,6 @@ function createModelWall(cases){
    }
   }
   detail.addEventListener('close',()=>players.forEach(v=>{v.pause();v.muted=true}),{once:true});
-  const hint=current.listenHint?.[lang];
-  if(hint)textNode(pane,'p',hint).className='mc-fine';
   const ours=current.videos.find(v=>v.id==='ours');
   if(ours?.prompt){
    textNode(pane,'h3',tx('LiveHuman-Omni prompt','LiveHuman-Omni 提示词')).className='mc-prompt-title';
@@ -521,7 +948,7 @@ function createModelWall(cases){
   }
   picker.value=item.slug;
   position.textContent=pad(cases.indexOf(item)+1);
-  guide.textContent=item.guide[lang];
+  layers=[];row.classList.toggle('mc-hands',item.id==='B113');
   replay.replaceChildren();replay.hidden=!item.cue;
   if(item.cue){
    const [kind,sec]=item.cue, stamp=format(sec);
@@ -550,10 +977,10 @@ function createModelWall(cases){
   const ref=item.videos.find(v=>v.id==='reference');
   if(ref)ref.name=tx('Reference video','参考视频');
   row.classList.toggle('motion',!!ref);
-  marks.replaceChildren();marks.hidden=!ref;
-  if(ref){
+  marks.replaceChildren();marks.hidden=!ref&&!notes[item.id];
+  if(!marks.hidden){
    textNode(marks,'span',tx('Inspect','查看动作'));
-   for(const stamp of events[item.id]||[item.at]){
+   for(const stamp of [...new Set([...(events[item.id]||[]),...(notes[item.id]||[]).map(n=>n.at)])].sort((a,b)=>a-b)){
     const b=button(marks,'moment',tx('Pause all at ','全部定位到 ')+stamp+tx(' seconds',' 秒'),()=>{
      pause();resume=false;jump(stamp);
     });
@@ -567,7 +994,7 @@ function createModelWall(cases){
    if(r.kind==='video')continue;
    const b=button(inputs,'mc-thumb '+r.kind,r.name[lang],()=>references(i));
    b.setAttribute('aria-haspopup','dialog');
-   if(r.kind==='image'){const im=group('',b,'img');im.dataset.cover=thumbnail(r.src,'models');im.alt=r.name[lang]}
+   if(r.kind==='image'){const im=group('',b,'img');im.dataset.cover=r.thumb||thumbnail(r.src,'models');im.alt=r.name[lang]}
    if(r.kind==='audio'){
     b.innerHTML=icon('waveform');
     const side=r.name[lang].split(' · ').pop().replace('音色','');
@@ -580,10 +1007,18 @@ function createModelWall(cases){
    frame.setAttribute('aria-haspopup','dialog');
    const v=video(frame,m.file,m.poster,m.seconds);
    const source=m.id==='reference';
+   if(m.thumb)v.dataset.cover=m.thumb;
    if(source)media.push(v);else videos.push(v);
    if(source){
     v.dataset.cover=m.poster;
     frame.setAttribute('aria-label',tx('Enlarge reference video','放大参考视频'));
+   }
+   if(!source&&notes[item.id]){
+    const tag=group('mc-observation',frame,'span');
+    if(item.id==='B106'&&m.id==='h3')tag.style.inset='clamp(5px,.62vw,10px) auto auto clamp(5px,.62vw,10px)';
+    tag.hidden=true;tag.setAttribute('aria-hidden','true');
+    layers.push({v,frame,tag,id:m.id,name:frame.title});
+    v.addEventListener('error',tags);
    }
    const cap=group('',tile,'figcaption');
    if(source&&!m.withAudio){
@@ -596,14 +1031,15 @@ function createModelWall(cases){
   }
   media=[...videos,...media];
   max=Math.max(...item.videos.map(v=>v.seconds));
-  seek.max=max;draw(0);labels();
+  seek.max=max;draw(0);updateToggle();labels();
   prepare();
  }
  let initialMark=new URL(location.href).searchParams.get('t');
  function route(){
   const match=location.hash.match(/^#models(?:\/([\w-]+))?$/);
   if(!match){pause();return}
-  const aliases={lily:'dining',narration:'dining',bedside:'dining',parcel:'dining',timbre:'pause',votes:'dining',timing:'dining',phone:'listener',reaction:'listener',breakfast:'listener',lamplight:'lookup',toast:'lookup',silk:'lookup',dialogue:'window',selfie:'window',desk:'advice',listening:'advice',study:'advice',doubt:'advice',expression:'bridge',sofa:'bridge'};
+  const aliases={lookup:'recast',lily:'dining',narration:'dining',bedside:'dining',parcel:'dining',timbre:'coast',pause:'coast',cabin:'coast',votes:'dining',timing:'dining',phone:'listener',reaction:'listener',breakfast:'listener',lamplight:'recast',toast:'recast',silk:'recast',dialogue:'window',selfie:'window',desk:'advice',listening:'advice',study:'advice',doubt:'advice',expression:'bridge',sofa:'bridge'};
+  if(match[1]==='cabin'||match[1]==='pause'){const url=new URL(location.href);url.searchParams.set('t','0.33');url.hash='models/coast';history.replaceState(history.state,'',url);initialMark='0.33'}
   const slug=aliases[match[1]]||match[1];
   const item=cases.find(s=>s.slug===slug)||cases[0];
   if(match[1]&&match[1]!==item.slug)setHash('#models/'+item.slug);

@@ -6,10 +6,6 @@ window.MODEL_CASES = [
    "Two-Person Placement",
    "双人位置控制"
   ],
-  "guide": [
-   "Who picks up the white napkin? The woman in green should sit in front, with the woman in the printed top at the table behind her.",
-   "看谁拿起白餐巾。前景应是绿毛衣女子，穿印花上衣的女子坐在后桌。"
-  ],
   "at": 3.58,
   "refs": [
    {
@@ -86,15 +82,259 @@ window.MODEL_CASES = [
   ]
  },
  {
+  "id": "B106",
+  "slug": "coast",
+  "tab": [
+   "Opening Composition",
+   "开场构图"
+  ],
+  "focus": [
+   "Profile and tilt down",
+   "侧脸起镜，缓慢下摇"
+  ],
+  "at": 0.33,
+  "refs": [
+   {
+    "kind": "image",
+    "src": "models/B106-ref0.png",
+    "thumb": "models/preview/B106-ref0.webp",
+    "name": [
+     "Upper-body reference",
+     "上半身参考图"
+    ]
+   }
+  ],
+  "videos": [
+   {
+    "id": "ours",
+    "name": "LiveHuman-Omni",
+    "file": "models/B106-ours.mp4",
+    "poster": "models/B106-ours.jpg",
+    "thumb": "models/B106-ours.jpg",
+    "seconds": 9.43,
+    "gain": 2.2646,
+    "prompt": "subject_definitions:\n<Subject 1> is the person whose appearance is defined by <Picture 1>. The visible upper-body framing is retained.\n\nsummary:\n[reference generation] The target video shows <Subject 1> sitting by the water in profile, gazing toward the horizon. <Picture 1> provides the visible upper-body appearance of <Subject 1>, while the surrounding scene, lower body, sandals, and ocean background are generated from the task description.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the identity and appearance defined by <Picture 1> are retained. The task retains the seated pose, generated lower body, and water setting beyond the reference crop.\n\ndetailed_description:\nThe target video uses a soft, naturalistic cinematic style with gentle outdoor light and a calm coastal atmosphere.\n[Shot 1] The shot opens on <Subject 1>, a woman seated by the water with her face in profile, gazing thoughtfully toward the horizon. Her upper-body appearance follows <Picture 1>. The camera slowly tilts downward, revealing her bare arms and legs. Her feet remain visible within the existing framing. Behind her, a calm ocean with distant hazy mountains remains softly out of focus throughout the shot, with gentle movement in the water. The lighting is soft and natural.\nNo speech or vocalization is audible in this shot.\n\noverall_soundscape:\nN/A\n\nnon_diegetic_music:\nN/A"
+   },
+   {
+    "id": "h3",
+    "name": "H3-Base",
+    "file": "models/B106-h3.mp4",
+    "poster": "models/B106-h3.jpg",
+    "thumb": "models/B106-h3.jpg",
+    "seconds": 9.43,
+    "gain": 6.4565
+   },
+   {
+    "id": "seedance_2_0",
+    "name": "Seedance 2.0",
+    "file": "models/B106-seedance_2_0.mp4",
+    "poster": "models/B106-seedance_2_0.jpg",
+    "thumb": "models/B106-seedance_2_0.jpg",
+    "seconds": 9.09,
+    "gain": 4.5186
+   },
+   {
+    "id": "seedance_2_5",
+    "name": "Seedance 2.5",
+    "file": "models/B106-seedance_2_5.mp4",
+    "poster": "models/B106-seedance_2_5.jpg",
+    "thumb": "models/B106-seedance_2_5.jpg",
+    "seconds": 9.06,
+    "gain": 8.414
+   },
+   {
+    "id": "kling_v4",
+    "name": "Kling 4.0",
+    "file": "models/B106-kling_v4.mp4",
+    "poster": "models/B106-kling_v4.jpg",
+    "thumb": "models/B106-kling_v4.jpg",
+    "seconds": 9.04,
+    "gain": 1.5668
+   },
+   {
+    "id": "wan_3_0",
+    "name": "Wan 3.0",
+    "file": "models/B106-wan_3_0.mp4",
+    "poster": "models/B106-wan_3_0.jpg",
+    "thumb": "models/B106-wan_3_0.jpg",
+    "seconds": 9.03,
+    "gain": 1.5136
+   }
+  ]
+ },
+ {
+  "id": "B113",
+  "slug": "recast",
+  "tab": [
+   "Speaker Recasting",
+   "说话人替换"
+  ],
+  "at": 2.67,
+  "refs": [
+   {
+    "kind": "image",
+    "src": "models/B113-ref0.png",
+    "name": [
+     "Portrait",
+     "人像"
+    ],
+    "thumb": "models/preview/B113-ref0.webp"
+   },
+   {
+    "kind": "video",
+    "src": "models/B113-ref1.mp4",
+    "name": [
+     "Reference video",
+     "参考视频"
+    ],
+    "withAudio": false,
+    "poster": "models/B113-ref1.jpg",
+    "seconds": 5.88,
+    "gain": 1
+   }
+  ],
+  "videos": [
+   {
+    "id": "ours",
+    "name": "LiveHuman-Omni",
+    "file": "models/B113-ours.mp4",
+    "poster": "models/B113-ours.jpg",
+    "seconds": 5.88,
+    "gain": 0.2512,
+    "prompt": "subject_definitions:\n<Subject 1> is the person whose appearance is defined by <Picture 1>. His performance is guided by the bearded man in <Video 1>.\n<Subject 2> is the person seen from behind in the foreground, with a shaved forehead, dark braided queue, and grey garment; their performance is guided by the ponytailed man in <Video 1>.\n<Video 1> is the silent source of the whole-video framing, camera movement, shot structure, and temporal pacing.\n\nsummary:\n[reference generation] The target video shows <Subject 1> speaking to <Subject 2> in a warmly lit room hung with scroll paintings and a framed map. <Subject 1> gestures with an open palm while delivering two short statements, and <Subject 2> remains seen from behind in the foreground. <Picture 1> supplies <Subject 1>'s appearance, and <Video 1> supplies the single-shot composition, static framing, pacing, and the matched performers' actions, expressions, gaze, and interactions.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the identity and appearance defined by <Picture 1> are retained. The subject follows the actions, expressions, gaze, and interactions of its assigned source performer in <Video 1>, as specified shot by shot below.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the back-of-head position, shaved forehead, dark braided queue, and grey garment are retained throughout the shot.\n<Video 1> (whole-video framing, camera movement, cuts, and temporal pacing): fully_preserved - the structural sequence specified in detailed_description is followed, while target appearances are defined independently.\n\ndetailed_description:\nThe target video uses a realistic cinematic style with warm, soft indoor lighting and a shallow depth of field. Warm light falls across the man's face and jacket, while the foreground figure remains darker and softer. The shallow focus keeps the background readable but slightly soft.\n[Shot 1] A static medium over-the-shoulder shot frames <Subject 1>, whose appearance follows <Picture 1>, standing behind a wooden chair in a warmly lit room hung with scroll paintings and a framed map. The left hanging scroll shows a landscape, the right panel is a map with vertical text, and a dark curtain hangs at the right edge of the frame. The camera holds the same distance and angle, with no push, pan, or cut, keeping <Subject 1> left of center and <Subject 2> occupying the right foreground. In the right foreground, <Subject 2> is seen from behind, out of focus, with a shaved forehead, dark braided queue, and grey garment, facing <Subject 1>. The man's posture remains upright, with his weight settled behind the chair. <Subject 1> begins with his left hand raised to shoulder height, palm open and facing upward, fingers relaxed and the white cuff visible at the wrist, while his face shows a calm downward gaze. His right arm remains at his side. He lowers his left hand onto the top rail of the chair, keeps his head slightly bowed, and says, <Subject 1> (S1): <d>[Chinese] 镇级两个省.</d> His expression remains serious, his eyes stay lowered for a moment, and his mouth closes after the first statement. He then raises his left hand again in a small open-palm gesture, lifts his gaze toward <Subject 2>, and continues, <Subject 1> (S1): <d>[Chinese] 不可能做到.</d> His mouth moves steadily, his brows remain composed, and his left hand stays open near the chair back as he addresses the foreground figure. <Subject 2> remains mostly still, with only slight head and shoulder movement while listening, and his back continues to block the lower right portion of the frame. After the second statement, <Subject 1> lowers his left hand back onto the chair rail, holds his gaze toward <Subject 2>, and keeps his expression steady. The background scrolls, map, and curtain remain in place, softly lit, and the static shot continues through the full 5.68-second duration.\n\noverall_soundscape:\nQuiet indoor room tone continues throughout the video, with faint fabric rustling and subtle movement sounds as the man gestures.\n\nnon_diegetic_music:\nA sustained orchestral string score plays quietly beneath the scene, with slow sustained notes, low-register weight, and little dynamic change.",
+    "thumb": "models/B113-ours.jpg"
+   },
+   {
+    "id": "h3",
+    "name": "H3-Base",
+    "file": "models/B113-h3.mp4",
+    "poster": "models/B113-h3.jpg",
+    "seconds": 5.88,
+    "gain": 0.5888,
+    "thumb": "models/B113-h3.jpg"
+   },
+   {
+    "id": "seedance_2_0",
+    "name": "Seedance 2.0",
+    "file": "models/B113-seedance_2_0.mp4",
+    "poster": "models/B113-seedance_2_0.jpg",
+    "seconds": 6.08,
+    "gain": 0.5821,
+    "thumb": "models/B113-seedance_2_0.jpg"
+   },
+   {
+    "id": "seedance_2_5",
+    "name": "Seedance 2.5",
+    "file": "models/B113-seedance_2_5.mp4",
+    "poster": "models/B113-seedance_2_5.jpg",
+    "seconds": 6.08,
+    "gain": 0.9772,
+    "thumb": "models/B113-seedance_2_5.jpg"
+   },
+   {
+    "id": "kling_v4",
+    "name": "Kling 4.0",
+    "file": "models/B113-kling_v4.mp4",
+    "poster": "models/B113-kling_v4.jpg",
+    "seconds": 6.04,
+    "gain": 0.5188,
+    "thumb": "models/B113-kling_v4.jpg"
+   },
+   {
+    "id": "wan_3_0",
+    "name": "Wan 3.0",
+    "file": "models/B113-wan_3_0.mp4",
+    "poster": "models/B113-wan_3_0.jpg",
+    "seconds": 6.04,
+    "gain": 1.3964,
+    "thumb": "models/B113-wan_3_0.jpg"
+   }
+  ],
+  "focus": [
+   "Hand gesture transfer",
+   "手势迁移"
+  ]
+ },
+ {
+  "id": "B64",
+  "slug": "listener",
+  "tab": [
+   "Off-Screen Speech",
+   "画外说话人控制"
+  ],
+  "at": 1.67,
+  "refs": [
+   {
+    "kind": "image",
+    "src": "models/B64-ref0.webp",
+    "name": [
+     "Portrait",
+     "人像"
+    ]
+   }
+  ],
+  "videos": [
+   {
+    "id": "ours",
+    "name": "LiveHuman-Omni",
+    "file": "models/B64-ours.mp4",
+    "poster": "models/B64-ours.jpg",
+    "seconds": 14.38,
+    "gain": 0.3846,
+    "prompt": "subject_definitions:\n<Subject 1> is the person whose appearance is defined by <Picture 1>.\n\nsummary:\n[reference generation] The target video shows <Subject 1> seated at a wooden desk in a formal wood-paneled room, holding a phone to his right ear and maintaining a serious, focused expression while a black monitor with an attached microphone sits in front of him.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the identity and appearance defined by <Picture 1> are retained.\n\ndetailed_description:\nThe target video uses a realistic, static observational style with warm indoor lighting and a formal interior atmosphere.\n[Shot 1] A steady medium shot frames <Subject 1>, whose appearance follows <Picture 1>, seated at a wooden desk in a formal room with wood paneling and a row of chairs behind him. He holds a black phone to his right ear with his right hand, his face turned slightly downward and to the left, his expression serious and focused. In front of him on the desk is a black monitor with a microphone attached. Throughout the shot, the camera remains fixed, capturing his upper body and the surrounding environment without movement. <Subject 1> stays largely still, occasionally shifting his gaze slightly while maintaining the serious expression, and the room remains quiet and motionless for the full duration.\n\nDuring this shot, the spoken exchange accompanies the visual actions in the following order:\nThe off-screen speaker (S1) says in an off-screen voiceover: <d>[Chinese] 我觉得你会是一个好父亲,所以,我决定撤销起诉.希望你记得你在台上的承诺,否则,我随时可以带走嘉嘉.</d> The visible people do not lip-sync this off-screen line.\n\noverall_soundscape:\nA quiet, still indoor room tone with no distinct physical sound events.\n\nnon_diegetic_music:\nN/A"
+   },
+   {
+    "id": "h3",
+    "name": "H3-Base",
+    "file": "models/B64-h3.mp4",
+    "poster": "models/B64-h3.jpg",
+    "seconds": 14.38,
+    "gain": 0.4677
+   },
+   {
+    "id": "seedance_2_0",
+    "name": "Seedance 2.0",
+    "file": "models/B64-seedance_2_0.mp4",
+    "poster": "models/B64-seedance_2_0.jpg",
+    "seconds": 14.08,
+    "gain": 0.7852
+   },
+   {
+    "id": "seedance_2_5",
+    "name": "Seedance 2.5",
+    "file": "models/B64-seedance_2_5.mp4",
+    "poster": "models/B64-seedance_2_5.jpg",
+    "seconds": 14.05,
+    "gain": 0.7328
+   },
+   {
+    "id": "kling_v4",
+    "name": "Kling 4.0",
+    "file": "models/B64-kling_v4.mp4",
+    "poster": "models/B64-kling_v4.jpg",
+    "seconds": 14.04,
+    "gain": 0.3981
+   },
+   {
+    "id": "wan_3_0",
+    "name": "Wan 3.0",
+    "file": "models/B64-wan_3_0.mp4",
+    "poster": "models/B64-wan_3_0.jpg",
+    "seconds": 14.03,
+    "gain": 0.6683
+   }
+  ],
+  "focus": [
+   "Silent listener on screen",
+   "画面内人物静默"
+  ]
+ },
+ {
   "id": "B548",
   "slug": "glance",
   "tab": [
    "Head Turn Transfer",
    "转头动作迁移"
-  ],
-  "guide": [
-   "The voice sample is a greeting. Listen for the new words about the landscape and compare her turn at 3.5 seconds with the source video.",
-   "参考女声在打招呼，成片改说“荒凉贫瘠的地方”。对照原片看她约 3.5 秒时转向画面左侧，再转回右侧露出笑容。"
   ],
   "at": 3.54,
   "refs": [
@@ -170,10 +410,6 @@ window.MODEL_CASES = [
     "gain": 0.5129
    }
   ],
-  "listenHint": [
-   "The voice sample is a greeting. The woman uses that voice to describe a landscape. The prompt asks for the original head turn but also describes a steady rightward gaze. Use the silent video to compare the turn.",
-   "这段问候与成片中描述风景的话内容不同。提示词一处要求保留原片的转头，另一处要求持续看向画面右侧。这里请对照无声原片看转头的方向和时机。"
-  ],
   "cue": [
    "cross",
    2.6
@@ -184,298 +420,11 @@ window.MODEL_CASES = [
   ]
  },
  {
-  "id": "B529",
-  "slug": "lookup",
-  "tab": [
-   "Gaze Transfer",
-   "视线迁移"
-  ],
-  "guide": [
-   "Compare how far she bows her head at 2 seconds and when she looks up. Listen for “赞成我上书” in the voice from the greeting.",
-   "对照参考视频，看她在第 2 秒低头的幅度和随后抬眼的时机。再听她用问候录音里的音色说出“赞成我上书”。"
-  ],
-  "at": 4.08,
-  "refs": [
-   {
-    "kind": "video",
-    "src": "models/B529-ref0.mp4",
-    "poster": "models/B529-ref0.jpg",
-    "name": [
-     "Source · silent",
-     "原片 · 无声"
-    ],
-    "seconds": 8.0,
-    "withAudio": false
-   },
-   {
-    "kind": "audio",
-    "src": "models/B529-ref1.wav",
-    "gain": 0.8128,
-    "name": [
-     "Voice",
-     "音色"
-    ]
-   }
-  ],
-  "videos": [
-   {
-    "id": "ours",
-    "name": "LiveHuman-Omni",
-    "file": "models/B529-ours.mp4",
-    "poster": "models/B529-ours.jpg",
-    "seconds": 8.0,
-    "gain": 0.8128,
-    "prompt": "subject_definitions:\n<Subject 1> is the young adult woman in the target video, replacing the man in <Video 1>. She has an oval face, straight eyebrows, almond-shaped eyes, a small nose, high cheekbones, a soft jaw, and faint freckles across the nose bridge. She has a high hairline, long wavy dark brown hair with a center parting, and a clean-shaven face. She wears a casual denim jacket with a buttoned collar over a plain white t-shirt.\n<Video 1> is the source video to be edited; only its visual track is supplied.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1); the reference recording’s words are not copied.\n\nsummary:\n[video editing + audio reference] The target video is an edited version of <Video 1>. The original male subject is replaced by <Subject 1>, a young adult woman with long wavy dark brown hair and a denim jacket. The scene maintains the original framing and action sequence, with <Subject 1> (S1) delivering a single line of dialogue using the voice timbre from <Audio 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target appearance is fully applied to the subject, replacing the original male figure while maintaining the original position and action.\n<Video 1> (cut and pacing structure): fully_preserved - the single-shot structure, camera framing, and temporal pacing of the source video are retained.\n<Audio 1>: reference - its timbre guides <Subject 1>’s scheduled speech without copying the reference signal.\n\ndetailed_description:\nThe target video presents a realistic cinematic style with soft, warm indoor lighting and a muted color palette.\n[Shot 1] The scene opens in a traditional interior with dark wooden lattice windows and a carved wooden pillar visible on the left. <Subject 1>, the young adult woman with long wavy dark brown hair, a center parting, and a denim jacket over a white t-shirt, is positioned in the center of the frame. From 0.000 to 3.500 seconds, <Subject 1> looks downward with a contemplative expression, her head slightly bowed. At 4.000 seconds, she begins to lift her head, her gaze shifting forward. From 5.000 to 8.000 seconds, <Subject 1> (S1) looks directly ahead with a serious expression. At 5.72 seconds, <Subject 1> (S1) begins to speak, using the voice timbre referenced from <Audio 1>, and says, <d>[Chinese] 先生是赞成我上书.</d> from 5.72 to 8.00 seconds. Her mouth moves in sync with the dialogue as she maintains her forward gaze. The shot remains static throughout, ending at 8.000 seconds with <Subject 1> holding her final expression.\n\noverall_soundscape:\nQuiet indoor room tone consistent with a traditional interior setting.\n\nnon_diegetic_music:\nN/A"
-   },
-   {
-    "id": "h3",
-    "name": "H3-Base",
-    "file": "models/B529-h3.mp4",
-    "poster": "models/B529-h3.jpg",
-    "seconds": 8.0,
-    "gain": 0.7852
-   },
-   {
-    "id": "seedance_2_0",
-    "name": "Seedance 2.0",
-    "file": "models/B529-seedance_2_0.mp4",
-    "poster": "models/B529-seedance_2_0.jpg",
-    "seconds": 8.1,
-    "gain": 0.4677
-   },
-   {
-    "id": "seedance_2_5",
-    "name": "Seedance 2.5",
-    "file": "models/B529-seedance_2_5.mp4",
-    "poster": "models/B529-seedance_2_5.jpg",
-    "seconds": 7.71,
-    "gain": 0.8511
-   },
-   {
-    "id": "kling_v4",
-    "name": "Kling 4.0",
-    "file": "models/B529-kling_v4.mp4",
-    "poster": "models/B529-kling_v4.jpg",
-    "seconds": 8.04,
-    "gain": 0.3846
-   },
-   {
-    "id": "wan_3_0",
-    "name": "Wan 3.0",
-    "file": "models/B529-wan_3_0.mp4",
-    "poster": "models/B529-wan_3_0.jpg",
-    "seconds": 8.03,
-    "gain": 0.4732
-   }
-  ],
-  "listenHint": [
-   "The voice sample is a greeting and a suggestion to talk things over. The woman looks up and asks about submitting a petition. Listen for the new words “赞成我上书”.",
-   "参考录音里，女声打过招呼后提议一起商量。成片中，她抬头问对方是否赞成上书。可以对听“赞成我上书”这几个字。"
-  ],
-  "cue": [
-   "cross",
-   5.2
-  ],
-  "focus": [
-   "Cross-pair voice",
-   "参考音色说新台词"
-  ]
- },
- {
-  "id": "B64",
-  "slug": "listener",
-  "tab": [
-   "Off-Screen Speech",
-   "画外说话人控制"
-  ],
-  "guide": [
-   "The voice comes from the other end of the call. Watch the man’s lips as he glances up from the monitor and then looks down again.",
-   "说话的是电话另一头的人。男子从屏幕前抬眼，再垂下视线时，留意他有没有跟着开口。"
-  ],
-  "at": 1.67,
-  "refs": [
-   {
-    "kind": "image",
-    "src": "models/B64-ref0.webp",
-    "name": [
-     "Portrait",
-     "人像"
-    ]
-   }
-  ],
-  "videos": [
-   {
-    "id": "ours",
-    "name": "LiveHuman-Omni",
-    "file": "models/B64-ours.mp4",
-    "poster": "models/B64-ours.jpg",
-    "seconds": 14.38,
-    "gain": 0.3846,
-    "prompt": "subject_definitions:\n<Subject 1> is the person whose appearance is defined by <Picture 1>.\n\nsummary:\n[reference generation] The target video shows <Subject 1> seated at a wooden desk in a formal wood-paneled room, holding a phone to his right ear and maintaining a serious, focused expression while a black monitor with an attached microphone sits in front of him.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the identity and appearance defined by <Picture 1> are retained.\n\ndetailed_description:\nThe target video uses a realistic, static observational style with warm indoor lighting and a formal interior atmosphere.\n[Shot 1] A steady medium shot frames <Subject 1>, whose appearance follows <Picture 1>, seated at a wooden desk in a formal room with wood paneling and a row of chairs behind him. He holds a black phone to his right ear with his right hand, his face turned slightly downward and to the left, his expression serious and focused. In front of him on the desk is a black monitor with a microphone attached. Throughout the shot, the camera remains fixed, capturing his upper body and the surrounding environment without movement. <Subject 1> stays largely still, occasionally shifting his gaze slightly while maintaining the serious expression, and the room remains quiet and motionless for the full duration.\n\nDuring this shot, the spoken exchange accompanies the visual actions in the following order:\nThe off-screen speaker (S1) says in an off-screen voiceover: <d>[Chinese] 我觉得你会是一个好父亲,所以,我决定撤销起诉.希望你记得你在台上的承诺,否则,我随时可以带走嘉嘉.</d> The visible people do not lip-sync this off-screen line.\n\noverall_soundscape:\nA quiet, still indoor room tone with no distinct physical sound events.\n\nnon_diegetic_music:\nN/A"
-   },
-   {
-    "id": "h3",
-    "name": "H3-Base",
-    "file": "models/B64-h3.mp4",
-    "poster": "models/B64-h3.jpg",
-    "seconds": 14.38,
-    "gain": 0.4677
-   },
-   {
-    "id": "seedance_2_0",
-    "name": "Seedance 2.0",
-    "file": "models/B64-seedance_2_0.mp4",
-    "poster": "models/B64-seedance_2_0.jpg",
-    "seconds": 14.08,
-    "gain": 0.7852
-   },
-   {
-    "id": "seedance_2_5",
-    "name": "Seedance 2.5",
-    "file": "models/B64-seedance_2_5.mp4",
-    "poster": "models/B64-seedance_2_5.jpg",
-    "seconds": 14.05,
-    "gain": 0.7328
-   },
-   {
-    "id": "kling_v4",
-    "name": "Kling 4.0",
-    "file": "models/B64-kling_v4.mp4",
-    "poster": "models/B64-kling_v4.jpg",
-    "seconds": 14.04,
-    "gain": 0.3981
-   },
-   {
-    "id": "wan_3_0",
-    "name": "Wan 3.0",
-    "file": "models/B64-wan_3_0.mp4",
-    "poster": "models/B64-wan_3_0.jpg",
-    "seconds": 14.03,
-    "gain": 0.6683
-   }
-  ],
-  "focus": [
-   "Silent listener on screen",
-   "画面内人物静默"
-  ]
- },
- {
-  "id": "B511",
-  "slug": "pause",
-  "tab": [
-   "Cross-Lingual Voice",
-   "跨语言音色迁移"
-  ],
-  "guide": [
-   "The left voice sample is in Mandarin. Listen for the first Korean word, “어머니”, after the pause. Watch who looks up at the end.",
-   "先听左侧的普通话参考。留意女子何时说出韩语“어머니”，再看她片尾有没有回望同伴。"
-  ],
-  "at": 0.17,
-  "refs": [
-   {
-    "kind": "video",
-    "src": "models/B511-ref0.mp4",
-    "poster": "models/B511-ref0.jpg",
-    "name": [
-     "Source · silent",
-     "原片 · 无声"
-    ],
-    "seconds": 8.0,
-    "withAudio": false
-   },
-   {
-    "kind": "audio",
-    "src": "models/B511-ref1.wav",
-    "gain": 0.5495,
-    "name": [
-     "Voice · left",
-     "左侧音色"
-    ]
-   },
-   {
-    "kind": "audio",
-    "src": "models/B511-ref2.wav",
-    "gain": 1.2445,
-    "name": [
-     "Voice · right",
-     "右侧音色"
-    ]
-   }
-  ],
-  "videos": [
-   {
-    "id": "ours",
-    "name": "LiveHuman-Omni",
-    "file": "models/B511-ours.mp4",
-    "poster": "models/B511-ours.jpg",
-    "seconds": 8.0,
-    "gain": 0.2985,
-    "prompt": "subject_definitions:\n<Subject 1> is the 55-year-old woman with chin-length blonde hair, light skin, a round face, and a textured grey cardigan, replacing the man with short black hair and a dark collared shirt on the left side of the frame in <Video 1>.\n<Subject 2> is the 30-year-old man with thick curly dark brown hair, tanned skin, a square jawline, and a bright yellow polo shirt, replacing the woman with shoulder-length black hair and bangs on the right side of the frame in <Video 1>.\n<Video 1> is the source video to be edited; only its visual track is supplied.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1); the reference recording’s words are not copied.\n<Audio 2> is the available voice-timbre reference for <Subject 2>, who has no scheduled speech in this clip.\n\nsummary:\n[video editing + audio reference] The target video is an edited version of <Video 1>. It replaces the original male figure on the left with <Subject 1> and the original female figure on the right with <Subject 2>, maintaining the original close-up framing and emotional interaction. <Subject 1> delivers two lines of dialogue using the voice timbre from <Audio 1>, while <Subject 2> remains a silent listener. <Audio 2> is available for <Subject 2> but is not used because that subject has no spoken line.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target appearance of the 55-year-old blonde woman in a grey cardigan is applied to the left-side position of the source video.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the target appearance of the 30-year-old man in a yellow polo shirt is applied to the right-side position of the source video.\n<Video 1> (framing and temporal structure): fully_preserved - the original camera angle, subject placement, and 8.0-second duration are retained.\n<Audio 1>: reference - its timbre guides <Subject 1>’s scheduled speech without copying the reference signal.\n<Audio 2>: reference - supplied for <Subject 2> but not used in this clip because the subject remains silent.\n\ndetailed_description:\nThe target video uses a realistic, cinematic drama style with soft, diffused indoor lighting and a shallow depth of field.\n[Shot 1] The scene opens in a static medium close-up. <Subject 1>, the 55-year-old woman with chin-length blonde hair and a textured grey cardigan, is positioned on the left side of the frame, facing slightly toward the right. <Subject 2>, the 30-year-old man with thick curly dark brown hair and a bright yellow polo shirt, is positioned on the right side of the frame, shown in profile and looking downward. The background is a soft-focus interior with white and red vertical elements. From 0.000 to 3.72 seconds, <Subject 1> maintains a somber expression, blinking slowly and looking down with a heavy gaze. At 3.72 seconds, <Subject 1> (S1) begins to speak, her mouth moving in a gentle, conversational manner. From 3.72 to 5.34 seconds, <Subject 1> (S1) says, <d>[Korean] 어머니많이서운하시겠다.</d> using the voice timbre referenced from <Audio 1>. <Subject 2> remains still, his head bowed in a listening posture. From 5.34 to 6.76 seconds, <Subject 1> pauses, her expression remaining serious and her gaze fixed downward. At 6.76 seconds, <Subject 1> (S1) resumes speaking. From 6.76 to 8.00 seconds, <Subject 1> (S1) says, <d>[Korean] 너걱정많이하실텐데.</d> The video concludes at 8.00 seconds with <Subject 1> finishing her line and <Subject 2> maintaining his silent, downward-facing posture.\n\noverall_soundscape:\nA quiet, neutral indoor room tone provides the background for the scene, with no significant ambient sounds or physical effects.\n\nnon_diegetic_music:\nN/A"
-   },
-   {
-    "id": "h3",
-    "name": "H3-Base",
-    "file": "models/B511-h3.mp4",
-    "poster": "models/B511-h3.jpg",
-    "seconds": 8.0,
-    "gain": 0.8035
-   },
-   {
-    "id": "seedance_2_0",
-    "name": "Seedance 2.0",
-    "file": "models/B511-seedance_2_0.mp4",
-    "poster": "models/B511-seedance_2_0.jpg",
-    "seconds": 8.1,
-    "gain": 0.4169
-   },
-   {
-    "id": "seedance_2_5",
-    "name": "Seedance 2.5",
-    "file": "models/B511-seedance_2_5.mp4",
-    "poster": "models/B511-seedance_2_5.jpg",
-    "seconds": 7.71,
-    "gain": 1.2162
-   },
-   {
-    "id": "kling_v4",
-    "name": "Kling 4.0",
-    "file": "models/B511-kling_v4.mp4",
-    "poster": "models/B511-kling_v4.jpg",
-    "seconds": 8.04,
-    "gain": 0.302
-   },
-   {
-    "id": "wan_3_0",
-    "name": "Wan 3.0",
-    "file": "models/B511-wan_3_0.mp4",
-    "poster": "models/B511-wan_3_0.jpg",
-    "seconds": 8.03,
-    "gain": 0.389
-   }
-  ],
-  "listenHint": [
-   "Both samples are Mandarin greetings. Only the woman on the left speaks in this scene. The prompt places the start of her Korean dialogue at 3.72 seconds and her second sentence at 6.76 seconds. The man listens throughout.",
-   "两份音色参考都是普通话问候。成片中只有左侧女子说韩语，提示要求她在 3.72 秒和 6.76 秒分别开口。右侧男子全程倾听。"
-  ],
-  "cue": [
-   "cross",
-   1.8
-  ],
-  "focus": [
-   "Mandarin to Korean",
-   "普通话到韩语"
-  ]
- },
- {
   "id": "B151",
   "slug": "bridge",
   "tab": [
    "Two-Person Recast",
    "双人换角"
-  ],
-  "guide": [
-   "Match both men to the portraits by their hair and shirts. Watch the man in the white T-shirt look up to reply.",
-   "对照两张人像看发型和衣服，再看右侧穿白色印花上衣的男子抬头接话，左侧男子停下来听。"
   ],
   "at": 4.65,
   "refs": [
@@ -570,10 +519,6 @@ window.MODEL_CASES = [
    "Facial Motion Transfer",
    "面部动作迁移"
   ],
-  "guide": [
-   "Match the speaker on the right to the portrait. Watch her eyebrows and lips as she says “以自我世界为中心” and pauses.",
-   "对照人像看右侧说话的人。留意她说“以自我世界为中心”时的眉眼和口型，以及说完第一句后的停顿。"
-  ],
   "at": 3.74,
   "refs": [
    {
@@ -659,10 +604,6 @@ window.MODEL_CASES = [
    "Male Voice Transfer",
    "男声音色迁移"
   ],
-  "guide": [
-   "The sample is a greeting. Listen for the same voice asking where he will go next. Compare the dip of the head with the source at 4 seconds.",
-   "参考男声在打招呼，成片改问“那他下一步去哪儿”。对照无声原片，看约 4 秒时低头的幅度。"
-  ],
   "at": 1.24,
   "refs": [
    {
@@ -737,10 +678,6 @@ window.MODEL_CASES = [
     "gain": 0.7244
    }
   ],
-  "listenHint": [
-   "The sample begins with a greeting. The question “那他下一步去哪儿” is new. The description specifies a downward gaze to the left, while the silent source starts with a look to the right before the head dips.",
-   "音色参考是一段问候，没有“那他下一步去哪儿”这句。文字描述要求视线朝左下方，原片则先看向画面右侧再低头。这里对照原片看动作。"
-  ],
   "cue": [
    "cross",
    5.5
@@ -756,10 +693,6 @@ window.MODEL_CASES = [
   "tab": [
    "Gesture Transfer",
    "手势迁移"
-  ],
-  "guide": [
-   "Compare the caller with the portrait. Watch how she holds the phone and folds her other arm as she says “我马上下来”.",
-   "对照人像看接电话的人。听到“我马上下来”时，留意她拿手机的方式和另一只手臂的位置。"
   ],
   "at": 2.54,
   "refs": [
@@ -846,10 +779,6 @@ window.MODEL_CASES = [
    "Background Swap",
    "背景替换"
   ],
-  "guide": [
-   "Play the source to hear the Korean dialogue. In the woods, check who looks down at the brochure at 2 seconds and up to the right at 4.",
-   "点击原片听韩语对白。换成树林后，留意两人是否在第 2 秒一起低头看宣传册，第 4 秒一起看向右边。"
-  ],
   "at": 2.12,
   "refs": [
    {
@@ -877,11 +806,12 @@ window.MODEL_CASES = [
    {
     "id": "ours",
     "name": "LiveHuman-Omni",
-    "file": "models/B596-ours.mp4",
-    "poster": "models/B596-ours.jpg",
+    "file": "models/B596-ours.mp4?v=focus1",
+    "poster": "models/B596-ours.jpg?v=focus1",
     "seconds": 8.0,
     "gain": 1.9953,
-    "prompt": "subject_definitions:\n<Video 1> is the source shot. Its foreground includes both people, their existing walking and pointing motions, and the brochure they handle.\n<Picture 1> defines the replacement background: a narrow grassy path, irregular tree trunks, and an opening beyond the trees.\n<Audio 1> is the original synchronized soundtrack of <Video 1>.\n\nsummary:\n[video editing + audio reuse] Replace the background in <Video 1> with the environment shown in <Picture 1>.\n\nretention_analysis:\n<Video 1>: partially_preserved - retain the people, their appearance, clothing, motion, expressions, interaction, handled objects, shot timing, camera angle and motion, and the original lighting. Replace the environment behind the foreground.\n<Picture 1>: attribute_transfer - use its structures, furnishings, materials, and spatial layout as the new environment.\n<Audio 1>: fully_copy - retain the complete original soundtrack, synchronized to the original performance.\n\ndetailed_description:\n[Shot 1] Keep both people, their existing walking and pointing motions, and the brochure they handle at the original positions and scale throughout the shot. Reproject the background from <Picture 1> to follow the camera in <Video 1>: keep the original camera height, viewing direction, perspective, framing, and camera movement. Light the replacement environment using <Video 1> as the lighting reference. Match its light direction, intensity, color temperature, and shadow character, including any changes over time. Preserve the source lighting on the foreground. Maintain natural occlusion and clean edges around moving people and props. Preserve the original duration and speaking motions.\n\noverall_soundscape:\nKeep the speech, ambience, and effects in <Audio 1> at their original timing.\n\nnon_diegetic_music:\nKeep any music already present in <Audio 1>.\n"
+    "prompt": "subject_definitions:\n<Video 1> is the source shot. Its foreground includes both people, their existing walking and pointing motions, and the brochure they handle.\n<Picture 1> defines the replacement background: a narrow grassy path, irregular tree trunks, and an opening beyond the trees.\n<Audio 1> is the original synchronized soundtrack of <Video 1>.\n\nsummary:\n[video editing + audio reuse] Replace the background in <Video 1> with the environment shown in <Picture 1>.\n\nretention_analysis:\n<Video 1>: partially_preserved - retain the people, their appearance, clothing, motion, expressions, interaction, handled objects, shot timing, camera angle and motion, and the original lighting. Replace the environment behind the foreground.\n<Picture 1>: attribute_transfer - use its structures, furnishings, materials, and spatial layout as the new environment.\n<Audio 1>: fully_copy - retain the complete original soundtrack, synchronized to the original performance.\n\ndetailed_description:\n[Shot 1] Keep both people, their existing walking and pointing motions, and the brochure they handle at the original positions and scale throughout the shot. Reproject the background from <Picture 1> to follow the camera in <Video 1>: keep the original camera height, viewing direction, perspective, framing, and camera movement. Light the replacement environment using <Video 1> as the lighting reference. Match its light direction, intensity, color temperature, and shadow character, including any changes over time. Preserve the source lighting on the foreground. Maintain natural occlusion and clean edges around moving people and props. Preserve the original duration and speaking motions.\n\noverall_soundscape:\nKeep the speech, ambience, and effects in <Audio 1> at their original timing.\n\nnon_diegetic_music:\nKeep any music already present in <Audio 1>.\n",
+    "thumb": "thumbs/models/B596-ours.webp?v=focus1"
    },
    {
     "id": "h3",

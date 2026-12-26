@@ -17,7 +17,7 @@
 <meta name="citation_title" content="LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=tasks1">
-<link rel="stylesheet" href="models/compare.css?v=motion1">
+<link rel="stylesheet" href="models/compare.css?v=focus1">
 <script>
 if(!location.hash||location.hash==='#showcase'){
  const cover=document.createElement('link');
@@ -26,8 +26,8 @@ if(!location.hash||location.hash==='#showcase'){
 }
 </script>
 <script src="library.js?v=fast1" defer></script>
-<script src="models/data.js?v=tasks1" defer></script>
-<script src="models/compare.js?v=motion1" defer></script>
+<script src="models/data.js?v=focus1" defer></script>
+<script src="models/compare.js?v=focus1" defer></script>
 <script src="app.js?v=fast1" defer></script>
 </head>
 <body>
@@ -132,7 +132,7 @@ if(!location.hash||location.hash==='#showcase'){
     </div>
     <div class="mc-context">
       <div class="mc-inputs" id="modelInputs" role="group" data-label="modelInputs"></div>
-      <p id="modelGuide" aria-live="polite"></p>
+      <div class="mc-copy" id="modelCopy"></div>
       <button id="modelMore" aria-haspopup="dialog" aria-controls="detail"><span data-i="modelInputs"></span><i data-icon="upRight"></i></button>
     </div>
     <div class="mc-tools">
