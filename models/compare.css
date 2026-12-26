@@ -320,3 +320,33 @@
  .mc-picker{gap:6px}
  #modelSelect{padding-left:9px;padding-right:25px}
 }
+.mc-tiles.motion{grid-template-columns:repeat(12,minmax(0,1fr));gap:13px clamp(12px,1.25vw,23px)}
+.motion .mc-tile{grid-column:span 3}
+.motion :is([data-model=reference],[data-model=ours],[data-model=h3]){grid-column:span 4}
+.motion [data-model=reference]{order:-1}
+.motion [data-model=reference] .mc-frame:after{box-shadow:inset 0 0 0 1px #c9d7d86b}
+.motion [data-model=reference].listening .mc-frame:after{box-shadow:inset 0 0 0 2px var(--mint)}
+.motion .mc-ref-name{display:flex;align-items:center;color:#c5d0d1}
+.motion .mc-ref-name:hover,.motion .mc-ref-name:hover i{color:#c5d0d1}
+.moments:not([hidden]){display:flex;align-items:center;gap:6px;color:#b9c3c3;font-size:13px}
+.moments>span{margin-right:3px}
+.moment{display:flex;align-items:center;gap:5px;border:1px solid #3a4042;background:#191d1e;color:#dbe3e4;border-radius:7px;font:500 12px/1.1 "SFMono-Regular",monospace;height:31px;padding:0 9px}
+.moment svg{height:10px;width:10px;color:#a1efd5}
+.moment.at,.moment:hover{background:#223b35;color:var(--mint);border-color:#80e2c9}
+@media(min-width:821px){
+ .mc-context:has(+.mc-tools .moments:not([hidden])) .mc-thumb.image{width:82px;height:74px}
+ .motion .mc-tile:nth-child(n+3):not([data-model=reference]) .mc-sound{font-size:clamp(13px,1.02vw,16.5px)}
+}
+@media(max-width:820px){
+ .mc-tiles.motion{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px}
+ .motion .mc-tile,.motion :is([data-model=ours],[data-model=h3]){grid-column:span 1}
+ .motion [data-model=reference]{grid-column:1/-1;width:min(100%,460px);justify-self:center}
+ .mc-tools:has(.moments:not([hidden])){display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;row-gap:6px}
+ .moments:not([hidden]){grid-row:2;grid-column:1/-1;justify-content:flex-start;gap:7px}
+ .moment{height:32px}
+}
+@media(max-width:380px){
+ .mc-tools:has(.moments:not([hidden])){column-gap:5px}
+ .motion .mc-sound{font-size:11px;gap:4px}
+ .motion .mc-expand{width:17px}
+}

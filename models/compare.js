@@ -144,6 +144,16 @@ function createGenerationRadar(){
 }
 
 function createModelWall(cases){
+ cases=cases.map(item=>{
+  const ref=item.refs.find(r=>r.kind==='video');
+  if(!ref)return item;
+  const source={id:'reference',file:ref.src,poster:ref.poster,seconds:ref.seconds,gain:ref.gain||1,withAudio:ref.withAudio};
+  return {...item,videos:[...item.videos,source]};
+ });
+ const events={B548:[3.54,4.3],B529:[2,4.08],B511:[7.67],B151:[4.67],B115:[3.74],B525:[4],B170:[2.54],B596:[2.12,4.08]};
+ const marks=document.createElement('div');
+ marks.className='moments';
+ $('modelSeek').after(marks);
  const root=$('models'), tabs=$('modelTabs'), row=$('modelTiles'), inputs=$('modelInputs');
  const examples=$('modelExamples'),drawRadar=createGenerationRadar();
  const prev=$('modelPrev'), next=$('modelNext'), picker=$('modelSelect'), position=$('modelPosition');
@@ -204,6 +214,7 @@ function createModelWall(cases){
  function draw(t){
   time=Math.max(0,Math.min(max,t));
   seek.value=time;
+  for(const b of marks.querySelectorAll('button'))b.classList.toggle('at',Math.abs(time-Number(b.dataset.t))<.022);
   seek.style.setProperty('--played',(100*time/max)+'%');
   clock.textContent=format(time)+' / '+format(max);
   seek.setAttribute('aria-valuetext',clock.textContent);
@@ -217,6 +228,7 @@ function createModelWall(cases){
   loop.setAttribute('aria-pressed',String(looping));label(loop,tr('loop'));
   const soundButtons=row.querySelectorAll('.mc-sound');
   for(const [i,b] of soundButtons.entries()){
+   if(current.videos[i].id==='reference'&&!current.videos[i].withAudio)continue;
    const on=i===solo, name=current.videos[i].name;
    b.setAttribute('aria-pressed',String(on));
    label(b,(on&&running?tx('Mute ','静音 '):tx('Listen to ','收听 '))+name);
@@ -238,9 +250,9 @@ function createModelWall(cases){
   if(current)labels();
  }
  function sound(){
-  videos.forEach((v,i)=>{if(i!==solo)v.muted=true});
+  media.forEach((v,i)=>{if(i!==solo)v.muted=true});
   if(solo>=0){
-   const v=videos[solo];
+   const v=media[solo];
    levelFor(v,current.videos[solo].gain);v.muted=false;
   }
   labels();
@@ -258,7 +270,7 @@ function createModelWall(cases){
   for(const v of media){
    v.preload='auto';
    v.onloadedmetadata=()=>{if(time>0)move(v,time)};
-   v.src=streaming?v.dataset.file.replace('models/','models/preview/'):v.dataset.file;
+   v.src=streaming?v.dataset.file.replace('models/','models/preview/')+(v.dataset.file.includes('-ref')?'?v=motion1':''):v.dataset.file;
   }
  }
  function ready(v,t){
@@ -363,7 +375,7 @@ function createModelWall(cases){
    if(v===master||v.error||!Number.isFinite(v.duration)||v.seeking||v.ended)continue;
    if(v.readyState<2)continue;
    if(t>=v.duration-.006){if(!v.paused)v.pause();move(v,v.duration);continue}
-   if(Math.abs(v.currentTime-t)>.085)move(v,t);
+   if(Math.abs(v.currentTime-t)>.060)move(v,t);
    if(v.paused&&!master.paused)start(v);
   }
   tick=requestAnimationFrame(frame);
@@ -376,21 +388,21 @@ function createModelWall(cases){
    const target=examples.offsetHeight<=innerHeight+70?examples:play.closest('.mc-tools');
    target.scrollIntoView({behavior:'instant',block:'start'});
   }
-  if(error||videos.some(v=>v.error)){
-   for(const v of videos)if(v.error||v.readyState<2)v.load();
+  if(error||media.some(v=>v.error)){
+   for(const v of media)if(v.error||v.readyState<2)v.load();
    primed=false;
   }
   const ticket=++epoch;
   error=false;running=true;feature.pause();yieldHero();stopPreview();stopAudio();
   attach();
-  videos.forEach((v,i)=>levelFor(v,current.videos[i].gain));
+  media.forEach((v,i)=>levelFor(v,current.videos[i].gain));
   sound();
   if(time>=max-.015)jump(0);
   const cue=time;
   const active=videos.filter(v=>cue<(Number.isFinite(v.duration)?v.duration:Number(v.dataset.length))-.004);
   groupStart(active,ticket,!primed&&active.some(v=>!ready(v,cue)));
   for(const v of media.slice(videos.length)){
-   if(v.error||cue>=Number(v.dataset.length))continue;
+   if(v.error||!v.muted||cue>=Number(v.dataset.length))continue;
    move(v,cue);
    v.play().then(()=>{
     if(ticket===epoch&&waiting){v.pause();move(v,cue)}
@@ -535,16 +547,27 @@ function createModelWall(cases){
     textNode(b,'span',take.name);
    }
   }
-  inputs.hidden=!item.refs.length;
+  const ref=item.videos.find(v=>v.id==='reference');
+  if(ref)ref.name=tx('Reference video','参考视频');
+  row.classList.toggle('motion',!!ref);
+  marks.replaceChildren();marks.hidden=!ref;
+  if(ref){
+   textNode(marks,'span',tx('Inspect','查看动作'));
+   for(const stamp of events[item.id]||[item.at]){
+    const b=button(marks,'moment',tx('Pause all at ','全部定位到 ')+stamp+tx(' seconds',' 秒'),()=>{
+     pause();resume=false;jump(stamp);
+    });
+    b.dataset.t=stamp;
+    b.innerHTML=icon('pause');
+    textNode(b,'span',stamp.toFixed(2)+'s');
+   }
+  }
+  inputs.hidden=!item.refs.some(r=>r.kind!=='video');
   for(const [i,r] of item.refs.entries()){
+   if(r.kind==='video')continue;
    const b=button(inputs,'mc-thumb '+r.kind,r.name[lang],()=>references(i));
    b.setAttribute('aria-haspopup','dialog');
    if(r.kind==='image'){const im=group('',b,'img');im.dataset.cover=thumbnail(r.src,'models');im.alt=r.name[lang]}
-   if(r.kind==='video'){
-    media.push(video(b,r.src,r.poster,r.seconds||item.videos[0].seconds));
-    const mark=group('',b,'i');mark.innerHTML=icon(r.withAudio?'loud':'film');
-    if(r.withAudio)label(b,tx('Play source with audio','播放带声音的原片'));
-   }
    if(r.kind==='audio'){
     b.innerHTML=icon('waveform');
     const side=r.name[lang].split(' · ').pop().replace('音色','');
@@ -555,9 +578,20 @@ function createModelWall(cases){
    const tile=group('mc-tile',row,'figure');tile.dataset.model=m.id;
    const frame=button(tile,'mc-frame',tx('Enlarge ','放大 ')+m.name,()=>showLarge(i));
    frame.setAttribute('aria-haspopup','dialog');
-   const v=video(frame,m.file,m.poster,m.seconds);videos.push(v);
+   const v=video(frame,m.file,m.poster,m.seconds);
+   const source=m.id==='reference';
+   if(source)media.push(v);else videos.push(v);
+   if(source){
+    v.dataset.cover=m.poster;
+    frame.setAttribute('aria-label',tx('Enlarge reference video','放大参考视频'));
+   }
    const cap=group('',tile,'figcaption');
-   const b=button(cap,'mc-sound',m.name,()=>listen(i));group('',b,'i');textNode(b,'span',m.name);
+   if(source&&!m.withAudio){
+    const tag=group('mc-sound mc-ref-name',cap,'span');
+    group('',tag,'i').innerHTML=icon('film');textNode(tag,'span',m.name);
+   }else{
+    const b=button(cap,'mc-sound',m.name,()=>listen(i));group('',b,'i');textNode(b,'span',m.name);
+   }
    const large=button(cap,'mc-expand',frame.title,()=>showLarge(i));large.innerHTML=icon('expand');large.setAttribute('aria-haspopup','dialog');
   }
   media=[...videos,...media];
@@ -565,6 +599,7 @@ function createModelWall(cases){
   seek.max=max;draw(0);labels();
   prepare();
  }
+ let initialMark=new URL(location.href).searchParams.get('t');
  function route(){
   const match=location.hash.match(/^#models(?:\/([\w-]+))?$/);
   if(!match){pause();return}
@@ -573,6 +608,10 @@ function createModelWall(cases){
   const item=cases.find(s=>s.slug===slug)||cases[0];
   if(match[1]&&match[1]!==item.slug)setHash('#models/'+item.slug);
   if(current!==item)render(item);
+  if(initialMark!==null){
+   const stamp=Number(initialMark);initialMark=null;
+   if(Number.isFinite(stamp)&&stamp>0&&stamp<max)jump(stamp);
+  }
   (match[1]?examples:root).scrollIntoView({behavior:'instant'});
  }
  loop.innerHTML=icon('loop');loop.onclick=()=>{looping=!looping;labels()};
