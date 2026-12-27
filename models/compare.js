@@ -258,13 +258,13 @@ function createModelWall(cases){
   {
    "start": 10.22,
    "end": null,
-   "at": 11.46,
+   "at": 11.54,
    "focus": [
     "Off-screen voice",
     "末句画外音"
    ],
    "onset": {
-    "ours": 11.45,
+    "ours": 11.48,
     "h3": 11.3,
     "seedance_2_0": 11.1,
     "seedance_2_5": 10.22,

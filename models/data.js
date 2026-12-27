@@ -596,7 +596,7 @@ window.MODEL_CASES = [
    "Two-Speaker Dialogue",
    "双人对话"
   ],
-  "at": 5.12,
+  "at": 3.33,
   "refs": [
    {
     "kind": "image",
@@ -639,12 +639,12 @@ window.MODEL_CASES = [
    {
     "id": "ours",
     "name": "LiveHuman-Omni",
-    "file": "models/B204-ours.mp4",
-    "poster": "models/B204-ours.jpg",
+    "file": "models/B204-ours.mp4?v=speech2",
+    "poster": "models/B204-ours.jpg?v=speech2",
     "seconds": 12.25,
-    "gain": 0.4786,
+    "gain": 0.6607,
     "prompt": "subject_definitions:\n<Subject 1> is the person whose appearance is defined by <Picture 1>.\n<Subject 2> is the person whose appearance is defined by <Picture 2>.\n<Subject 3> is the heavily blurred green outdoor backdrop with soft, indistinct foliage shapes and diffuse natural light.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1); the reference recording's words are not copied.\n<Audio 2> is the voice-timbre reference for <Subject 2> (S2); the reference recording's words are not copied.\n\nsummary:\n[reference generation + audio reference] The target video is an 11.88-second live-action two-shot in which <Subject 1> and <Subject 2> exchange four Chinese dialogue lines against <Subject 3>. The dialogue and speaker assignments follow detailed_description.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the man's whole-person appearance from <Picture 1> is retained throughout the shot.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the woman's whole-person appearance from <Picture 2> is retained from her entrance to the end of the shot.\n<Subject 3> (appears in [Shot 1]): fully_preserved - the blurred green foliage backdrop remains behind both subjects throughout the shot.\n<Audio 1>: reference - its timbre guides <Subject 1>'s scheduled dialogue without copying the reference words.\n<Audio 2>: reference - its timbre guides <Subject 2>'s scheduled dialogue without copying the reference words.\n\ndetailed_description:\nThe target video is live-action cinematic footage with natural outdoor daylight, shallow depth of field, and a handheld medium close-up framing. [Shot 1] The shot opens on <Subject 1>, the middle-aged East Asian man from <Picture 1>, framed in a medium close-up against <Subject 3>, the blurred green foliage backdrop. He smiles broadly, showing his teeth, then his expression shifts with an animated, open-mouthed look, his gaze directed slightly off-camera. Around the middle of the shot, <Subject 2>, the young East Asian woman from <Picture 2>, enters from the left edge of the frame. She turns her head toward him with a wide-eyed, open-mouthed expression of surprise or protest, her hands raised near her chest. <Subject 1> glances toward her, his expression softening into a slight, closed-mouth smile. In the final moments, <Subject 2> lowers her gaze and brings her hands together near her chin in a clasped gesture while <Subject 1> looks down and to the side with a subdued expression. The camera remains relatively steady with subtle handheld movement throughout, keeping both subjects in a tight two-shot as the interaction unfolds.\n\nDuring this shot, the dialogue follows this order, coordinated with the visual actions described above:\n<Subject 1> (S1), using the voice timbre of <Audio 1>, says with synchronized lip movement: <d>[Chinese] 嘿嘿,他那是活该,就他那样,死十个来回也不亏.</d>\n<Subject 2> (S2), using the voice timbre of <Audio 2>, says with synchronized lip movement: <d>[Chinese] 啊!我看你也够死十个来回了.</d>\n<Subject 1> (S1), using the voice timbre of <Audio 1>, says with synchronized lip movement: <d>[Chinese] 我就死一个来回就就就够了.</d>\nThe off-screen speaker (S3) says in an off-screen voiceover: <d>[Chinese] 还闹.</d> while the on-screen characters' lips remain closed for this off-screen line.\n\noverall_soundscape:\nQuiet outdoor ambience with soft, diffuse natural background noise; no prominent physical or environmental sound effects are established.\n\nnon_diegetic_music:\nN/A",
-    "thumb": "models/B204-ours.jpg"
+    "thumb": "models/B204-ours.jpg?v=speech2"
    },
    {
     "id": "h3",
