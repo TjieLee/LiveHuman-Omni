@@ -117,7 +117,7 @@ const words={
  portraitNote:['One portrait changes. Its description in the prompt follows the new picture. The pose tracks and setting stay fixed.','仅替换一张人物图，并更新提示词中对应的人物描述。骨架和场景不变。'],
  jointNote:['The same motion guides two different casts and settings.','同一组骨架驱动两组不同人物，场景随提示词变化。'],
  inspect:['Inputs & prompt','输入与提示词'],listenSide:['Listen to this side','听这侧声音'],scrub:['Seek both videos','同步拖动'],slow:['Toggle half speed','切换半速'],zoom:['Click to toggle original size','点击切换原始尺寸'],
- demos:['Tasks','按任务浏览'],authors:['Authors','作者'],paper:['Paper','论文'],paperStatus:['Soon','即将发布'],
+ demos:['Tasks','按任务浏览'],authors:['Authors','作者'],paper:['Paper','论文'],
  subtitle:['Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation','面向视听生成的人物外貌、动作与声音统一控制'],
  playdemo:['Demo & inputs','查看演示和参考'],demoPrompt:['Demo & prompt','查看演示和提示词'],gallery:['More Results from LiveHuman-Omni','按任务浏览'],
  resourceLead:['Developed with limited compute and data, ','在算力和数据有限的条件下，'],
